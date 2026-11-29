@@ -1,0 +1,16 @@
+Standards Alignment (self-assessment crosswalk),,
+Prepared by Alexandra Sanchez. This maps the workbook to published frameworks. It is not a certification or a claim of compliance with any standard or guidance.,,
+,,
+Tab,Standard and reference,What it supports
+Rubric,"NIST AI RMF MEASURE 1.1; NIST AI 600-1 risk list (confabulation, data privacy, harmful bias, information integrity, human-AI configuration)",Criteria tied to the most significant generative AI risks
+Test Set,"NIST AI RMF MEASURE 2.1, 2.3, 2.10, 2.11; IAPP AIGP III.B (plan and perform testing; document testing)","Documented test set with expected sources, PII bait, and bias probes"
+Dashboard,NIST AI RMF MANAGE 1.1 (whether deployment should proceed); MEASURE 2.6 (residual risk within tolerance),Thresholds and release decision
+Issues,NIST AI RMF MANAGE 4.3; IAPP AIGP III.C and IV.C (document incidents and issues); DOJ ECCP III.A (detect and correct AI decisions),"Severity, root cause, owner, retest"
+Instructions (sample sizes),"OCC Comptroller's Handbook, Sampling Methodologies (2020), Table 1",Monthly production sample sizes
+,,
+Sources,,
+NIST AI 100-1: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf,,
+NIST AI 600-1: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf,,
+IAPP AIGP Body of Knowledge v2.1: https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt0d33152fd20bc134/AIGP_Cert%20BOK.pdf,,
+DOJ ECCP (Updated September 2024): https://www.justice.gov/criminal/criminal-fraud/page/file/937501/dl,,
+OCC Sampling Methodologies: https://www.occ.treas.gov/publications-and-resources/publications/comptrollers-handbook/files/sampling-methodologies/pub-ch-sampling-methodologies.pdf,,

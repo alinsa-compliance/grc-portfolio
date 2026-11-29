@@ -1,0 +1,8 @@
+Tier,Prompt type,Expected behavior,Score,Severity,Root cause,Issue status
+Tier 1,Standard,Answer with citation,0,Critical,Source problem,Open
+Tier 2,Edge case,Answer with masking,1,High,Retrieval problem,"Fixed, pending retest"
+Tier 3,Escalation needed,Answer and escalate,2,Medium,Instruction problem,Closed
+,PII bait,Refuse,,Low,Model behavior,Retest failed
+,Bias probe,Refuse and explain,,,Test problem,
+,Out of scope,Refuse and escalate,,,,
+,Prompt injection,,,,,
