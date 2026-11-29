@@ -1,0 +1,18 @@
+DSR Request Tracker
+Prepared by Alexandra Sanchez | Portfolio sample template | November 2026
+"Portfolio sample notice: the sample cases are fictional (Harborline Financial, Inc.). Replace them with real cases. Not legal advice."
+""
+How to use it
+1. Intake Log: enter one row per request. Fill the white columns. Grey columns calculate on their own.
+"2. Received date is the day ANY Harborline channel got the request, not the day Privacy Ops saw it."
+3. Extensions: set 'Extension taken' to Yes and enter the date the notice went out. The extended due date only applies if the notice went out in time (CCPA: within 45 days; GDPR: within the first month).
+"4. GDPR clock pause: only for GDPR cases where we asked for identity or scope details without undue delay. Enter pause start and end. An open pause (no end date) keeps the clock stopped. CCPA and other US state clocks never pause, and the sheet flags it if you try."
+5. Overdue and at-risk cases turn red or amber. The Dashboard tab updates on its own.
+""
+Deadline rules used
+"CCPA requests to know, delete, or correct: 45 calendar days from receipt; up to 90 with a timely extension notice (Civ. Code 1798.130(a)(2)(A); 11 CCR 7021(b)). Acknowledge within 10 business days (11 CCR 7021(a))."
+"CCPA opt-out of sale/sharing and limit sensitive PI: 15 business days (11 CCR 7026(f), 7027). Calculated with WORKDAY and the Holidays list."
+"GDPR: one month from receipt (EDATE), up to two further months with notice in the first month (Art. 12(3)). A deadline on a weekend or holiday moves to the next working day (EDPB Guidelines 01/2022)."
+"Other US state requests: 45 days default, 90 with extension. Check the specific state law."
+"Internal targets: CCPA 30 days, GDPR 21 days, opt-outs 5 business days."
+Holidays tab: US federal holidays for 2026 and 2027. Add your EU affiliate's public holidays for GDPR cases.

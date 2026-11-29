@@ -1,0 +1,19 @@
+Inherent risk (before treatment),,,,,
+Likelihood / Impact,1 Negligible,2 Minor,3 Moderate,4 Major,5 Severe
+5 Almost certain,5,10,15,20,25
+4 Likely,4,8,12: R6,16: R1,20
+3 Possible,3,6,"9: R7, R8","12: R3, R4",15: R2
+2 Unlikely,2,4,6: R9,8,10: R5
+1 Rare,1,2,3,4,5
+,,,,,
+,,,,,
+Residual risk (after treatment),,,,,
+Likelihood / Impact,1 Negligible,2 Minor,3 Moderate,4 Major,5 Severe
+5 Almost certain,5,10,15,20,25
+4 Likely,4,8,12,16,20
+3 Possible,3,6,9,12,15
+2 Unlikely,2,"4: R4, R9",6: R6,"8: R1, R3",10
+1 Rare,1,2,"3: R7, R8",4: R2,5: R5
+,,,,,
+,,,,,
+"Legend: green 1 to 4 = Low, yellow 5 to 9 = Moderate, orange 10 to 14 = High, red 15 to 25 = Critical. Each cell shows the score, then the risk IDs that sit there.",,,,,

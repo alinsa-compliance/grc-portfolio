@@ -1,0 +1,9 @@
+Jurisdiction,Request type,Channel,Yes/No,Verification,Owner,Status
+CCPA,Access / know,Privacy Center form,Yes,Not started,Privacy Ops Analyst 1,New
+GDPR,Delete,privacy@ email,No,Pending,Privacy Ops Analyst 2,In progress
+Other US state,Correct,Support chat or ticket,,Verified,Privacy Ops Lead,Waiting on requester
+,Opt-out of sale/sharing,Toll-free phone,,Failed,Privacy Counsel,Extended
+,Limit sensitive PI,Authorized agent,,Not required,EU DPO,Completed
+,Portability,Postal mail,,,,Partially denied
+,Restriction,Global Privacy Control,,,,Denied
+,Objection,,,,,

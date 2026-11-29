@@ -1,0 +1,21 @@
+DSR KPI Dashboard,,,,,
+Portfolio sample using a fictional company. Prepared by Alexandra Sanchez. Figures update from the Intake Log.,,,,,
+,,,,,
+,,,By request type,CCPA,GDPR
+Total cases,10,,Access / know,3,1
+Open cases,6,,Delete,2,1
+Closed cases,4,,Correct,1,0
+On-time completion rate (target 100%),0.75,,Opt-out of sale/sharing,1,0
+Overdue now,1,,Limit sensitive PI,0,0
+Due within 7 days,0,,Portability,0,1
+Median days to complete (target under 20),35,,Restriction,0,0
+Extension rate (target under 5%),0.2,,Objection,0,0
+Late or missing extension notices,1,,,,
+Acknowledgements late or overdue,1,,By channel,Cases,
+Verification failure rate,0,,Privacy Center form,3,
+Denied or partially denied,1,,privacy@ email,3,
+Clock-pause errors (non-GDPR),1,,Support chat or ticket,1,
+GDPR cases paused now,1,,Toll-free phone,1,
+,,,Authorized agent,1,
+,,,Postal mail,0,
+,,,Global Privacy Control,1,

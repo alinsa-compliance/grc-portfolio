@@ -1,0 +1,22 @@
+Vendor Privacy & Security Due Diligence Questionnaire and Scoring Workbook
+Prepared by Alexandra Sanchez | Portfolio sample template | November 2026
+"Portfolio sample notice: the sample rows describe a fictional company (Harborline Financial, Inc.) and a fictional vendor (Tidewell Software, Inc.). Replace them with your own vendor's answers. Not legal advice."
+""
+How to use it
+"1. Questionnaire tab: pick the vendor's answer (Yes, Partial, No, N/A) and the evidence level (Verified, Claimed, None) from the dropdowns. Weights run from 1 (nice to have) to 3 (must have)."
+"2. Scoring: Yes = 1, Partial = 0.5, No = 0. Evidence multiplies the credit: Verified = 1, Claimed = 0.75, None = 0.5. N/A rows are left out of the score."
+"3. Domain Scores tab: shows control strength by domain and a suggested likelihood (strong controls mean lower likelihood). Use it as a starting point, not an answer."
+"4. Risk Register tab: enter likelihood and impact (1 to 5) before and after treatment. Score, band, tolerance, and required approver calculate automatically."
+"5. Heat Map tab: plots each risk ID by likelihood and impact, before and after treatment."
+6. Summary tab: one-screen view for the approval memo.
+""
+Score bands (same as my vendor risk review)
+"1 to 4 = Low (green): accept, risk owner (manager)."
+5 to 9 = Moderate (yellow): accept with a named director-level owner.
+"10 to 14 = High (orange): outside tolerance. Mitigate, or VP signs off on the residual risk."
+15 to 25 = Critical (red): outside appetite. Treat or reject. Only a time-limited CISO and CPO exception.
+""
+Sources the questions map to
+"NIST SP 1326, NIST Cybersecurity Supply Chain Risk Management: Due Diligence Assessment Quick-Start Guide (July 2026): https://csrc.nist.gov/pubs/sp/1326/final"
+"CCPA regulations, 11 CCR 7051 (service provider contracts), effective January 1, 2026: https://cppa.ca.gov/regulations/"
+GDPR Article 28 (processors) and Articles 44 to 46 (transfers): https://eur-lex.europa.eu/eli/reg/2016/679/oj

@@ -1,0 +1,25 @@
+Vendor Due Diligence Summary,
+Portfolio sample using a fictional company and vendor. Prepared by Alexandra Sanchez.,
+,
+Vendor,"Tidewell Software, Inc. (fictional), Tidewell Desk"
+Assessing company,"Harborline Financial, Inc. (fictional)"
+Assessor,Alexandra Sanchez
+Assessment date,2026-11-27
+Vendor tier,Tier 1 (critical)
+,
+Questions answered,29
+Gaps found,15
+Overall control strength,0.58
+Weakest domain,Subprocessors and Supply Chain Tiers
+,
+Risks in register,9
+Highest inherent score,16
+Highest inherent band,Critical
+Highest residual score,8
+Highest residual band,Moderate
+Inherent risks outside tolerance,6
+Residual risks outside tolerance,0
+Inherent: Critical / High / Moderate / Low,2 / 4 / 3 / 0
+Residual: Critical / High / Moderate / Low,0 / 0 / 4 / 5
+,
+Recommendation (auto),Approve with conditions (close gaps before go-live)

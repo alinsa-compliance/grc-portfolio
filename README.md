@@ -1,1 +1,49 @@
-# grc-portfolio
+# Privacy & GRC Portfolio by Alexandra Sanchez
+
+Work samples in privacy, vendor risk, and compliance operations. Each one is written the way I would write it for a real program: a decision up front, a risk rating that can be traced back to evidence, named owners and dates, and citations to the law or framework behind each requirement.
+
+> **Portfolio sample notice:** every sample uses a **fictional company**, Harborline Financial, Inc. (about 1.8M US customers and about 40,000 Irish customers through Harborline Europe Ltd), and fictional vendors (Tidewell Software, Northbay Support Services, Clearmark Analytics). All names, figures, findings, and dates are invented. Nothing here is legal advice.
+
+## Projects
+
+| # | Project | What it shows | Read it |
+|---|---|---|---|
+| 1 | **Vendor Privacy & Security Risk Review (NIST C-SCRM)** | Third-party due diligence on a support ticketing vendor: data flow mapping, NIST SP 1326 findings, a 5x5 risk register and heat map, risk appetite and tolerance, contract safeguards (11 CCR 7051, GDPR Art. 28, SCCs), a remediation plan, and scenario testing | [Markdown](01-vendor-risk-review/vendor-privacy-security-risk-review.md) / [Google Doc](https://docs.google.com/document/d/1PtQu8gHlEDuyKH5rEZKKUfyhp6BHSZqE4vgxFbmGUog/edit) |
+| 2 | **Data Subject Request (DSR) Operating Model** | An end-to-end CCPA and GDPR rights request process: intake channels, identity verification, authorized agents, deadlines and extensions, GLBA and BSA exemptions, RACI, KPIs, a missed-deadline playbook, and scenario testing | [Markdown](02-dsr-operating-model/dsr-operating-model.md) / [Google Doc](https://docs.google.com/document/d/1T-8uQ8Tiqgcah_j_iH2DC-08ys8-4P5-I1DlHxjWeGI/edit) |
+| 3 | **Privacy & AI Risk Impact Assessment: AI-Assisted Fraud Detection Feature** | A combined privacy and AI risk assessment of a vendor fraud model: CCPA ADMT and risk assessment rules, GDPR Art. 22 and DPIA, the EU AI Act fraud carve-out, NIST AI RMF mapping, fairness and human review controls, a risk register and heat map, and scenario testing | [Markdown](03-ai-fraud-risk-assessment/ai-fraud-detection-risk-impact-assessment.md) / [Google Doc](https://docs.google.com/document/d/1Hn0WrxyuY77GF8gscU2JyCZEPC1cKg26bO9xevO2_1U/edit) |
+| 4 | **Sample Privacy Correspondence** | A CCPA deletion partial denial sent to an authorized agent, a GDPR request for additional ID, and a findings email to a vendor, each with a table explaining why it is worded the way it is | [Markdown](sample-letters/privacy-correspondence-samples.md) / [Google Doc](https://docs.google.com/document/d/1MIq2Erxn5qcf-fnuViY03cBHIq7BzgRlc57xsAw9xfU/edit) |
+
+## Working templates
+
+| Template | What it does | Files |
+|---|---|---|
+| **Vendor Due Diligence Workbook** | Questionnaire (29 questions, 9 domains) with weighted scoring, domain scores, a risk register, a heat map, and a one-page summary. Uses the same scoring as Project 1. | [Folder](templates/vendor-due-diligence-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/19WzvBcDLakVGSMFDHd2FjtxeV9tpiNxpnI6-tTYQoYM/edit) |
+| **DSR Request Tracker** | Intake log that works out CCPA and GDPR due dates, extensions, GDPR clock pauses, and overdue flags, with a KPI dashboard. Supports Project 2. | [Folder](templates/dsr-request-tracker/) / [Google Sheet](https://docs.google.com/spreadsheets/d/19B_av32rdwCk5YAaD09-U90QVH3_b23bq96VRJvhu9c/edit) |
+
+Each template folder has the .xlsx file, one CSV per tab, and a short guide.
+
+## How the projects connect
+
+- Project 1 rates the vendor. The **Vendor Due Diligence Workbook** is the questionnaire and scoring behind it.
+- Project 2 sets the DSR process. The **DSR Request Tracker** runs it, and two of its sample cases match the letters in Project 4.
+- Project 3 reuses the same 5x5 scoring, bands, and tolerance as Project 1, so ratings compare across reviews.
+
+## Frameworks and law referenced
+
+NIST SP 1326 and SP 800-161r1 (C-SCRM), NIST AI RMF 1.0, the CCPA and its regulations (11 CCR 7000 and following, including the 2026 ADMT and risk assessment rules), GDPR, the EU AI Act, the GLBA Safeguards Rule (16 CFR Part 314), and the Bank Secrecy Act and FinCEN recordkeeping rules. Citations are in each document.
+
+## Repository layout
+
+```
+grc-portfolio/
+  README.md
+  01-vendor-risk-review/
+  02-dsr-operating-model/
+  03-ai-fraud-risk-assessment/
+  sample-letters/
+  templates/
+    vendor-due-diligence-workbook/
+    dsr-request-tracker/
+```
+
+The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.

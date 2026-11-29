@@ -1,0 +1,10 @@
+Response,Evidence,Weight,Rating,Treatment,Owner,Domain
+Yes,Verified,1,1,Accept,Privacy Counsel,Governance and Ownership
+Partial,Claimed,2,2,Mitigate,Vendor Risk Analyst,Provenance and Hosting
+No,None,3,3,Transfer,EU Data Protection Officer,Resilience and Continuity
+N/A,,,4,Avoid,Security Engineering,Foundational Cyber Practices
+,,,5,Mitigate and transfer,Support Operations Manager,Subprocessors and Supply Chain Tiers
+,,,,Avoid and mitigate,"IT, Identity and Access Management",CCPA Service Provider Terms
+,,,,,Privacy Operations Lead,GDPR Processor Terms and Transfers
+,,,,,Director of Customer Support,Data Lifecycle and Minimization
+,,,,,,Incident Response and Breach Notice
