@@ -21,8 +21,9 @@ A questionnaire you send to a vendor, scored the same way as the [Vendor Privacy
 | Lists | `lists.csv` | Dropdown values (responses, evidence levels, treatments, owners) |
 | Questionnaire | `questionnaire.csv` | 29 questions in 9 domains, mapped to NIST SP 1326 and CCPA or GDPR, with weight, response, evidence, and points |
 | Domain Scores | `domain-scores.csv` | Control strength per domain and a suggested likelihood (1 to 5) |
-| Risk Register | `risk-register.csv` | R1 to R9 with inherent and residual likelihood, impact, score, band, tolerance check, and required approver |
+| Risk Register | `risk-register.csv` | R1 to R9 with inherent and residual likelihood, impact, score, band, tolerance check, required approver, control owner, a key risk indicator with its red threshold, and the control test before go-live |
 | Heat Map | `heat-map.csv` | 5x5 grids before and after treatment, with risk IDs in each cell |
+| Standards Alignment | `standards-alignment.csv` | Crosswalk of the workbook to IAPP and ISACA domains (self-assessment, not a certification) |
 
 ## Scoring
 

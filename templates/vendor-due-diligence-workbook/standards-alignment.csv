@@ -1,0 +1,18 @@
+Standards Alignment (self-assessment crosswalk),,
+Prepared by Alexandra Sanchez. This maps the workbook to published IAPP and ISACA domains. It is not a certification or a claim of compliance with any association standard.,,
+,,
+Tab or column,Standard and domain,What it supports
+Questionnaire,IAPP CIPM III.B Evaluate processors and third-party vendors; COBIT 2019 APO10.01 and APO10.04,"Structured due diligence on outsourcing risk, contract terms, and transfers"
+Questionnaire,IAPP CIPP/US I.C Information management,"Vendor risk management, data processing agreements, incident response"
+Domain Scores,ISACA CRISC Domain 3B Control design and implementation,"Control strength by domain, with evidence weighting"
+Risk Register (A to R),ISACA CRISC Domain 2 Risk assessment; COBIT 2019 APO12.02 and APO12.03,"Risk register with inherent and residual likelihood, impact, and score"
+Risk Register (tolerance and approver),ISACA CRISC Domain 1B Risk appetite and tolerance; Domain 3A Risk response,Tolerance check and approval authority for each risk
+Risk Register (S to V),ISACA CRISC Domain 3A Risk and control ownership; Domain 3B Control testing; Domain 3C KRIs,"Control owner, KRI and red threshold, and the test before go-live"
+Heat Map,ISACA CRISC Domain 3C Risk and control reporting (heat maps); COBIT 2019 APO12.04,Before and after view for the approval memo
+Summary,ISACA CRISC Domain 3C Reporting; IAPP CIPM II.C Metrics for oversight,One-screen decision summary
+,,
+Sources,,
+"IAPP CIPM Body of Knowledge v4.2.0 (effective Sept. 1, 2025): https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt39d7942c0a9a9f0f/CIPM_BoK_EBP.pdf",,
+IAPP CIPP/US Body of Knowledge v2.6.1: https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt5ce0594463e20917/IAPP_Training-CIPPUS_BOK.pdf,,
+ISACA CRISC Exam Content Outline: https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline,,
+"COBIT 2019 APO10 and APO12 practice names, as listed by ISACA: https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019",,

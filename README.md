@@ -18,7 +18,7 @@ Work samples in privacy, vendor risk, and compliance operations. Each one is wri
 | Template | What it does | Files |
 |---|---|---|
 | **Vendor Due Diligence Workbook** | Questionnaire (29 questions, 9 domains) with weighted scoring, domain scores, a risk register, a heat map, and a one-page summary. Uses the same scoring as Project 1. | [Folder](templates/vendor-due-diligence-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/19WzvBcDLakVGSMFDHd2FjtxeV9tpiNxpnI6-tTYQoYM/edit) |
-| **DSR Request Tracker** | Intake log that works out CCPA and GDPR due dates, extensions, GDPR clock pauses, and overdue flags, with a KPI dashboard. Supports Project 2. | [Folder](templates/dsr-request-tracker/) / [Google Sheet](https://docs.google.com/spreadsheets/d/19B_av32rdwCk5YAaD09-U90QVH3_b23bq96VRJvhu9c/edit) |
+| **DSR Request Tracker** | Intake log that works out CCPA and GDPR due dates, extensions, GDPR clock pauses, and overdue flags, with a KPI dashboard. Supports Project 2. | [Folder](templates/dsr-request-tracker/) / [Google Sheet](https://docs.google.com/spreadsheets/d/19B_av32rdwCk5YAaD09-U90qVH3_b23bq96VRJvhu9c/edit) |
 
 Each template folder has the .xlsx file, one CSV per tab, and a short guide.
 
@@ -27,6 +27,10 @@ Each template folder has the .xlsx file, one CSV per tab, and a short guide.
 - Project 1 rates the vendor. The **Vendor Due Diligence Workbook** is the questionnaire and scoring behind it.
 - Project 2 sets the DSR process. The **DSR Request Tracker** runs it, and two of its sample cases match the letters in Project 4.
 - Project 3 reuses the same 5x5 scoring, bands, and tolerance as Project 1, so ratings compare across reviews.
+
+## Standards referenced
+
+Each project ends with a **Standards Alignment** section: a crosswalk to the IAPP CIPM privacy program life cycle (and CIPP/US, CIPP/E, and AIGP where relevant) and to ISACA CRISC domains and COBIT 2019 objectives APO10, APO12, and MEA03. These are my own self-assessment crosswalks, based on the public bodies of knowledge and outlines. They are not certifications or claims of compliance with any association standard.
 
 ## Frameworks and law referenced
 

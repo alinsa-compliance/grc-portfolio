@@ -1,6 +1,6 @@
 # Portfolio Sample: Privacy & AI Risk Impact Assessment: AI-Assisted Fraud Detection Feature
 
-*Prepared by Alexandra Sanchez | November 2026 | Version 1*
+*Prepared by Alexandra Sanchez | November 2026 | Version 2*
 
 **Portfolio sample notice:** This is a **portfolio sample using a fictional company and fictional vendors**. Harborline Financial, Inc., Harborline Europe Ltd, Clearmark Analytics, Inc., and all names, figures, findings, and dates below are invented. Any resemblance to real organizations is coincidental. This document is not legal advice.
 
@@ -23,7 +23,7 @@
 | **Overall rating** | 🟥 **16 Critical** | 🟨 **8 Moderate** |
 | **Risks outside tolerance** | 8 of 10 (2 outside appetite) | **0 of 10** |
 
-**Decision:** **Approve with conditions.** Train after B4. Launch after shadow mode and B1 to B12.
+**Decision:** **Approve with conditions.** Train after B4. Launch after shadow mode, B1 to B12, B14, and B15.
 
 **Top actions:**
 
@@ -62,9 +62,18 @@
   - [10.4 Risks Against Tolerance](#104-risks-against-tolerance)
 - [11. Mitigations, Owners, and Actions](#11-mitigations-owners-and-actions)
 - [12. Monitoring](#12-monitoring)
+  - [12.1 Key Risk Indicators](#121-key-risk-indicators)
+  - [12.2 Key Control Indicators](#122-key-control-indicators)
+  - [12.3 Reporting and Lines of Defense](#123-reporting-and-lines-of-defense)
+  - [12.4 AI Incident Response and Shutdown](#124-ai-incident-response-and-shutdown)
+  - [12.5 Regulatory Change](#125-regulatory-change)
 - [13. Scenario Testing](#13-scenario-testing)
 - [14. Recommendation](#14-recommendation)
-- [15. References](#15-references)
+- [15. Standards Alignment](#15-standards-alignment)
+  - [15.1 How I Used These Standards](#151-how-i-used-these-standards)
+  - [15.2 Crosswalk](#152-crosswalk)
+  - [15.3 Gaps Found and Fixed in Version 2](#153-gaps-found-and-fixed-in-version-2)
+- [16. References](#16-references)
 
 ## 1. Author Note
 
@@ -72,7 +81,7 @@ This assessment shows how I review an **AI feature that makes or shapes decision
 
 My background is in **AML compliance and Trust & Safety**, so I know fraud and AML alert work from the operations side. A model is only as good as the review process, the escalation paths, and the records around it. My **AI architecture certification** helps me read model documentation, ask vendors the right technical questions, and spot where a design choice creates a compliance problem.
 
-I used the **same scoring, heat map, and tolerance thresholds** as my vendor risk review, so a risk committee can compare results across reviews.
+I used the **same scoring, heat map, and tolerance thresholds** as my vendor risk review, so a risk committee can compare results across reviews. Version 2 maps the assessment to **IAPP and ISACA** domains (Section 15) and adds data lineage, use limits, control indicators, lines of defense, and AI incident steps.
 
 ## 2. System Description
 
@@ -148,6 +157,10 @@ The test for each feature: **does it help catch fraud enough to justify using it
 - **Raw device and session signals:** 24 months.
 - **Training data snapshots:** life of the model plus 2 years, so validation results can be reproduced.
 - **Clearmark:** deletes request data after 30 days, except labeled training data under the DPA.
+
+**Data lineage and quality:** Data Science keeps a **lineage record** for each training set: sources, date ranges, label rules, and who approved it. Each quarter it checks a sample of **500 confirmed-fraud labels** against case outcomes (B14). Bad labels teach the model the wrong thing.
+
+**Use limits:** Shield scores are used **only for fraud decisions**. They are not used for credit, marketing, pricing, or closing accounts without a separate review and a new assessment.
 
 ## 5. Automated Decisionmaking
 
@@ -357,10 +370,17 @@ I use the same method as my vendor risk review. **Score = likelihood x impact**,
 | B11 | Customer scripts reviewed for SAR confidentiality | Head of Fraud Ops, Privacy Counsel | Feb 1, 2027 | **Before launch** |
 | B12 | ADMT access request type added to the DSR process and tracker | Privacy Ops Lead | Feb 1, 2027 | **Before launch** |
 | B13 | Log this assessment for the CPPA submission due April 1, 2028 | Privacy Counsel | Mar 31, 2027 | After launch |
+| B14 | **Data lineage record** and quarterly label quality check (Section 4) | Data Science Lead | Jan 29, 2027 | **Before launch** |
+| B15 | **AI incident runbook** and pre-approved customer messages (Section 12.4) | Head of Fraud Ops, Privacy Counsel | Feb 15, 2027 | **Before launch** |
+| B16 | **90-day post-launch review:** confirm controls run as designed, re-score AI1 to AI10, report to the Risk Committee | Model Risk Manager | 90 days after launch | After launch |
 
 **Accountable executive:** Head of Fraud Operations (business owner). Risk acceptance follows Section 10.1.
 
 ## 12. Monitoring
+
+### 12.1 Key Risk Indicators
+
+These are the feature's **key risk indicators (KRIs)**. Each one has a trigger that opens a review.
 
 | Metric | Why it matters | Trigger for review |
 |---|---|---|
@@ -374,7 +394,40 @@ I use the same method as my vendor risk review. **Score = likelihood x impact**,
 | **Hold review time** | Customer harm | Median over 4 business hours |
 | **Fraud-to-AML handoff time** | SAR deadline | Any case over 2 business days |
 
+### 12.2 Key Control Indicators
+
+These show whether the controls themselves are running.
+
+| Control indicator | Target | Owner |
+|---|---|---|
+| Analysts trained before queue access | **100%** | Fraud Ops Training Lead |
+| Hold decisions with an override reason recorded | **100%** | Head of Fraud Operations |
+| Kill switch and rules engine fallback test | Passed **every quarter** | CISO, Payments Engineering |
+| Fairness tests run on schedule (Section 6.1) | **100%** | Model Risk Manager |
+| Label quality check (B14) | Over 95% of sampled labels confirmed | Data Science Lead |
+
+### 12.3 Reporting and Lines of Defense
+
+- **First line:** Fraud Operations and Data Science run Shield and its controls.
+- **Second line:** Model Risk, Privacy, and AML Compliance set standards, challenge results, and own validation.
+- **Third line:** Internal Audit includes Shield in its next model risk or fraud program audit.
+
 **Reviews:** monthly Fraud Model Committee (Fraud Ops, Data Science, Model Risk, Privacy, AML). Quarterly report to the Risk Committee and the partner bank. **Material change** (new model version, new data, new threshold) means the risk assessment is updated within 45 days (11 CCR 7155) and the DPIA is reviewed.
+
+### 12.4 AI Incident Response and Shutdown
+
+An **AI incident** is any event where Shield causes or could cause real harm at scale. Examples: hold rate up more than 50% in a day, a confirmed fairness trigger, Clearmark reporting a data breach, or scores that stop making sense after a model update.
+
+1. **Declare:** the Head of Fraud Operations declares the incident and opens a record in the incident register.
+2. **Investigate:** Data Science reports the likely cause within **4 hours**.
+3. **Decide on shutdown:** the Head of Fraud Operations and the CISO decide whether to use the **kill switch** and fall back to the rules engine (B10).
+4. **Protect customers:** release wrongly held payments first. Customer messages use pre-approved templates that Counsel has checked for SAR confidentiality.
+5. **Privacy check:** Privacy Counsel assesses breach notice duties, including GDPR Art. 33 and 34 for EU data.
+6. **Learn:** post-incident review within **10 business days**, with updates to the risk register, thresholds, or training.
+
+### 12.5 Regulatory Change
+
+Privacy Counsel and the BSA/AML Officer check for new CPPA rules, EDPB guidance, EU AI Act guidance, and FinCEN or partner bank expectations **every month**. Any change that affects Shield is a **material change** for the risk assessment update above.
 
 ## 13. Scenario Testing
 
@@ -394,12 +447,54 @@ I ran four situations through the first draft of this assessment. Where it did n
 **Approve Harborline Shield with conditions.**
 
 - **Do not start training** until B4 is signed.
-- **Do not launch** until B1 to B12 are complete and shadow mode results are reviewed by the Fraud Model Committee.
+- **Do not launch** until B1 to B12, B14, and B15 are complete and shadow mode results are reviewed by the Fraud Model Committee.
 - **Open item:** Fraud Operations to agree a surge staffing plan before the first holiday season after launch.
 
 If validation shows fairness or accuracy problems that can't be fixed before launch, I recommend launching with **step-ups only and no holds**, which lowers the impact of AI2 and AI4.
 
-## 15. References
+## 15. Standards Alignment
+
+### 15.1 How I Used These Standards
+
+I checked this assessment against the published domains of **IAPP** (privacy and AI governance) and **ISACA** (IT risk and governance), alongside the legal analysis and the NIST AI RMF mapping in Section 9.
+
+- This is my own **self-assessment crosswalk**. It is not a certification, an audit opinion, or a claim that the assessment is "compliant with" any association standard.
+- IAPP and CRISC items come from the **public bodies of knowledge and exam outlines**. COBIT 2019 names come from ISACA's published outlines; the full COBIT text is a paid publication.
+
+### 15.2 Crosswalk
+
+| Standard and domain | What it covers | Where this assessment covers it |
+|---|---|---|
+| **IAPP AIGP III.A and IV.B** Impact assessment and design | Define the business context and use case; perform or review an impact assessment; review vendor or licensing terms | Sections 2, 5, 7, and 10 |
+| **IAPP AIGP III.B** Data for training and testing | Lawful rights to use data; data quality; lineage and provenance; bias and validation testing | Sections 3, 4, and 6.1; actions B5, B6, B14 |
+| **IAPP AIGP III.C and IV.C** Release, monitoring, and use | Continuous monitoring; audits and security testing; incident management; external communication; controls to deactivate the system; limits on secondary uses | Sections 4 (use limits), 7, 12, and actions B10, B15 |
+| **IAPP AIGP II.A and II.C** Privacy and AI laws | Automated decision making, impact assessments, and risk classification under AI laws such as the EU AI Act | Sections 3 and 5 |
+| **IAPP AIGP II.D** Standards and tools | NIST AI Risk Management Framework core functions, categories, and subcategories | Section 9 |
+| **IAPP CIPM V.C** Continuous assessment | Purpose and life cycle of each assessment type (for example PIA, DPIA, TIA) | This assessment; Section 12 (45-day update after material change) |
+| **IAPP CIPM IV.B** Privacy by design | Integrate privacy into the system development life cycle | Section 4 (data minimization); action B6 shadow mode |
+| **IAPP CIPP/US Domain V** State privacy laws | Risk assessments and automated decision-making rules, including California | Sections 3.1 and 5.1 |
+| **IAPP CIPP/E II.C and IV.B** GDPR | Rights related to automated decision making; DPIAs | Sections 5.2 and 11 (B3) |
+| **ISACA CRISC Domain 1B** Risk governance | Lines of defense; risk appetite and tolerance; legal requirements | Sections 8, 10.1, and 12.3 |
+| **ISACA CRISC Domain 2** Risk assessment | Risk scenarios, risk register, inherent and residual risk | Sections 10 and 13 |
+| **ISACA CRISC Domain 3** Risk response and reporting | Response options; vendor risk; control testing; KRIs, KCIs, and KPIs; heat maps | Sections 7, 10.4, 11, 12.1, and 12.2 |
+| **ISACA CRISC Domain 4A** Technology | System development life cycle; data life cycle management; emerging technologies | Sections 2, 4, and 11 |
+| **COBIT 2019 APO12** Managed Risk | Collect data, analyze risk, maintain a risk profile, articulate risk, action portfolio, and respond to risk | Sections 10 to 12 |
+| **COBIT 2019 APO10** Managed Vendors | Manage vendor contracts and vendor risk; monitor vendor performance and compliance | Section 7; action B4 |
+| **COBIT 2019 MEA03** Managed Compliance With External Requirements | Identify external requirements, respond to them, and confirm compliance | Sections 3, 5, 8, and 12.5 |
+
+### 15.3 Gaps Found and Fixed in Version 2
+
+| Gap found | Standard | Fix |
+|---|---|---|
+| No data lineage or label quality check | AIGP III.B | Section 4; action B14 |
+| No limit on other uses of Shield scores | AIGP IV.C | Use limits in Section 4 |
+| No AI incident steps or customer messages | AIGP III.C and IV.C; CIPM VI.B | Section 12.4; action B15 |
+| Metrics not split into KRIs and control indicators | CRISC Domain 3C | Sections 12.1 and 12.2 |
+| No lines of defense | CRISC Domain 1B | Section 12.3 |
+| No check that controls work after launch | CRISC Domain 3B | Action B16 (90-day review) |
+| No regulatory change check | CIPM II.C; COBIT MEA03 | Section 12.5 |
+
+## 16. References
 
 - [CCPA regulations, including ADMT and risk assessment rules (effective January 1, 2026)](https://cppa.ca.gov/regulations/)
 - [California Civil Code 1798.145 (exemptions)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.145)
@@ -412,3 +507,8 @@ If validation shows fairness or accuracy problems that can't be fixed before lau
 - [31 CFR 1010.430 (BSA record retention)](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.430)
 - [FinCEN and federal agencies, Joint Statement on Innovative Efforts to Combat Money Laundering and Terrorist Financing (December 3, 2018)](https://www.fincen.gov/news/news-releases/treasurys-fincen-and-federal-banking-agencies-issue-joint-statement-encouraging)
 - [Federal Reserve SR 26-2, interagency model risk management guidance](https://www.federalreserve.gov/supervisionreg/srletters/srletters.htm)
+- [IAPP AIGP Body of Knowledge, version 2.1 (effective February 2, 2026)](https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt0d33152fd20bc134/AIGP_Cert%20BOK.pdf)
+- [IAPP CIPM Body of Knowledge and Exam Blueprint, version 4.2.0 (effective September 1, 2025)](https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt39d7942c0a9a9f0f/CIPM_BoK_EBP.pdf)
+- [ISACA CRISC Exam Content Outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline)
+- [ISACA, Evaluating Business Service Continuity and Availability Using COBIT 2019 (lists APO10 and APO12 practices)](https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019)
+- [ISACA, Defining Target Capability Levels in COBIT 2019 (lists all 40 objectives, including MEA03)](https://www.isaca.org/resources/news-and-trends/industry-news/2019/defining-target-capability-levels-in-cobit-2019-a-proposal-for-refinement)

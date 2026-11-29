@@ -1,6 +1,6 @@
 # Portfolio Sample: Vendor Privacy & Security Risk Review (NIST C-SCRM)
 
-*Prepared by Alexandra Sanchez | November 2026 | Version 3*
+*Prepared by Alexandra Sanchez | November 2026 | Version 4*
 
 **Portfolio sample notice:** This is a **portfolio sample using a fictional company and a fictional vendor**. Harborline Financial, Inc., Tidewell Software, Inc., and all names, figures, findings, and dates below are invented for illustration. Any resemblance to real organizations is coincidental. This document is not legal advice.
 
@@ -23,7 +23,7 @@
 | **Overall rating** | 🟥 **16 Critical** | 🟨 **8 Moderate** |
 | **Risks outside tolerance** | 6 of 9 (2 outside appetite) | **0 of 9** |
 
-**Decision:** **Approve with conditions.** Sign after A1 to A3. Go live after A5 to A9, A12, and A13.
+**Decision:** **Approve with conditions.** Sign after A1 to A3. Go live after A5 to A9, A12 to A14, and A16.
 
 **Top actions:**
 
@@ -61,11 +61,18 @@
   - [9.1 Required Terms](#91-required-terms)
   - [9.2 Negotiation Fallback Positions](#92-negotiation-fallback-positions)
 - [10. Ongoing Monitoring and Triggers](#10-ongoing-monitoring-and-triggers)
+  - [10.1 Triggers](#101-triggers)
+  - [10.2 Key Risk Indicators](#102-key-risk-indicators)
+  - [10.3 Control Validation Before Go-Live](#103-control-validation-before-go-live)
 - [11. Framework and Legal Mapping](#11-framework-and-legal-mapping)
 - [12. Owners and Follow-Up Actions](#12-owners-and-follow-up-actions)
 - [13. Scenario Testing](#13-scenario-testing)
 - [14. Recommendation](#14-recommendation)
-- [15. References](#15-references)
+- [15. Standards Alignment](#15-standards-alignment)
+  - [15.1 How I Used These Standards](#151-how-i-used-these-standards)
+  - [15.2 Crosswalk](#152-crosswalk)
+  - [15.3 Gaps Found and Fixed in Version 4](#153-gaps-found-and-fixed-in-version-4)
+- [16. References](#16-references)
 
 ## 1. Author Note
 
@@ -75,7 +82,7 @@ My background is in **compliance program work, Trust & Safety, AML, and legal op
 
 I structured the due diligence around NIST SP 1326, **NIST Cybersecurity Supply Chain Risk Management: Due Diligence Assessment Quick-Start Guide** (final, July 2026), and mapped the privacy findings to the CCPA/CPRA, GDPR Article 28, and the GLBA Safeguards Rule.
 
-I tested the process against **four realistic scenarios** (Section 13) and checked every citation against the primary source. Version 3 adds the one-page summary above.
+I tested the process against **four realistic scenarios** (Section 13) and checked every citation against the primary source. Version 4 maps the review to **IAPP and ISACA** domains (Section 15) and adds key risk indicators, control testing before go-live, and lines of defense.
 
 The questionnaire and scoring workbook I use for this kind of review is here: [Vendor Due Diligence Questionnaire and Scoring template](https://docs.google.com/spreadsheets/d/19WzvBcDLakVGSMFDHd2FjtxeV9tpiNxpnI6-tTYQoYM/edit). It uses the same scoring, bands, and heat map as this document.
 
@@ -135,6 +142,8 @@ The guide asks each organization to **define its own levels of concern** based o
 | Free-text ticket content | Anything a customer types, which can include full card numbers or Social Security numbers | Customer messages | **High** (unpredictable) |
 | Support agent data | Agent names, work emails, performance metrics | Harborline and its outsourced support partner | **Low to Moderate** |
 | Technical metadata | IP address, device type, browser, chat transcripts and timestamps | Tidewell widgets | **Moderate** |
+
+**Classification:** under Harborline's data classification scheme, identity documents, account details, and free-text tickets are **Restricted**; identifiers and technical metadata are **Confidential**; agent data is **Internal**. Restricted data drives the controls in Section 9.
 
 **Data subjects:** US customers (CCPA and GLBA), Irish customers (GDPR), and support agents (employee and contractor data).
 
@@ -360,6 +369,8 @@ If Tidewell reaches a walk-away point, I escalate to the **CISO and CPO** with a
 
 Approval is not the end of the review. These **triggers** reopen the assessment, each with an owner and a deadline.
 
+### 10.1 Triggers
+
 | Trigger | Required response | Owner | Timeline |
 |---|---|---|---|
 | **New or changed subprocessor notice** | Check location, data accessed, and security evidence; confirm transfer mechanism (SCCs if outside the EU or an adequate country) and CCPA flow-down terms; re-score R7 and R8; object in writing if outside tolerance | Vendor Risk Analyst, EU DPO | Triage in **5 business days**; decision before the 30-day notice ends |
@@ -367,6 +378,38 @@ Approval is not the end of the review. These **triggers** reopen the assessment,
 | **Qualified SOC 2 opinion or new exceptions** | Request remediation plan and compensating evidence; re-score R3 | Vendor Risk Analyst | 30 days |
 | **Feature changes** (for example, enabling reply suggestions) | Privacy review before enablement; update the data flow | Privacy Counsel, Security Engineering | Before enablement |
 | **Annual reassessment** | Refresh NIST due diligence, evidence, and register | Vendor Risk Analyst | Every 12 months |
+| **Quarterly service review** | Review SLA and uptime, incidents, help with DSRs (10 business day term), access review results, open actions, and KRIs (Section 10.2) | Vendor Risk Analyst, Support Operations Manager | Every quarter |
+| **Change in law or regulator guidance** (for example, a court ruling on the EU-US Data Privacy Framework or new CPPA rules) | Check whether contract terms, transfer mechanism, or ratings need to change; update Section 11 | Privacy Counsel | Within 30 days |
+
+### 10.2 Key Risk Indicators
+
+These KRIs tell us early when a risk is moving back toward tolerance. A **red** reading means the risk is re-scored and reported to the Third-Party Risk Committee at its next meeting, or within 5 business days if it affects R1 or R3.
+
+| KRI | Risk | Amber | Red | Source and frequency | Control owner |
+|---|---|---|---|---|---|
+| Sampled tickets with a full card number or SSN still visible | R1 | Over 0.5% | Over 2% | Sample of 200 tickets, monthly | Support Operations Manager |
+| Vendor access sessions without approval or past their time limit | R3 | 1 | More than 1, or any unlogged session | Tidewell access log, monthly | IT, Identity and Access Management |
+| SOC 2 exceptions past their remediation date | R3 | 1 | 2 or more | Bridge letters and SOC 2 report | Vendor Risk Analyst |
+| API calls returning data older than 90 days | R4 | Any | Repeat after a fix | API logs, monthly | IT, Identity and Access Management |
+| Tickets past 25 months not deleted | R6 | Any | Over 100 | Retention report, monthly | Privacy Operations Lead |
+| Vendor help with DSRs (business days) | R6 | Over 7 | Over 10 | DSR tracker, monthly | Privacy Operations Lead |
+| Notice given for subprocessor changes (days) | R8 | Under 45 | Under 30 | Subprocessor notices | Vendor Risk Analyst |
+| Monthly uptime | R9 | Under 99.9% | Under 99.5% | Tidewell status reports | Support Operations Manager |
+
+### 10.3 Control Validation Before Go-Live
+
+A control is not done when it is configured. It is done when **someone other than the control owner** has tested it and filed the evidence (action A16).
+
+| Control (action) | Test | Evidence | Tester |
+|---|---|---|---|
+| Redaction (A5) | Send 50 test tickets with dummy card numbers, SSNs, and bank account numbers through each channel; confirm all are masked before storage | Test log and screenshots | Privacy Operations Analyst |
+| API scope (A6) | Call the integration with an agent token and confirm only 90 days of transactions and dispute status come back | API test record | Security Engineering |
+| Access (A7) | Confirm Northbay agents can sign in only through SSO with MFA; request Tidewell support access without approval and confirm it is blocked | Access test record | Security Engineering |
+| Retention and deletion (A8) | Run an end-to-end deletion of a test customer, including attachments, and get the backup purge date in writing | Deletion confirmation and certificate | Vendor Risk Analyst |
+| EU region (A9) | Confirm EU tenant data, backups, and logs sit in the EU region | Tidewell configuration report | EU DPO office |
+| Email fallback (A13) | Tabletop exercise: Tidewell is down for 6 hours on a Monday | Exercise notes and runbook updates | Vendor Risk Analyst (observer) |
+
+The Director of Customer Support signs go-live only after the Vendor Risk Analyst confirms every test in this table passed.
 
 ## 11. Framework and Legal Mapping
 
@@ -396,8 +439,19 @@ Approval is not the end of the review. These **triggers** reopen the assessment,
 | A11 | Schedule **annual reassessment** and monitor subprocessor notices (Section 10) | Vendor Risk Analyst (author) | Recurring, every 12 months | Ongoing | R8 |
 | A12 | Confirm processor terms and **SCCs with Northbay** for Philippines access to EU data | EU Data Protection Officer | Jan 22, 2027 | **Before go-live** | R7 |
 | A13 | Confirm RTO and RPO in the contract and document the email fallback runbook | Support Operations Manager | Jan 22, 2027 | **Before go-live** | R9 |
+| A14 | **Train support agents**, including Northbay, on redaction, not asking for full card numbers, and spotting privacy requests | Support Operations Manager | Jan 22, 2027 | **Before go-live** | R1 |
+| A15 | Write an **exit plan**: data export format, deletion steps, and who does what at contract end | Vendor Risk Analyst (author) | Feb 26, 2027 | After go-live | R6 |
+| A16 | Run the **control validation tests** in Section 10.3 and file the evidence | Vendor Risk Analyst (author) | Jan 29, 2027 | **Before go-live** | R1, R3, R4, R6, R7, R9 |
 
 **Accountable executive:** Director of Customer Support (business owner). Risk acceptance follows the approval authority in Section 7.2.
+
+**Lines of defense:**
+
+- **First line:** Customer Support owns these risks and runs the day-to-day controls (redaction, access reviews, retention).
+- **Second line:** Vendor Risk, Privacy, and Security set the standards, challenge the ratings, and monitor the KRIs.
+- **Third line:** Internal Audit can test the vendor program independently. Tidewell should be in scope for the next third-party risk audit.
+
+**Reporting:** the Vendor Risk Analyst reports the register, KRIs, and open actions to the **Third-Party Risk Committee** every quarter. Any High or Critical residual risk for a Tier 1 vendor also goes on the **enterprise risk register** reviewed by the Risk Committee.
 
 ## 13. Scenario Testing
 
@@ -417,12 +471,58 @@ I tested this review against four realistic situations to see whether the proces
 **Approve Tidewell Desk with conditions.** The service meets a real business need and the vendor shows a reasonable security baseline, but the template terms and default settings are not acceptable for Harborline's data.
 
 - **Do not sign** until actions A1 to A3 are complete.
-- **Do not go live** until actions A5 to A9, A12, and A13 are complete.
+- **Do not go live** until actions A5 to A9, A12 to A14, and A16 are complete.
 - **Do not enable reply suggestions** until action A4 is complete.
 
 If Tidewell reaches any walk-away point in Section 9.2, I recommend escalating to the **CISO and CPO** and evaluating an alternative vendor.
 
-## 15. References
+## 15. Standards Alignment
+
+### 15.1 How I Used These Standards
+
+After Version 3, I checked this review against the published domains of two professional associations, **IAPP** (privacy) and **ISACA** (IT risk and governance), alongside the NIST and legal mappings in Section 11.
+
+- This is my own **self-assessment crosswalk**. It is not a certification, an audit opinion, or a claim that the review is "compliant with" any association standard.
+- IAPP and CRISC items come from the **public bodies of knowledge and exam outlines**. COBIT 2019 practice names come from ISACA's published outlines. The full COBIT 2019 and Risk IT texts, and ISO 31000, are paid publications, so I did not rely on their detailed wording.
+
+### 15.2 Crosswalk
+
+| Standard and domain | What it covers | Where this review covers it |
+|---|---|---|
+| **IAPP CIPM III.A** Document data governance systems | Map data inventories and flows; gap analysis against laws and standards | Sections 4.1 to 4.3, 5, and 11 |
+| **IAPP CIPM III.B** Evaluate processors and third-party vendors | Risks of outsourcing personal data, contract requirements, international transfer rules | Sections 4.3, 8, and 9; risks R2, R7, R8 |
+| **IAPP CIPM III.D** Evaluate technical controls | Limits on use and retention; location of data and cross-border flows | Risks R4, R6, R7; actions A6, A8, A9 |
+| **IAPP CIPM IV.A and IV.C** Protecting personal data | Classify data; access controls; check that safeguards such as vendor contracts are applied | Section 4.1 classification; Section 9.1; Section 10.3 tests |
+| **IAPP CIPM II.D** Training and awareness | Targeted training for employees and contractors | Action A14 (in-house and Northbay agents) |
+| **IAPP CIPM V.B and V.C** Audit and continuous assessment | Compliance monitoring through audits; ongoing risk assessments | Sections 7.2 (review cadence), 10, and 12 (third line) |
+| **IAPP CIPM VI.B** Incident handling | Incident procedures and stakeholder communication | Section 10.1 incident trigger; Scenario S4 |
+| **IAPP CIPP/US I.C** Information management | Vendor risk management, data processing agreements, incident response, SCCs and the Data Privacy Framework | Sections 9 and 10 |
+| **ISACA CRISC Domain 1B** Risk governance | Lines of defense; risk profile; risk appetite and tolerance; legal and contractual requirements | Sections 7, 11, and 12 |
+| **ISACA CRISC Domain 2** Risk assessment | Risk scenarios, risk register, analysis methods, inherent and residual risk | Sections 6 and 13 |
+| **ISACA CRISC Domain 3A** Risk response | Response options; risk and control ownership; vendor and supply chain risk; exceptions | Sections 6.1, 7.2, 7.3, 9.2, and 10.2 |
+| **ISACA CRISC Domain 3B** Control design and implementation | Control design and selection; control testing methods | Sections 9.1 and 10.3 |
+| **ISACA CRISC Domain 3C** Risk monitoring and reporting | Action plans; KRIs, KCIs, and KPIs; heat maps and dashboards | Sections 6.3, 10.2, and 12 |
+| **COBIT 2019 APO10** Managed Vendors | APO10.01 identify and evaluate vendor relationships and contracts; APO10.03 manage vendor relationships and contracts; APO10.04 manage vendor risk; APO10.05 monitor vendor performance and compliance | Section 3.1 (tiering), Sections 6 to 9, Section 10.1 quarterly review, action A15 exit plan |
+| **COBIT 2019 APO12** Managed Risk | APO12.01 collect data; APO12.02 analyze risk; APO12.03 maintain a risk profile; APO12.04 articulate risk; APO12.05 define a risk management action portfolio; APO12.06 respond to risk | Sections 5, 6, 7, 12, and 13 |
+| **COBIT 2019 MEA03** Managed Compliance With External Requirements | Identify external requirements, respond to them, and confirm compliance | Sections 9.1 and 11; Section 10.1 change-in-law trigger |
+| **ISO 31000:2018** Risk management guidelines | Identify, analyze, evaluate, treat, monitor, and communicate risk | Section 6.1 cycle, Section 10, and Section 12 reporting |
+
+**COBIT note:** APO10.02 (select vendors) is out of scope. Procurement had already chosen Tidewell before this review.
+
+### 15.3 Gaps Found and Fixed in Version 4
+
+| Gap found | Standard | Fix |
+|---|---|---|
+| No key risk indicators | CRISC 3C; COBIT APO12.04 | Section 10.2 KRIs with amber and red thresholds and control owners |
+| Controls not tested before go-live | CRISC 3B (control testing) | Section 10.3 tests by someone other than the control owner; action A16 |
+| No lines of defense or reporting path | CRISC 1B | Section 12 lines of defense and reporting |
+| No regular vendor performance review | COBIT APO10.05 | Quarterly service review trigger (Section 10.1) |
+| No check for changes in law | CIPM II.C; COBIT MEA03 | Change-in-law trigger (Section 10.1) |
+| No training for agents | CIPM II.D | Action A14 |
+| No exit plan | COBIT APO10.03 | Action A15 |
+| Data sensitivity not tied to a classification scheme | CIPM IV.A | Classification note in Section 4.1 |
+
+## 16. References
 
 - [NIST SP 1326, NIST Cybersecurity Supply Chain Risk Management: Due Diligence Assessment Quick-Start Guide (final, July 8, 2026)](https://csrc.nist.gov/pubs/sp/1326/final)
 - [NIST SP 1326 PDF (DOI 10.6028/NIST.SP.1326)](https://doi.org/10.6028/NIST.SP.1326)
@@ -433,3 +533,9 @@ If Tidewell reaches any walk-away point in Section 9.2, I recommend escalating t
 - [GDPR full text (Regulation (EU) 2016/679)](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
 - [European Commission, Standard Contractual Clauses (Decision (EU) 2021/914)](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/standard-contractual-clauses-scc_en)
 - [FTC Safeguards Rule (16 CFR Part 314)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314)
+- [IAPP CIPM Body of Knowledge and Exam Blueprint, version 4.2.0 (effective September 1, 2025)](https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt39d7942c0a9a9f0f/CIPM_BoK_EBP.pdf)
+- [IAPP CIPP/US Body of Knowledge, version 2.6.1 (effective September 1, 2025)](https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt5ce0594463e20917/IAPP_Training-CIPPUS_BOK.pdf)
+- [ISACA CRISC Exam Content Outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline)
+- [ISACA, Evaluating Business Service Continuity and Availability Using COBIT 2019 (lists APO10 and APO12 practices)](https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019)
+- [ISACA, Defining Target Capability Levels in COBIT 2019 (lists all 40 objectives, including MEA03)](https://www.isaca.org/resources/news-and-trends/industry-news/2019/defining-target-capability-levels-in-cobit-2019-a-proposal-for-refinement)
+- [ISO 31000:2018 Risk management, Guidelines (ISO overview page)](https://www.iso.org/standard/65694.html)

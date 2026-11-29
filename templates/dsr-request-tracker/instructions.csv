@@ -16,3 +16,10 @@ Deadline rules used
 "Other US state requests: 45 days default, 90 with extension. Check the specific state law."
 "Internal targets: CCPA 30 days, GDPR 21 days, opt-outs 5 business days."
 Holidays tab: US federal holidays for 2026 and 2027. Add your EU affiliate's public holidays for GDPR cases.
+""
+""
+""
+Version 2 additions
+"6. Intake Log columns AD to AF: log any complaint about our handling, and record whether the case was picked for the monthly QA sample and whether it passed. The QA reviewer must not have worked the case."
+7. Dashboard: QA pass rate (target 95%) and complaints received.
+"8. Standards Alignment tab: how the tracker maps to IAPP and ISACA domains. This is a self-assessment crosswalk, not a certification."

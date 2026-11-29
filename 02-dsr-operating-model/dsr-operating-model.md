@@ -1,6 +1,6 @@
 # Portfolio Sample: Data Subject Rights Operating Model
 
-*Prepared by Alexandra Sanchez | November 2026 | Version 3*
+*Prepared by Alexandra Sanchez | November 2026 | Version 4*
 
 **Portfolio sample notice:** This is a **portfolio sample using a fictional company**. Harborline Financial, Inc. and all names, systems, volumes, and targets below are invented for illustration. Any resemblance to real organizations is coincidental. This document is not legal advice.
 
@@ -55,10 +55,23 @@
 - [10. Process Flow](#10-process-flow)
 - [11. Decisions, Exceptions, and Denials](#11-decisions-exceptions-and-denials)
 - [12. Completion Evidence and Recordkeeping](#12-completion-evidence-and-recordkeeping)
-- [13. Metrics and KPIs](#13-metrics-and-kpis)
-- [14. Scenario Testing](#14-scenario-testing)
-- [15. Building This Model Further](#15-building-this-model-further)
-- [16. References](#16-references)
+- [13. Metrics, KRIs, and Reporting](#13-metrics-kris-and-reporting)
+  - [13.1 Key Performance Indicators](#131-key-performance-indicators)
+  - [13.2 Key Risk Indicators](#132-key-risk-indicators)
+- [14. Process Risk Assessment](#14-process-risk-assessment)
+- [15. Program Governance and Assurance](#15-program-governance-and-assurance)
+  - [15.1 Lines of Defense and Reporting](#151-lines-of-defense-and-reporting)
+  - [15.2 Training](#152-training)
+  - [15.3 Quality Assurance and Testing](#153-quality-assurance-and-testing)
+  - [15.4 Complaints and Incidents](#154-complaints-and-incidents)
+  - [15.5 Regulatory Change and Notice Alignment](#155-regulatory-change-and-notice-alignment)
+- [16. Scenario Testing](#16-scenario-testing)
+- [17. Standards Alignment](#17-standards-alignment)
+  - [17.1 How I Used These Standards](#171-how-i-used-these-standards)
+  - [17.2 Crosswalk](#172-crosswalk)
+  - [17.3 Gaps Found and Fixed in Version 4](#173-gaps-found-and-fixed-in-version-4)
+- [18. Building This Model Further](#18-building-this-model-further)
+- [19. References](#19-references)
 
 ## 1. Author Note
 
@@ -68,7 +81,7 @@ My background in **compliance operations, Trust & Safety, AML, and legal operati
 
 The company is the same fictional fintech from my vendor risk review sample, **Harborline Financial, Inc.**, so the two samples connect: the support platform assessed there appears here as one of the systems that DSRs must reach.
 
-I ran **four realistic requests through the process** (Section 14) and checked every citation against the primary source. Version 3 adds the one-page summary above.
+I ran **four realistic requests through the process** (Section 16) and checked every citation against the primary source. Version 4 maps the model to **IAPP and ISACA** domains (Section 17) and adds a scored risk register, KRIs, training, quality checks, complaints handling, and regulatory change steps.
 
 Two working tools go with this model: the [DSR Request Tracker template](https://docs.google.com/spreadsheets/d/19B_av32rdwCk5YAaD09-U90qVH3_b23bq96VRJvhu9c/edit), which calculates every deadline in Section 7, and my sample request letters (deletion partial denial and GDPR identity request).
 
@@ -167,17 +180,19 @@ Clarify scope early, within the acknowledgement window, so the team does not ove
 | Scope clarification | A | R | C |  |  |  | C (EU) |
 | GLBA and exemption review | C | R | **A** |  |  |  | C (EU) |
 | Data search and collection | A | R |  |  | **R** |  |  |
-| Deletion or correction in systems | A | C |  |  | **R** |  |  |
-| Vendor and recipient notification | A | R | C |  | C |  |  |
+| Deletion or correction | A | C |  |  | **R** |  |  |
+| Vendor notification | A | R | C |  | C |  |  |
 | Extension decision | C | R | **A** |  |  |  | C (EU) |
 | Response review and approval | C | R | **A** |  |  |  | C (EU) |
 | Secure delivery to requester | A | R |  |  |  | C |  |
 | Denials and exceptions | C | R | **A** |  |  |  | C (EU) |
 | Missed deadline incident | **A** | R | C | C | C |  | C (EU) |
 | Metrics and reporting | **A** | R | I | I | I |  | I |
-| Annual program review | R | C | **A** | C | C | C | C |
+| Complaints | **A** | R | C | C |  |  | C (EU) |
+| QA sampling | **A** | R | I |  |  |  | I |
+| Annual review | R | C | **A** | C | C | C | C |
 
-**One accountable owner per activity.** The Privacy Ops Lead owns the program day to day. Privacy Counsel is accountable for legal judgments. "Support" means Customer Support. "System Owners" means the Engineering and Data teams for each system in Section 8.
+**One accountable owner per activity.** The Privacy Ops Lead owns the program day to day. Privacy Counsel is accountable for legal judgments. "Support" means Customer Support. "System Owners" means the Engineering and Data teams for each system in Section 8. QA sampling is done by an analyst who did not work the case.
 
 ## 7. Deadline Tracking
 
@@ -243,6 +258,7 @@ The DSR workflow relies on Harborline's **data map**, which lists each system th
 5. The analyst **redacts other people's data** (GDPR Art. 15(4)).
 6. **Privacy Counsel** reviews any partial denial, exemption, or extension.
 7. The response goes out through the **secure Privacy Center inbox** or an encrypted download link that expires after 14 days.
+8. The analyst **checks the delivery address** against the verified record before sending. A response sent to the wrong person is a privacy incident (Section 15.4).
 
 ## 10. Process Flow
 
@@ -295,7 +311,9 @@ Each closed case must contain:
 
 Records are kept for **at least 24 months** (11 CCR 7101), in a ticket or log format, with access limited to Privacy Operations and Legal. Record data is **not used for any other purpose** except reviewing and improving the DSR process.
 
-## 13. Metrics and KPIs
+## 13. Metrics, KRIs, and Reporting
+
+### 13.1 Key Performance Indicators
 
 | Metric | Definition | Target |
 |---|---|---|
@@ -309,10 +327,80 @@ Records are kept for **at least 24 months** (11 CCR 7101), in a ticket or log fo
 | **Routing time from support** | Hours from support ticket to DSR case | Under 24 hours |
 | **System task overdue rate** | System tasks past due date | Under 10% |
 | **Missed deadline incidents** | Count and root cause | Zero; every incident reviewed |
+| **QA pass rate** | Sampled cases that pass the QA checklist (Section 15.3) | 95% or higher |
+| **Complaints** | Complaints about our handling, by reason | Tracked monthly; each one reviewed |
+
+### 13.2 Key Risk Indicators
+
+KPIs show how we did. **KRIs** warn that a risk in Section 14 is getting worse. A red reading goes to Privacy Counsel within 2 business days.
+
+| KRI | Risk | Amber | Red | Response |
+|---|---|---|---|---|
+| Open cases within 5 days of the legal deadline | D1 | 3 | 5 or more | Reassign work; decide on extensions while still valid |
+| Support tickets routed after 24 hours (per month) | D1 | 2 | 5 or more | Retrain the team involved; check the keyword rule |
+| High-risk requests failing step-up verification (per month) | D2 | 3 | 6 or more | Security reviews for a pattern of attacks |
+| QA failures on disclosure or redaction | D3, D5 | 1 | 2 or more | Pause the analyst's releases pending review |
+| Responses sent to the wrong person | D5 | Not used | Any | Incident steps in Section 15.4 |
+| System tasks overdue | D6 | Over 10% | Over 20% | Privacy Ops Lead escalates to system owner's manager |
+
+**Reporting:** see Section 15.1.
 
 Businesses that handle the personal information of **10,000,000 or more consumers** in a calendar year must compile and publish annual request metrics under 11 CCR 7102. Harborline is below that threshold, but I designed these metrics so the same data can be reported if it grows.
 
-## 14. Scenario Testing
+## 14. Process Risk Assessment
+
+I scored the main risks in this process with the **same 5x5 method, bands, and tolerance** as my vendor risk review: **score = likelihood x impact**, with **1 to 4 Low**, **5 to 9 Moderate**, **10 to 14 High** (outside tolerance), and **15 to 25 Critical** (outside appetite). The one-page summary shows the residual results.
+
+| ID | Risk | Inherent | Main controls | Residual | Risk owner |
+|---|---|---|---|---|---|
+| D1 | **Missed deadline** from late routing | 🟧 12 High (L4 x I3) | Keyword routing, tracker flags, amber and red escalation, playbook (Sections 4, 7) | 🟨 6 Moderate (L2 x I3) | Privacy Ops Lead |
+| D2 | **Account takeover** through a fake request | 🟥 15 Critical (L3 x I5) | Verification standards, step-up MFA for high-risk requests, agent checks (Section 5) | 🟨 8 Moderate (L2 x I4) | Privacy Ops Lead, with Security |
+| D3 | **Over-disclosure** in a response | 🟧 12 High (L3 x I4) | 7024(d) exclusions, third-party redaction, Counsel review (Section 9) | 🟩 4 Low (L1 x I4) | Privacy Counsel |
+| D4 | **Wrong legal basis** for keeping data | 🟧 12 High (L3 x I4) | Decision table and Counsel sign-off (Section 11) | 🟩 4 Low (L1 x I4) | Privacy Counsel |
+| D5 | **Response sent to the wrong person** | 🟨 8 Moderate (L2 x I4) | Secure inbox or expiring link; delivery check; incident steps (Sections 9, 15.4) | 🟩 4 Low (L1 x I4) | Privacy Ops Lead |
+| D6 | **Deletion not finished** in a system or at a vendor | 🟨 9 Moderate (L3 x I3) | System tasks with due dates, owner confirmation, vendor confirmations (Sections 8, 12) | 🟨 6 Moderate (L2 x I3) | Privacy Ops Lead, System Owners |
+
+**Result:** before controls, **four risks are outside tolerance** (D2 outside appetite). With the controls in this model, **all six are within tolerance**. Each Moderate residual risk has a named owner and a KRI in Section 13.2.
+
+## 15. Program Governance and Assurance
+
+### 15.1 Lines of Defense and Reporting
+
+- **First line:** Privacy Operations, Customer Support, and system owners run the process every day.
+- **Second line:** Privacy Counsel and the EU DPO set the rules, approve exceptions, and review the KRIs.
+- **Third line:** Internal Audit, or an outside reviewer, tests the program once a year.
+
+**Reporting:** the Privacy Ops Lead sends a **monthly dashboard** (KPIs, KRIs, overdue cases, incidents) to Privacy Counsel. A **quarterly summary** goes to the Privacy Steering Committee and, for any risk above Moderate, to the Risk Committee.
+
+### 15.2 Training
+
+| Who | What they learn | When |
+|---|---|---|
+| **Customer Support agents** (including outsourced agents) | How to spot a privacy request in any form, tag and route it the same day, and never promise a deadline | At onboarding and once a year |
+| **Privacy Ops Analysts** | Verification, GLBA and AML exemptions, clock rules, letter templates, secure delivery | At onboarding, then quarterly refreshers on changes |
+| **System Owners** | Search, export, and deletion runbooks for their system | Once a year, and when a system changes |
+| **Privacy Counsel and EU DPO** | Changes in law and guidance (Section 15.5) | As changes happen |
+
+### 15.3 Quality Assurance and Testing
+
+- **Monthly sample:** an analyst who did not work the case reviews **10% of closed cases** (at least five) against a checklist: clock dates, verification, systems searched, decision basis, letter content, and delivery.
+- **Target:** 95% of sampled cases pass. A failed case gets a root cause and a fix, tracked in the monthly review.
+- **Annual review:** the third line tests a sample of cases end to end and checks that the RACI, templates, and tracker still match the law.
+- The DSR tracker records **QA sampled** and **QA result** for each case.
+
+### 15.4 Complaints and Incidents
+
+- **Complaints:** if a requester is unhappy with our response, the Privacy Ops Lead reviews the case within **5 business days** and replies in writing. Every complaint is logged in the tracker.
+- **Regulators:** the EU DPO handles any contact from the Irish Data Protection Commission. Privacy Counsel handles any contact from the California Privacy Protection Agency or the Attorney General.
+- **Incidents:** a response sent to the wrong person, or data disclosed that should not have been, is a **privacy incident**. It goes to the incident response plan the same day, and Privacy Counsel assesses breach notice duties, including GDPR Art. 33 and 34 for EU data.
+
+### 15.5 Regulatory Change and Notice Alignment
+
+- **Watch list:** Privacy Counsel checks for new CPPA regulations, new state privacy laws, and new EDPB guidelines **every month**.
+- **Updates:** any change to this model, the tracker, or the letters is made within **30 days** of the change being confirmed, and before its effective date where possible. The ADMT request rights (compliance by January 1, 2027) are the next known change.
+- **Privacy notices:** the online privacy policy must describe how to submit requests and how we verify them (11 CCR 7011). The EU privacy notice must list the GDPR rights (Art. 13(2)(b)). Privacy Ops checks both against this model **once a year**.
+
+## 16. Scenario Testing
 
 I ran four realistic requests through the first version of this model to see where it gave a clear answer and where it broke. Each fix is now built into the sections above.
 
@@ -325,11 +413,54 @@ I ran four realistic requests through the first version of this model to see whe
 
 **What the testing showed:** the model handled routine requests well, but edge cases exposed two accuracy errors (GDPR clock pauses and the EU legal basis for AML retention) and one gap (no recovery plan for a missed deadline). All three are fixed.
 
-## 15. Building This Model Further
+## 17. Standards Alignment
+
+### 17.1 How I Used These Standards
+
+I checked this model against the published domains of **IAPP** and **ISACA**, alongside the legal requirements in Section 3.
+
+- This is my own **self-assessment crosswalk**. It is not a certification, an audit opinion, or a claim that the model is "compliant with" any association standard.
+- IAPP and CRISC items come from the **public bodies of knowledge and exam outlines**. COBIT 2019 names come from ISACA's published outlines; the full COBIT text is a paid publication.
+
+### 17.2 Crosswalk
+
+| Standard and domain | What it covers | Where this model covers it |
+|---|---|---|
+| **IAPP CIPM VI.A** Respond to data subject access requests and privacy rights | Transparent notices that explain rights; handling access, rectification, objection, consent withdrawal, and complaints under global laws | Sections 3 to 12; Section 15.4 complaints; Section 15.5 notice check |
+| **IAPP CIPM II.A** Policies and processes | Plans for complaint procedures and data subject rights processes; retention and disposal | Sections 7, 11, 12, and 15.4 |
+| **IAPP CIPM II.B** Roles and responsibilities | Roles of the privacy team and stakeholders | Section 6 (RACI) |
+| **IAPP CIPM II.C** Metrics, audits, and tracking law changes | Metrics per audience; audits; monitoring changes in privacy law across jurisdictions | Sections 13, 15.1, 15.3, and 15.5 |
+| **IAPP CIPM II.D** Training and awareness | Targeted training for employees, managers, and contractors | Section 15.2 |
+| **IAPP CIPM III.A** Data governance | Data inventories, data flows, system integrations | Section 8 |
+| **IAPP CIPM V.A and V.B** Metrics and auditing | Metrics such as rights request response rates; compliance monitoring through audits | Sections 13 and 15.3 |
+| **IAPP CIPM VI.B** Incident handling | Incident procedures and records | Sections 7.3 and 15.4 |
+| **IAPP CIPP/US Domain V** State privacy laws | Data subject rights, exemptions, privacy notices | Sections 2, 3, 11, and 15.5 |
+| **IAPP CIPP/E II.C** Data subjects' rights | Access, rectification, erasure, restriction, objection, portability, and limits on rights | Sections 3, 7.2, and 11 |
+| **ISACA CRISC Domain 1** Governance | Roles and responsibilities; lines of defense; risk appetite and tolerance; legal requirements | Sections 3, 6, 14, and 15.1 |
+| **ISACA CRISC Domain 2** Risk assessment | Risk scenarios, risk register, inherent and residual risk | Sections 14 and 16 |
+| **ISACA CRISC Domain 3** Risk response and reporting | Risk and control ownership; control testing; KRIs and KPIs; dashboards | Sections 13, 14, and 15.3 |
+| **ISACA CRISC Domain 4B** Information security principles | Security and risk awareness training; data privacy and data protection principles | Sections 5, 9, and 15.2 |
+| **COBIT 2019 APO12** Managed Risk | Collect data, analyze risk, maintain a risk profile, articulate risk, and respond to risk | Sections 13 and 14 |
+| **COBIT 2019 MEA03** Managed Compliance With External Requirements | Identify external requirements, respond to them, and confirm compliance | Sections 3, 15.3, and 15.5 |
+
+### 17.3 Gaps Found and Fixed in Version 4
+
+| Gap found | Standard | Fix |
+|---|---|---|
+| Risks named but not scored | CRISC Domain 2; COBIT APO12.02 | Section 14 risk register on the same 5x5 scale |
+| KPIs but no KRIs | CRISC Domain 3C | Section 13.2 |
+| No complaint procedure | CIPM II.A and VI.A | Section 15.4; complaints KPI; RACI row |
+| No ongoing quality checks | CIPM V.B; CRISC Domain 3B | Section 15.3; QA columns in the tracker |
+| Training mentioned but not planned | CIPM II.D | Section 15.2 |
+| No check for changes in law | CIPM II.C; COBIT MEA03 | Section 15.5 |
+| Wrong-recipient response not linked to incident steps | CIPM VI.B | Section 9 step 8 and Section 15.4 |
+| No lines of defense or reporting path | CRISC Domain 1B | Section 15.1 |
+
+## 18. Building This Model Further
 
 My next step is to turn Section 8 into a full data map and Section 10 into a swimlane diagram. **[GRC Lab](https://grclab.io)** has hands-on project labs for this kind of work, such as data-flow maps and risk registers.
 
-## 16. References
+## 19. References
 
 - [California Privacy Protection Agency, CCPA regulations (effective January 1, 2026)](https://cppa.ca.gov/regulations/)
 - [California Civil Code 1798.145 (CCPA exemptions, extensions, and fees)](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.145)
@@ -340,3 +471,9 @@ My next step is to turn Section 8 into a full data map and Section 10 into a swi
 - [31 CFR 1010.430 (Bank Secrecy Act record retention)](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.430)
 - [Global Privacy Control](https://globalprivacycontrol.org)
 - [GRC Lab](https://grclab.io)
+- [IAPP CIPM Body of Knowledge and Exam Blueprint, version 4.2.0 (effective September 1, 2025)](https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt39d7942c0a9a9f0f/CIPM_BoK_EBP.pdf)
+- [IAPP CIPP/US Body of Knowledge, version 2.6.1 (effective September 1, 2025)](https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt5ce0594463e20917/IAPP_Training-CIPPUS_BOK.pdf)
+- [IAPP CIPP/E Body of Knowledge, version 1.3.3 (effective September 1, 2025)](https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blte39ae9567661b3d2/IAPP_Training-CIPPE_BOK.pdf)
+- [ISACA CRISC Exam Content Outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline)
+- [ISACA, Evaluating Business Service Continuity and Availability Using COBIT 2019 (lists APO12 practices)](https://www.isaca.org/resources/news-and-trends/industry-news/2020/evaluating-business-service-continuity-and-availability-using-cobit-2019)
+- [ISACA, Defining Target Capability Levels in COBIT 2019 (lists all 40 objectives, including MEA03)](https://www.isaca.org/resources/news-and-trends/industry-news/2019/defining-target-capability-levels-in-cobit-2019-a-proposal-for-refinement)

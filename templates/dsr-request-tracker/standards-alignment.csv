@@ -1,0 +1,16 @@
+Standards Alignment (self-assessment crosswalk),,
+Prepared by Alexandra Sanchez. This maps the tracker to published IAPP and ISACA domains. It is not a certification or a claim of compliance with any association standard.,,
+,,
+Tab or column,Standard and domain,What it supports
+Intake Log (A to Q),IAPP CIPM VI.A Respond to data subject access requests and privacy rights,"One record per request, from receipt to response"
+Intake Log (R to AC),IAPP CIPP/US Domain V and CIPP/E II.C (rights and deadlines),"Calculated legal deadlines, extensions, GDPR pauses, and flags"
+Intake Log (AD),IAPP CIPM II.A and VI.A (complaint procedures),Complaints about our handling
+Intake Log (AE to AF),IAPP CIPM V.B Audit the privacy program; ISACA CRISC Domain 3B Control testing,Monthly QA sample and result
+Dashboard,IAPP CIPM V.A Metrics (rights request response rates); ISACA CRISC Domain 3C KPIs and dashboards,"On-time rate, median days, extensions, QA pass rate, complaints"
+Holidays,COBIT 2019 MEA03 Managed compliance with external requirements,Business-day clocks that match the rules
+,,
+Sources,,
+"IAPP CIPM Body of Knowledge v4.2.0 (effective Sept. 1, 2025): https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt39d7942c0a9a9f0f/CIPM_BoK_EBP.pdf",,
+IAPP CIPP/US Body of Knowledge v2.6.1: https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt5ce0594463e20917/IAPP_Training-CIPPUS_BOK.pdf,,
+IAPP CIPP/E Body of Knowledge v1.3.3: https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blte39ae9567661b3d2/IAPP_Training-CIPPE_BOK.pdf,,
+ISACA CRISC Exam Content Outline: https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline,,

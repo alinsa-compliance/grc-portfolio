@@ -20,3 +20,8 @@ Sources the questions map to
 "NIST SP 1326, NIST Cybersecurity Supply Chain Risk Management: Due Diligence Assessment Quick-Start Guide (July 2026): https://csrc.nist.gov/pubs/sp/1326/final"
 "CCPA regulations, 11 CCR 7051 (service provider contracts), effective January 1, 2026: https://cppa.ca.gov/regulations/"
 GDPR Article 28 (processors) and Articles 44 to 46 (transfers): https://eur-lex.europa.eu/eli/reg/2016/679/oj
+""
+""
+Version 2 additions
+"7. Risk Register columns S to V: the control owner, a key risk indicator (KRI) with its red threshold, and the test that proves the control works before go-live. Someone other than the control owner should run the test."
+"8. Standards Alignment tab: how each tab maps to IAPP and ISACA domains. This is a self-assessment crosswalk, not a certification."
