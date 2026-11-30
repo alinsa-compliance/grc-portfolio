@@ -4,18 +4,11 @@ Work samples in privacy, vendor risk, and compliance operations. Each one is wri
 
 > **Portfolio sample notice:** every sample uses a **fictional company**, Harborline Financial, Inc. (about 1.8M US customers and about 40,000 Irish customers through Harborline Europe Ltd), and fictional vendors (Tidewell Software, Northbay Support Services, Clearmark Analytics). All names, figures, findings, and dates are invented. Nothing here is legal advice.
 
-## Projects
+## AI governance projects
 
 | # | Project | What it shows | Read it |
 |---|---|---|---|
-| 1 | **Vendor Privacy & Security Risk Review (NIST C-SCRM)** | Third-party due diligence on a support ticketing vendor: data flow mapping, NIST SP 1326 findings, a 5x5 risk register and heat map, risk appetite and tolerance, contract safeguards (11 CCR 7051, GDPR Art. 28, SCCs), a remediation plan, and scenario testing | [Markdown](01-vendor-risk-review/vendor-privacy-security-risk-review.md) / [Google Doc](https://docs.google.com/document/d/1PtQu8gHlEDuyKH5rEZKKUfyhp6BHSZqE4vgxFbmGUog/edit) |
-| 2 | **Data Subject Request (DSR) Operating Model** | An end-to-end CCPA and GDPR rights request process: intake channels, identity verification, authorized agents, deadlines and extensions, GLBA and BSA exemptions, RACI, KPIs, a missed-deadline playbook, and scenario testing | [Markdown](02-dsr-operating-model/dsr-operating-model.md) / [Google Doc](https://docs.google.com/document/d/1T-8uQ8Tiqgcah_j_iH2DC-08ys8-4P5-I1DlHxjWeGI/edit) |
 | 3 | **Privacy & AI Risk Impact Assessment: AI-Assisted Fraud Detection Feature** | A combined privacy and AI risk assessment of a vendor fraud model: CCPA ADMT and risk assessment rules, GDPR Art. 22 and DPIA, the EU AI Act fraud carve-out, NIST AI RMF mapping, fairness and human review controls, a risk register and heat map, and scenario testing | [Markdown](03-ai-fraud-risk-assessment/ai-fraud-detection-risk-impact-assessment.md) / [Google Doc](https://docs.google.com/document/d/1Hn0WrxyuY77GF8gscU2JyCZEPC1cKg26bO9xevO2_1U/edit) |
-| Supporting | **Sample Privacy Correspondence** | A CCPA deletion partial denial sent to an authorized agent, a GDPR request for additional ID, and a findings email to a vendor, each with a table explaining why it is worded the way it is | [Markdown](sample-letters/privacy-correspondence-samples.md) / [Google Doc](https://docs.google.com/document/d/1MIq2Erxn5qcf-fnuViY03cBHIq7BzgRlc57xsAw9xfU/edit) |
-
-## Compliance QA and knowledge management projects
-
-Each project below is a separate entry with its own folder and template. Each one ends with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-04 start -->
 ### 04. AI Assistant Output QA Program
@@ -26,6 +19,18 @@ A QA program for an internal generative AI assistant that answers employee polic
 - **Template:** [AI Assistant QA Test Set and Dashboard](templates/ai-assistant-qa-test-set/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1Hrq9ems8Z3_VFkLMMj1LL4qShgIqXz9NCBvVWnK21kg/edit)
 - **Referenced:** NIST AI RMF 1.0 and NIST AI 600-1, DOJ ECCP (September 2024), IAPP AIGP body of knowledge, OCC sampling handbook.
 <!-- project-04 end -->
+
+## Privacy and vendor risk projects
+
+| # | Project | What it shows | Read it |
+|---|---|---|---|
+| 1 | **Vendor Privacy & Security Risk Review (NIST C-SCRM)** | Third-party due diligence on a support ticketing vendor: data flow mapping, NIST SP 1326 findings, a 5x5 risk register and heat map, risk appetite and tolerance, contract safeguards (11 CCR 7051, GDPR Art. 28, SCCs), a remediation plan, and scenario testing | [Markdown](01-vendor-risk-review/vendor-privacy-security-risk-review.md) / [Google Doc](https://docs.google.com/document/d/1PtQu8gHlEDuyKH5rEZKKUfyhp6BHSZqE4vgxFbmGUog/edit) |
+| 2 | **Data Subject Request (DSR) Operating Model** | An end-to-end CCPA and GDPR rights request process: intake channels, identity verification, authorized agents, deadlines and extensions, GLBA and BSA exemptions, RACI, KPIs, a missed-deadline playbook, and scenario testing | [Markdown](02-dsr-operating-model/dsr-operating-model.md) / [Google Doc](https://docs.google.com/document/d/1T-8uQ8Tiqgcah_j_iH2DC-08ys8-4P5-I1DlHxjWeGI/edit) |
+| Supporting | **Sample Privacy Correspondence** | A CCPA deletion partial denial sent to an authorized agent, a GDPR request for additional ID, and a findings email to a vendor, each with a table explaining why it is worded the way it is | [Markdown](sample-letters/privacy-correspondence-samples.md) / [Google Doc](https://docs.google.com/document/d/1MIq2Erxn5qcf-fnuViY03cBHIq7BzgRlc57xsAw9xfU/edit) |
+
+## Compliance QA and knowledge management projects
+
+Projects 04, 05, and 06 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
