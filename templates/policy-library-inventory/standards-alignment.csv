@@ -1,0 +1,15 @@
+Standards Alignment (self-assessment crosswalk),,
+Prepared by Alexandra Sanchez. This maps the workbook to published frameworks and guidance. It is not a certification or a claim of compliance with any standard or guidance.,,
+,,
+Tab,Standard and reference,What it supports
+Policy Inventory,IAPP CIPM II.A (policies across the privacy program life cycle); DOJ ECCP I.B (Design; Comprehensiveness; Responsibility for Operational Integration),"Owners, approvers, review cycles, lifecycle status"
+FAQ and Search Metrics,DOJ ECCP I.B Accessibility (published in a searchable format; tracking access to policies),Searchable answers linked to sources; search success and access tracking
+Change-in-Law Intake,IAPP CIPM II.C (track multiple jurisdictions for changes in privacy law); COBIT 2019 MEA03; DOJ ECCP I.B Comprehensiveness,"Intake, applicability decisions, and affected documents"
+Attestations,IAPP CIPM II.D (training and awareness); DOJ ECCP I.C (periodic training and certification),Attestation campaigns and completion
+Dashboard,DOJ ECCP III.A (Evolving Updates; Measurement); ISACA CRISC Domain 3C (KRIs),Library health metrics and KRIs
+All tabs,ISO 30401:2018 Knowledge management systems (public abstract only),"A managed, reviewed system for organizational knowledge"
+,,
+Sources,,
+DOJ ECCP (Updated September 2024): https://www.justice.gov/criminal/criminal-fraud/page/file/937501/dl,,
+IAPP CIPM Body of Knowledge v4.2.0: https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt39d7942c0a9a9f0f/CIPM_BoK_EBP.pdf,,
+ISO 30401:2018 (public page): https://www.iso.org/standard/68683.html,,

@@ -1,0 +1,9 @@
+Change-in-Law Intake,,,,,,,,,,,,
+Decide whether a change applies within 10 business days of receipt.,,,,,,,,,,,,
+,,,,,,,,,,,,
+Intake ID,Date received,Source,Jurisdiction,Summary,Decision,Decision date,Affected documents,Update due,Status,Linked test areas (Project 05),Business days to decide,Decided within 10 business days?
+CL-26-01,2026-01-05,"CPPA regulations (ADMT, risk assessments, cybersecurity audits)",California,New rules on automated decisionmaking technology and risk assessments,Applies,2026-01-14,POL-PRV-001; PRC-FRD-005; PRC-PRV-003,2026-03-31,Done,U08; U11,7,Yes
+CL-26-02,2026-03-09,EDPB Guidelines 01/2022 on the right of access (annual check),EU,Yearly check that our access request steps still match the guidelines,"Applies, no change needed",2026-03-16,PRC-PRV-003,,Done,U08,5,Yes
+CL-26-03,2026-07-20,Internal: Policy Assistant pilot approved,All,New AI use case for employees,Applies,2026-07-24,POL-AIU-001 (new); GDE-AIU-001 (new); PRC-AIU-002 (new),2026-09-01,Done,U13,4,Yes
+CL-26-04,2026-10-06,FinCEN AML/CFT program rule proposal (2024),US federal,Monitor for a final rule that would change AML program requirements,Monitoring,2026-10-16,POL-AML-001,,Monitoring,U02; U04,8,Yes
+CL-26-05,2026-11-16,Payments Operations: new instant transfer product,US federal,New product may change Reg E error handling and funds transfer records,Applies,,PRC-PAY-002; PRC-AML-008,2027-01-31,Assessing,U01; U06,10,"Open, on time"

@@ -1,0 +1,14 @@
+Type,Tier,Lifecycle,Yes/No,Domain,Jurisdiction,FAQ lifecycle,Decision,Intake status
+Policy,Tier 1,Draft,Yes,AML and sanctions,All,Approved,Applies,Assessing
+Standard,Tier 2,Approved,No,Privacy,US federal,Retired,"Applies, no change needed",Updating
+Procedure,Tier 3,Retired,,Payments,California,,Does not apply,Done
+Job aid,,,,Fraud,EU,,Monitoring,Monitoring
+Form,,,,Third-party risk,US and EU,,,
+Guide,,,,AI use,,,,
+,,,,Complaints,,,,
+,,,,Customer support,,,,
+,,,,Information security,,,,
+,,,,Records,,,,
+,,,,Training,,,,
+,,,,Ethics,,,,
+,,,,Governance,,,,

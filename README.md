@@ -37,6 +37,15 @@ A second-line compliance testing program for a money services business: a risk-s
 - **Referenced:** DOJ ECCP (September 2024), IIA Three Lines Model and Global Internal Audit Standards, the BSA program rule for MSBs (31 CFR 1022.210), Regulation E (12 CFR 1005.11), OCC sampling handbook, ISACA CRISC and COBIT 2019 MEA objectives.
 <!-- project-05 end -->
 
+<!-- project-06 start -->
+### 06. Compliance Knowledge Base and Policy Library
+
+A governed library for compliance policies, procedures, job aids, and FAQs: document types and templates, controlled tags, review cycles by risk tier, overdue escalation, an owner-leaver rule, change-in-law intake, retired-version removal from search and the AI assistant, FAQs built from real searches, attestations, and search metrics.
+
+- **Read it:** [Markdown](06-policy-library-knowledge-base/compliance-knowledge-base-policy-library.md) / [Google Doc](https://docs.google.com/document/d/170n2gbRs7Wl4_SPI4TDAKdX9hcPMuNAtc9cCorXJxoQ/edit)
+- **Template:** [Policy Library Inventory and FAQ](templates/policy-library-inventory/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1TwdpPYF9SF6ZuSZoVUcWKhSnpBiTy64_0X4miSSZ7R8/edit)
+- **Referenced:** DOJ ECCP (September 2024), IAPP CIPM body of knowledge, ISO 30401:2018 (public abstract only), ISACA CRISC and COBIT 2019.
+<!-- project-06 end -->
 
 ## Working templates
 

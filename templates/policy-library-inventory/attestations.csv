@@ -1,0 +1,8 @@
+Attestations,,,,,,,
+Target: 95% within the window. Grey columns calculate.,,,,,,,
+,,,,,,,
+Campaign,Documents,Opened,Due,Staff in scope,Completed,Completion rate,Meets 95%?
+2026 annual attestation,Code of Conduct and Tier 1 policies,2026-03-01,2026-03-31,410,401,0.978,Yes
+New policy attestation,POL-AIU-001 Acceptable Use of AI,2026-09-01,2026-10-01,400,382,0.955,Yes
+Material change attestation,PRC-PAY-002 Reg E Error Resolution (v2.3),2026-06-01,2026-07-01,95,95,1,Yes
+Material change attestation,PRC-FRD-005 Payment Hold Review (v1.3),2026-10-30,2026-11-30,120,104,0.8667,No
