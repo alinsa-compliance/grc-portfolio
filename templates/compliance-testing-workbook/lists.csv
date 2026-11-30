@@ -1,0 +1,6 @@
+Rating,Status,Conclusion,Root cause,Issue status,Validation result,Yes/No,Factor
+High,Planned,Effective,People,Open,Pass,Yes,0
+Moderate,Fieldwork,Needs improvement,Process,"Remediated, pending validation",Fail,No,1
+Low,Reporting,Ineffective,Technology,Closed,,,
+,Completed,,Policy or design,Validation failed,,,
+,Deferred,,Third party,,,,

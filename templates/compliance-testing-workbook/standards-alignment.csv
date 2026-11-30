@@ -1,0 +1,16 @@
+Standards Alignment (self-assessment crosswalk),,
+Prepared by Alexandra Sanchez. This maps the workbook to published frameworks and guidance. It is not a certification or a claim of compliance with any standard or guidance.,,
+,,
+Tab,Standard and reference,What it supports
+Test Universe,DOJ ECCP I.A (Risk-Tailored Resource Allocation); ISACA CRISC Domain 2 (risk assessment),Risk-based selection and frequency
+Testing Calendar,DOJ ECCP III.A (Control Testing; Measurement); COBIT 2019 MEA01 Managed performance and conformance monitoring,Planned versus completed testing
+Sample Size and Sample Selection,"OCC Comptroller's Handbook, Sampling Methodologies (2020); DOJ ECCP II.B (Data Resources and Access)",Statistical sample sizes; random selection; population reconciliation
+Test Worksheet,ISACA CRISC Domain 3B (control testing); COBIT 2019 MEA02 Managed system of internal control,Attribute testing with documented criteria and peer review
+Issues Log,DOJ ECCP III.C (root cause analysis and remediation); ISACA CRISC Domain 3C (action plans),"Rating, root cause, owner, due dates, validation"
+Dashboard,ISACA CRISC Domain 3C (KRIs and reporting); COBIT 2019 MEA03 Managed compliance with external requirements,Committee reporting and KRIs
+,,
+Sources,,
+DOJ ECCP (Updated September 2024): https://www.justice.gov/criminal/criminal-fraud/page/file/937501/dl,,
+ISACA CRISC Exam Content Outline: https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline,,
+OCC Sampling Methodologies: https://www.occ.treas.gov/publications-and-resources/publications/comptrollers-handbook/files/sampling-methodologies/pub-ch-sampling-methodologies.pdf,,
+IIA Three Lines Model (2020): https://www.theiia.org/globalassets/site/communication/2020/three-lines-model-updated.pdf,,

@@ -1,0 +1,74 @@
+Testing Calendar (2026 actuals and 2027 plan),,,,,,,,,,,,,,,
+Days late and On time calculate against the Dashboard as-of date.,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,
+Test ID,Universe ID,Test area,Year,Quarter,Planned start,Planned report date,Tester,Status,Actual report date,Conclusion,Exceptions,Sample size,Issue IDs,Days late,On time?
+T26-U01-Q1,U01,Reg E error resolution,2026,Q1,2026-01-12,2026-02-23,Tester 1,Completed,2026-02-23,Needs improvement,2,59,CT-26-01,0,Yes
+T26-U01-Q2,U01,Reg E error resolution,2026,Q2,2026-04-13,2026-05-25,Tester 2,Completed,2026-05-23,Effective,0,59,,0,Yes
+T26-U01-Q3,U01,Reg E error resolution,2026,Q3,2026-07-13,2026-08-24,Tester 3,Completed,2026-08-22,Effective,0,59,,0,Yes
+T26-U01-Q4,U01,Reg E error resolution,2026,Q4,2026-10-13,2026-11-24,Tester 1,Completed,2026-11-24,Needs improvement,2,59,CT-26-07,0,Yes
+T26-U02-Q1,U02,SAR filing timeliness,2026,Q1,2026-01-12,2026-02-23,Tester 2,Completed,2026-02-23,Effective,0,59,,0,Yes
+T26-U02-Q2,U02,SAR filing timeliness,2026,Q2,2026-04-13,2026-05-25,Tester 3,Completed,2026-05-23,Effective,0,59,,0,Yes
+T26-U02-Q3,U02,SAR filing timeliness,2026,Q3,2026-07-13,2026-08-24,Tester 1,Completed,2026-08-22,Effective,0,59,,0,Yes
+T26-U02-Q4,U02,SAR filing timeliness,2026,Q4,2026-10-13,2026-11-24,Tester 2,Completed,2026-11-20,Effective,0,59,,0,Yes
+T26-U03-Q1,U03,SAR confidentiality,2026,Q1,2026-01-12,2026-02-23,Tester 3,Completed,2026-02-23,Effective,0,45,,0,Yes
+T26-U03-Q3,U03,SAR confidentiality,2026,Q3,2026-07-13,2026-08-24,Tester 1,Completed,2026-08-22,Effective,0,45,,0,Yes
+T26-U04-Q1,U04,Customer due diligence at onboarding,2026,Q1,2026-01-12,2026-02-23,Tester 2,Completed,2026-02-21,Effective,0,59,,0,Yes
+T26-U04-Q2,U04,Customer due diligence at onboarding,2026,Q2,2026-04-13,2026-05-25,Tester 3,Completed,2026-05-23,Effective,0,59,,0,Yes
+T26-U04-Q3,U04,Customer due diligence at onboarding,2026,Q3,2026-07-13,2026-08-24,Tester 1,Completed,2026-08-24,Effective,0,59,,0,Yes
+T26-U04-Q4,U04,Customer due diligence at onboarding,2026,Q4,2026-10-13,2026-11-24,Tester 2,Reporting,,,,,,6,Late
+T26-U05-Q1,U05,Sanctions screening alerts,2026,Q1,2026-01-12,2026-02-23,Tester 3,Completed,2026-02-21,Effective,0,45,,0,Yes
+T26-U05-Q3,U05,Sanctions screening alerts,2026,Q3,2026-07-13,2026-08-24,Tester 1,Completed,2026-08-28,Effective,0,45,,4,No
+T26-U06-Q3,U06,Funds transfer recordkeeping,2026,Q3,2026-07-13,2026-08-24,Tester 2,Completed,2026-08-24,Effective,0,22,,0,Yes
+T26-U07-Q1,U07,AML training completion,2026,Q1,2026-01-12,2026-02-23,Tester 3,Completed,2026-02-21,Needs improvement,3,45,CT-26-02,0,Yes
+T26-U07-Q3,U07,AML training completion,2026,Q3,2026-07-13,2026-08-24,Tester 1,Completed,2026-08-22,Effective,0,45,,0,Yes
+T26-U08-Q1,U08,Privacy rights requests (DSR),2026,Q1,2026-01-12,2026-02-23,Tester 2,Completed,2026-02-21,Effective,0,59,,0,Yes
+T26-U08-Q2,U08,Privacy rights requests (DSR),2026,Q2,2026-04-13,2026-05-25,Tester 3,Completed,2026-05-25,Needs improvement,1,59,CT-26-06,0,Yes
+T26-U08-Q3,U08,Privacy rights requests (DSR),2026,Q3,2026-07-13,2026-08-24,Tester 1,Completed,2026-08-22,Effective,0,59,,0,Yes
+T26-U08-Q4,U08,Privacy rights requests (DSR),2026,Q4,2026-10-13,2026-11-24,Tester 2,Completed,2026-11-23,Effective,0,59,,0,Yes
+T26-U09-Q1,U09,Vendor due diligence,2026,Q1,2026-01-12,2026-02-23,Tester 3,Completed,2026-02-21,Effective,0,45,,0,Yes
+T26-U09-Q3,U09,Vendor due diligence,2026,Q3,2026-07-13,2026-08-24,Tester 1,Completed,2026-08-24,Effective,0,45,,0,Yes
+T26-U10-Q2,U10,Complaints handling,2026,Q2,2026-04-13,2026-05-25,Tester 2,Completed,2026-05-23,Needs improvement,2,45,CT-26-04,0,Yes
+T26-U10-Q4,U10,Complaints handling,2026,Q4,2026-10-13,2026-11-24,Tester 3,Completed,2026-11-24,Effective,0,45,,0,Yes
+T26-U11-Q1,U11,Payment hold reviews,2026,Q1,2026-01-12,2026-02-23,Tester 1,Completed,2026-02-21,Effective,0,59,,0,Yes
+T26-U11-Q2,U11,Payment hold reviews,2026,Q2,2026-04-13,2026-05-25,Tester 2,Completed,2026-05-25,Ineffective,9,59,CT-26-03,0,Yes
+T26-U11-Q3,U11,Payment hold reviews,2026,Q3,2026-07-13,2026-08-24,Tester 3,Completed,2026-08-22,Effective,0,59,,0,Yes
+T26-U11-Q4,U11,Payment hold reviews,2026,Q4,2026-10-13,2026-11-24,Tester 1,Reporting,,,,,,6,Late
+T26-U12-Q2,U12,Policy library reviews,2026,Q2,2026-04-13,2026-05-25,Tester 2,Completed,2026-05-23,Needs improvement,4,31,CT-26-05,0,Yes
+T26-U12-Q4,U12,Policy library reviews,2026,Q4,2026-10-13,2026-11-24,Tester 3,Completed,2026-11-20,Effective,0,45,,0,Yes
+T26-U14-Q3,U14,SAR record retention,2026,Q3,2026-07-13,2026-08-24,Tester 3,Completed,2026-08-22,Effective,0,22,,0,Yes
+T27-U01-Q1,U01,Reg E error resolution,2027,Q1,2027-01-12,2027-02-23,Tester 1,Planned,,,,,,0,Not due
+T27-U01-Q2,U01,Reg E error resolution,2027,Q2,2027-04-13,2027-05-25,Tester 2,Planned,,,,,,0,Not due
+T27-U01-Q3,U01,Reg E error resolution,2027,Q3,2027-07-13,2027-08-24,Tester 3,Planned,,,,,,0,Not due
+T27-U01-Q4,U01,Reg E error resolution,2027,Q4,2027-10-13,2027-11-24,Tester 1,Planned,,,,,,0,Not due
+T27-U02-Q1,U02,SAR filing timeliness,2027,Q1,2027-01-12,2027-02-23,Tester 2,Planned,,,,,,0,Not due
+T27-U02-Q2,U02,SAR filing timeliness,2027,Q2,2027-04-13,2027-05-25,Tester 3,Planned,,,,,,0,Not due
+T27-U02-Q3,U02,SAR filing timeliness,2027,Q3,2027-07-13,2027-08-24,Tester 1,Planned,,,,,,0,Not due
+T27-U02-Q4,U02,SAR filing timeliness,2027,Q4,2027-10-13,2027-11-24,Tester 2,Planned,,,,,,0,Not due
+T27-U03-Q1,U03,SAR confidentiality,2027,Q1,2027-01-12,2027-02-23,Tester 3,Planned,,,,,,0,Not due
+T27-U03-Q3,U03,SAR confidentiality,2027,Q3,2027-07-13,2027-08-24,Tester 1,Planned,,,,,,0,Not due
+T27-U04-Q1,U04,Customer due diligence at onboarding,2027,Q1,2027-01-12,2027-02-23,Tester 2,Planned,,,,,,0,Not due
+T27-U04-Q2,U04,Customer due diligence at onboarding,2027,Q2,2027-04-13,2027-05-25,Tester 3,Planned,,,,,,0,Not due
+T27-U04-Q3,U04,Customer due diligence at onboarding,2027,Q3,2027-07-13,2027-08-24,Tester 1,Planned,,,,,,0,Not due
+T27-U04-Q4,U04,Customer due diligence at onboarding,2027,Q4,2027-10-13,2027-11-24,Tester 2,Planned,,,,,,0,Not due
+T27-U05-Q1,U05,Sanctions screening alerts,2027,Q1,2027-01-12,2027-02-23,Tester 3,Planned,,,,,,0,Not due
+T27-U05-Q3,U05,Sanctions screening alerts,2027,Q3,2027-07-13,2027-08-24,Tester 1,Planned,,,,,,0,Not due
+T27-U06-Q3,U06,Funds transfer recordkeeping,2027,Q3,2027-07-13,2027-08-24,Tester 2,Planned,,,,,,0,Not due
+T27-U07-Q1,U07,AML training completion,2027,Q1,2027-01-12,2027-02-23,Tester 3,Planned,,,,,,0,Not due
+T27-U07-Q3,U07,AML training completion,2027,Q3,2027-07-13,2027-08-24,Tester 1,Planned,,,,,,0,Not due
+T27-U08-Q1,U08,Privacy rights requests (DSR),2027,Q1,2027-01-12,2027-02-23,Tester 2,Planned,,,,,,0,Not due
+T27-U08-Q2,U08,Privacy rights requests (DSR),2027,Q2,2027-04-13,2027-05-25,Tester 3,Planned,,,,,,0,Not due
+T27-U08-Q3,U08,Privacy rights requests (DSR),2027,Q3,2027-07-13,2027-08-24,Tester 1,Planned,,,,,,0,Not due
+T27-U08-Q4,U08,Privacy rights requests (DSR),2027,Q4,2027-10-13,2027-11-24,Tester 2,Planned,,,,,,0,Not due
+T27-U09-Q1,U09,Vendor due diligence,2027,Q1,2027-01-12,2027-02-23,Tester 3,Planned,,,,,,0,Not due
+T27-U09-Q3,U09,Vendor due diligence,2027,Q3,2027-07-13,2027-08-24,Tester 1,Planned,,,,,,0,Not due
+T27-U10-Q2,U10,Complaints handling,2027,Q2,2027-04-13,2027-05-25,Tester 2,Planned,,,,,,0,Not due
+T27-U10-Q4,U10,Complaints handling,2027,Q4,2027-10-13,2027-11-24,Tester 3,Planned,,,,,,0,Not due
+T27-U11-Q1,U11,Payment hold reviews,2027,Q1,2027-01-12,2027-02-23,Tester 1,Planned,,,,,,0,Not due
+T27-U11-Q2,U11,Payment hold reviews,2027,Q2,2027-04-13,2027-05-25,Tester 2,Planned,,,,,,0,Not due
+T27-U11-Q3,U11,Payment hold reviews,2027,Q3,2027-07-13,2027-08-24,Tester 3,Planned,,,,,,0,Not due
+T27-U11-Q4,U11,Payment hold reviews,2027,Q4,2027-10-13,2027-11-24,Tester 1,Planned,,,,,,0,Not due
+T27-U12-Q2,U12,Policy library reviews,2027,Q2,2027-04-13,2027-05-25,Tester 2,Planned,,,,,,0,Not due
+T27-U12-Q4,U12,Policy library reviews,2027,Q4,2027-10-13,2027-11-24,Tester 3,Planned,,,,,,0,Not due
+T27-U13-Q1,U13,AI assistant QA operation,2027,Q1,2027-01-12,2027-02-23,Tester 1,Planned,,,,,,0,Not due
+T27-U13-Q3,U13,AI assistant QA operation,2027,Q3,2027-07-13,2027-08-24,Tester 2,Planned,,,,,,0,Not due
+T27-U14-Q3,U14,SAR record retention,2027,Q3,2027-07-13,2027-08-24,Tester 3,Planned,,,,,,0,Not due

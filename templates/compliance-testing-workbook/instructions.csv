@@ -1,0 +1,16 @@
+Compliance Testing Workbook
+Prepared by Alexandra Sanchez | Portfolio sample template | November 2026
+"Portfolio sample notice: Harborline Financial, Inc. and every test, item, issue, and date here are fictional. Replace them with your own. Not legal advice."
+""
+How to use it
+"1. Test Universe: one row per testable requirement. Enter impact and likelihood (1 to 5) and the three risk factors (1 = yes, 0 = no). Grey columns work out the priority score, risk rating, test frequency, and sample size."
+"2. Priority score = impact x likelihood, plus 3 for each factor present (major change, prior issue, complaint or incident signal). High is 15 or more, Moderate is 9 to 14, Low is 8 or less."
+"3. Testing Calendar: one row per planned test. Enter status, actual report date, conclusion, and exceptions when the test is done. Days late and On time calculate against the Dashboard as-of date."
+4. Sample Size: enter a confidence level and tolerance rate to get the sample size. Harborline's standard sizes by risk rating are below the calculator.
+5. Sample Selection: paste the full population with a fixed random number for each item. Check that the row count matches the source report before you select. The lowest random numbers are selected.
+6. Test Worksheet: enter the dates for each selected item. The attributes and the item result calculate on their own from the Reg E time limits and the Holidays tab.
+"7. Issues Log: one row per issue. The original due date comes from the rating (High 90 days, Moderate 180, Low 365). An issue stops counting as past due once it is remediated and waiting for validation. Close it only after validation passes."
+8. Dashboard: set the as-of date. Everything else calculates.
+""
+"Sample sizes (OCC Comptroller's Handbook, Sampling Methodologies, May 2020, Table 1)"
+"n = ROUNDUP(LN(1 - confidence) / LN(1 - tolerance), 0). Assumes zero expected exceptions. If the population is smaller than n, test all items. Items must be picked at random for the result to apply to the whole population."

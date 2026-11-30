@@ -27,6 +27,17 @@ A QA program for an internal generative AI assistant that answers employee polic
 - **Referenced:** NIST AI RMF 1.0 and NIST AI 600-1, DOJ ECCP (September 2024), IAPP AIGP body of knowledge, OCC sampling handbook.
 <!-- project-04 end -->
 
+<!-- project-05 start -->
+### 05. Compliance QA Testing Program
+
+A second-line compliance testing program for a money services business: a risk-scored test universe, test frequency and sample sizes (59, 45, or 22) from the OCC sampling table, reconciled populations and random selection, a completed Reg E test, conclusion rules, an issues log that closes only after validation, and KRIs. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](05-compliance-testing-program/compliance-qa-testing-program.md) / [Google Doc](https://docs.google.com/document/d/1kSUmKCS2uo_PiLcHhVMl1JAtNtZ2SD0CoQtUWwIlUtQ/edit)
+- **Template:** [Compliance Testing Workbook](templates/compliance-testing-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1lsQ-GGGPFQWPKgBTtEK2_ifE05PmGzBt7fIeIXcoG94/edit)
+- **Referenced:** DOJ ECCP (September 2024), IIA Three Lines Model and Global Internal Audit Standards, the BSA program rule for MSBs (31 CFR 1022.210), Regulation E (12 CFR 1005.11), OCC sampling handbook, ISACA CRISC and COBIT 2019 MEA objectives.
+<!-- project-05 end -->
+
+
 ## Working templates
 
 | Template | What it does | Files |

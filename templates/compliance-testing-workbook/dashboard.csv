@@ -1,0 +1,38 @@
+Compliance Testing Dashboard,,,,
+Everything below the as-of date calculates from the other tabs.,,,,
+As-of date,2026-11-30,Enter the reporting date (or use =TODAY() in live use),,
+,,,,
+2026 testing plan,,,,
+Tests planned (2026),34,,,
+Tests due by the as-of date,34,,,
+Tests completed,32,,,
+Completed on time,31,,,
+On-time rate (completed tests),0.9688,,,
+Tests past their report date and not complete,2,,,
+Plan completion (completed / due),0.9412,,,
+Test conclusions (2026),,,,
+Effective,25,,,
+Needs improvement,6,,,
+Ineffective,1,,,
+Issues,,,,
+Open High,2,,,
+Open Moderate,2,,,
+Open Low,0,,,
+Issues past due,2,,,
+Issues with an extended due date,1,,,
+"Remediated, pending validation",1,,,
+Validation pass rate,1,,,
+2027 plan,,,,
+Q1 tests,10,,,
+Q2 tests,7,,,
+Q3 tests,12,,,
+Q4 tests,7,,,
+Total 2027 tests,36,,,
+,,,,
+Key risk indicator,Value,Amber at,Red at,Status
+On-time rate (lower is worse),0.9688,0.9,0.8,Green
+Tests past their report date,2,1,3,Amber
+Ineffective conclusions this year,1,1,2,Amber
+Open High issues past due,0,1,2,Green
+Issues past due (all ratings),2,1,3,Amber
+Issues with extensions,1,2,4,Green
