@@ -1,0 +1,24 @@
+Action Plan,,,,,,,,,,,,
+One row per action. Grey columns calculate against the Dashboard as-of date.,,,,,,,,,,,,
+,,,,,,,,,,,,
+Action ID,Change ID,Action,Action type,Document or system,Owner,Due date,Completed date,Evidence,Validated by Compliance?,Status,Days past due,Done on time?
+A-01,RC-25-07,Move Syria from the country block rule to high-risk review in the screening tool,System,Screening tool rules,Sanctions Compliance Manager,2025-07-25,2025-07-24,Rule change ticket and test results,Yes,Closed,,Yes
+A-02,RC-25-07,Update the country list section of the sanctions screening procedure,Procedure,PRC-AML-006,Sanctions Compliance Manager,2025-07-31,2025-07-30,Version 4.1 in the library,Yes,Closed,,Yes
+A-03,RC-25-11,Rewrite continuing activity reviews as a risk-based step and add a short no-SAR rationale field,Procedure,PRC-AML-004,BSA Officer,2025-12-19,2025-12-17,Version 3.0 in the library,Yes,Closed,,Yes
+A-04,RC-25-11,Train investigators and QA reviewers on the SAR FAQs,Training,TRN-AML-02,BSA Officer,2025-12-19,2025-12-18,Attendance report (41 of 41),Yes,Closed,,Yes
+A-05,RC-26-03,Add sham transaction red flags to the ownership review steps,Procedure,PRC-AML-006,Sanctions Compliance Manager,2026-05-31,2026-05-27,Version 4.2 in the library,Yes,Closed,,Yes
+A-06,RC-26-03,Add the red flags to the analyst job aid and refresher training,Training,TRN-AML-03,Sanctions Compliance Manager,2026-05-31,2026-06-05,Training deck and attendance,Yes,Closed,,No
+A-07,RC-26-03,Add an ownership change attribute to the sanctions alert test script,Test,Project 05 (U05),Compliance Testing Lead,2026-06-30,2026-06-26,Updated script,Yes,Closed,,Yes
+A-08,RC-26-04,Gap assessment of the AML Program Policy against the proposed rule,Gap assessment,POL-AML-001,BSA Officer,2026-05-29,2026-05-28,Gap memo to Compliance Committee,Yes,Closed,,Yes
+A-09,RC-26-04,Monthly check for a final rule and report status to the Compliance Committee,Monitoring,Federal Register; FinCEN,Regulatory Change Analyst,2026-12-31,,,,Open,,
+A-10,RC-26-05,Confirm the 314(b) registration date and set a renewal reminder,Process,FinCEN 314(b) registration,BSA Officer,2026-08-31,2026-07-20,Registration confirmation,Yes,Closed,,Yes
+A-11,RC-26-05,Extend the information sharing section to cover suspected fraud,Policy,POL-AML-001,BSA Officer,2026-08-31,2026-09-10,Version 6.1 in the library,Yes,Closed,,No
+A-12,RC-26-06,Rate country risk for the three new corridors,Risk assessment,Country risk model,Sanctions Compliance Manager,2026-11-30,,,,Past due,4,
+A-13,RC-26-06,Set screening country rules for the new corridors,System,Screening tool rules,Sanctions Compliance Manager,2026-12-12,,,,Open,,
+A-14,RC-26-06,Set monitoring thresholds for payouts to the new corridors,Monitoring scenario,Transaction monitoring rules,Transaction Monitoring Manager,2026-12-12,,,,Open,,
+A-15,RC-26-06,Add the new corridors to the partner oversight review scope,Oversight,Partner review plan,Partner Oversight Lead,2026-12-12,2026-12-01,Updated review plan,No,"Done, awaiting validation",,Yes
+A-16,RC-26-07,Add instant transfer steps to the payment error resolution procedure,Procedure,PRC-PAY-002,Head of Payments Operations,2027-01-31,,,,Open,,
+A-17,RC-26-07,Update funds transfer recordkeeping for instant transfers,Procedure,PRC-AML-008,Head of Payments Operations,2027-01-31,,,,Open,,
+A-18,RC-26-07,Update the provisional credit job aid,Job aid,JA-PAY-004,Head of Payments Operations,2027-01-31,,,,Open,,
+A-19,RC-26-07,Train Payments Operations and Customer Support,Training,TRN-PAY-01,Head of Payments Operations,2027-01-31,,,,Open,,
+A-20,RC-26-07,Add instant transfers to the 2027 testing plan (U01 and U06),Test,Project 05 testing calendar,Compliance Testing Lead,2027-01-31,,,,Open,,

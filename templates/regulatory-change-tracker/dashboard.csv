@@ -1,0 +1,44 @@
+Regulatory Change Dashboard,,,,
+Everything below the as-of date calculates from the other tabs.,,,,
+As-of date,2026-12-04,Enter the reporting date (or use =TODAY() in live use),,
+,,,,
+Register,,,,
+Changes logged,11,,,
+Open changes,4,,,
+Assessing,1,,,
+In progress,2,,,
+Monitoring,1,,,
+Timeliness,,,,
+Triaged within 5 business days,11,,,
+Triage on-time rate,1,,,
+Decisions made,10,,,
+Decisions within 10 business days,9,,,
+Decision on-time rate,0.9,,,
+Late decisions (made late or still open past due),1,,,
+Open changes by rating,,,,
+Critical,1,,,
+High,1,,,
+Moderate,1,,,
+Low,0,,,
+Effective dates,,,,
+Open changes effective within 60 days with open actions,1,,,
+Effective date passed with open actions,0,,,
+Actions,,,,
+Actions,20,,,
+Closed (validated),10,,,
+"Done, awaiting validation",1,,,
+"Open, not yet due",8,,,
+Past due,1,,,
+Completed on time,9,,,
+On-time completion rate,0.8182,,,
+Sources,,,,
+Watchlist sources overdue for a check,0,,,
+,,,,
+Key risk indicator,Value,Amber at,Red at,Status
+Late applicability decisions,1,1,2,Amber
+Decision on-time rate (lower is worse),0.9,0.95,0.85,Amber
+Actions past due,1,1,3,Amber
+Action on-time completion rate (lower is worse),0.8182,0.9,0.8,Amber
+Effective date passed with open actions,0,1,1,Green
+Changes effective within 60 days with open actions,1,1,3,Amber
+Watchlist sources overdue for a check,0,1,3,Green

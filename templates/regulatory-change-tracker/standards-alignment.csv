@@ -1,0 +1,16 @@
+Standards Alignment (self-assessment crosswalk),,
+"Prepared by Alexandra Sanchez. This maps the workbook to published frameworks, rules, and guidance. It is not a certification or a claim of compliance with any standard or guidance.",,
+,,
+Tab,Standard and reference,What it supports
+Sources Watchlist; Change Register,DOJ ECCP I.B Comprehensiveness (changes to the legal and regulatory landscape); COBIT 2019 MEA03 (identify external compliance requirements),"Named sources, owners, and check frequencies; intake of every change"
+Change Register (decision and owner),31 CFR 1022.210(d)(2)(ii) (program updated to reflect current requirements and related Treasury guidance); IAPP CIPM II.C (track multiple jurisdictions for changes in law),"Applicability decisions, accountable owners, and affected documents"
+Impact Assessment; Heat Map,ISACA CRISC Domain 2 (risk assessment); DOJ ECCP I.A (risk assessment that accounts for emerging risks),"Impact and urgency scoring, ratings, and the open-change heat map"
+Action Plan,DOJ ECCP I.B Design (process for updating policies and procedures); DOJ ECCP III.A Evolving Updates,"Actions to update policies, procedures, training, systems, and tests before the effective date"
+Change Log,DOJ ECCP III.A Control Testing (how results are reported and action items tracked); COBIT 2019 MEA03,"Audit trail of decisions, status changes, and corrections"
+Dashboard,DOJ ECCP III.A Measurement; ISACA CRISC Domain 3C (KRIs and reporting); COBIT 2019 MEA01,Timeliness metrics and KRIs with amber and red levels
+,,
+Sources,,
+DOJ ECCP (Updated September 2024): https://www.justice.gov/criminal/criminal-fraud/page/file/937501/dl,,
+31 CFR 1022.210: https://www.ecfr.gov/current/title-31/section-1022.210,,
+IAPP CIPM Body of Knowledge v4.2.0: https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt39d7942c0a9a9f0f/CIPM_BoK_EBP.pdf,,
+ISACA CRISC Exam Content Outline: https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline,,

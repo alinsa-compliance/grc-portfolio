@@ -1,0 +1,16 @@
+Sources Watchlist,,,,,,,
+Every source has an owner and a check frequency. Grey columns calculate.,,,,,,,
+,,,,,,,
+Source,What we watch,How,Check every (days),Owner,Last checked,Next check due,Status
+Federal Register,"Rules, proposed rules, and notices from FinCEN, OFAC, CFPB, and the banking agencies",Daily email alerts by agency,1,Regulatory Change Analyst,2026-12-04,2026-12-05,OK
+FinCEN,"Guidance, advisories, alerts, FAQs, orders, and news releases",Website and email updates,7,Regulatory Change Analyst,2026-12-01,2026-12-08,OK
+OFAC Recent Actions,"Program changes, advisories, FAQs, and general licenses (list updates are loaded by the sanctions screening team)",Website and email updates,1,Sanctions Compliance Manager,2026-12-04,2026-12-05,OK
+CFPB,"Rules, guidance, and supervisory highlights",Website and email updates,7,Regulatory Change Analyst,2026-12-01,2026-12-08,OK
+FFIEC BSA/AML InfoBase,Exam manual section updates,Website check,30,BSA Officer,2026-11-13,2026-12-13,OK
+California DFPI,"Money transmission rules, orders, and guidance",Website and email updates,30,Licensing Manager,2026-11-20,2026-12-20,OK
+California Privacy Protection Agency,CCPA regulations and enforcement updates,Website and email updates,30,Privacy Officer,2026-11-18,2026-12-18,OK
+EDPB and Ireland's Data Protection Commission,"Guidelines, opinions, and decisions",Website check,30,Privacy Officer,2026-11-16,2026-12-16,OK
+Conference of State Bank Supervisors,Multistate money transmitter rules and exam updates,Website check,30,Licensing Manager,2026-11-20,2026-12-20,OK
+Outside counsel alerts,"Client alerts on payments, AML, sanctions, and privacy",Email,7,Legal Counsel,2026-12-02,2026-12-09,OK
+Product Change Board,"New products, features, partners, and countries",Weekly meeting,7,Regulatory Change Analyst,2026-12-02,2026-12-09,OK
+Partner notices,Contract changes and partner program changes,Email to Partner Oversight,7,Partner Oversight Lead,2026-12-01,2026-12-08,OK

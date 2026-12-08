@@ -1,0 +1,15 @@
+Regulatory Change Tracker
+Prepared by Alexandra Sanchez | Portfolio sample template | December 2026
+"Portfolio sample notice: Harborline Financial, Inc. and every change, owner, action, and date here are fictional, except the public rules and guidance named in the register, which are real and cited in the project document. Replace the sample rows with your own. Not legal advice."
+""
+How to use it
+1. Sources Watchlist: every source has an owner and a check frequency. Next check and Overdue calculate against the Dashboard as-of date.
+"2. Change Register: log a change the business day it arrives. Fill the white columns. Grey columns work out the triage and decision due dates, business days taken, urgency, priority score, rating, the date actions are due, and flags."
+3. Time limits: triage within 5 business days of logging; applicability decision within 10 business days. Business days skip weekends and the dates on the Holidays tab.
+"4. Decisions: Applies, Applies with no change needed, Does not apply, or Monitoring (proposals and items with no final text). Only Applies and Monitoring items get a rating."
+"5. Rating: Impact (1 to 5) times Urgency (1 to 5). Urgency comes from the days between logging and the effective or target date: 60 or fewer = 5; 61 to 120 = 4; 121 to 180 = 3; 181 to 365 = 2; more than 365 or no date = 1. Bands: 15 or more Critical, 10 to 14 High, 5 to 9 Moderate, 4 or less Low."
+"6. Guidance with no effective date: set a target date 90 days after the decision, or sooner if the business can do it sooner."
+"7. Action Plan: one row per action. Actions for Critical and High items are due 30 days before the effective date, Moderate 15 days before, Low by the effective date, so there is time to train. If that date is less than 30 days after logging (for example, a change that is effective at once), actions are due 30 days after logging."
+8. Closing: an action closes only when Compliance has checked the evidence (Validated = Yes). A change closes only when all its actions are closed.
+"9. Change Log: record every decision, status change, late action, and correction with the date, the person, and the reason."
+10. Dashboard and Heat Map: set the as-of date. Everything else calculates.

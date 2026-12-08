@@ -1,0 +1,13 @@
+Type,Jurisdiction,Decision,Status,Impact,Action type,Yes/No
+Statute,US federal,Applies,Logged,1,Policy,Yes
+Final rule,California,"Applies, no change needed",Assessing,2,Procedure,No
+Proposed rule,Other US state,Does not apply,In progress,3,Job aid,
+Guidance,EU,Monitoring,Monitoring,4,Training,
+Order,All,,Closed,5,System,
+Executive order,,,,,Monitoring scenario,
+Enforcement action,,,,,Risk assessment,
+Internal change,,,,,Test,
+,,,,,Oversight,
+,,,,,Gap assessment,
+,,,,,Process,
+,,,,,Monitoring,

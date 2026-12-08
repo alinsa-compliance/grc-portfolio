@@ -1,0 +1,16 @@
+Change Log,,,,,,
+"Audit trail. Add a row for every decision, status change, late action, and correction. Never delete rows.",,,,,,
+,,,,,,
+Date,Change ID,What changed,Old value,New value,Changed by,Reason
+2025-07-09,RC-25-07,Decision,(blank),Applies,Regulatory Change Analyst,Legal confirmed
+2025-08-15,RC-25-07,Status,In progress,Closed,Compliance Testing Lead,Screening test on Aug 14 passed
+2026-01-14,RC-25-11,Status,In progress,Closed,Compliance Testing Lead,Procedure and training evidence checked
+2026-04-15,RC-26-04,Decision,(blank),Monitoring,Regulatory Change Analyst,Proposed rule only
+2026-04-15,RC-26-04,Linked items,CL-26-04 (library intake),Merged into RC-26-04,Policy Office Lead,"CL-26-04 pointed to the July 2024 proposal, which FinCEN withdrew"
+2026-06-05,RC-26-03,Action A-06,Open,Done (5 days late),Sanctions Compliance Manager,Trainer availability
+2026-07-02,RC-26-05,Decision,(blank),Applies,Regulatory Change Analyst,Decided on business day 12; late
+2026-07-14,RC-26-03,Status,In progress,Closed,Compliance Testing Lead,Validated by sample of 10 ownership reviews
+2026-11-10,RC-26-06,Decision,(blank),Applies,Regulatory Change Analyst,Three new payout countries
+2026-11-30,RC-26-04,Monitoring check,No final rule,No final rule,Regulatory Change Analyst,Monthly check; status unchanged
+2026-11-30,RC-26-07,Decision,(blank),Applies,Regulatory Change Analyst,Decided on business day 9
+2026-12-01,RC-26-06,Action A-12,Open,Past due,Regulatory Change Analyst,Owner asked for 1 week; escalated to the Chief Compliance Officer

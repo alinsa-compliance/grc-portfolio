@@ -1,0 +1,15 @@
+Impact Assessment: RC-26-03,
+"Worked example. OFAC advisory, Guidance on Sham Transactions and Sanctions Evasion (March 31, 2026).",
+,
+Question,Answer
+What changed?,"OFAC issued an advisory on sham transactions: transfers where a blocked person gives up property on paper only. It lists red flags, such as transfers on terms that are not commercially reasonable and transfers to family members or close associates. It supplements the 50 Percent Rule (OFAC FAQ 402)."
+Is it binding?,"No. OFAC says the advisory is explanatory only and does not have the force of law. It shows how OFAC looks at sham transfers, so it changes what a reasonable ownership review looks like."
+Who at Harborline does it touch?,"Sanctions screening analysts who review ownership for business customers and payout partners; Partner Oversight; Compliance Testing (Project 05, U05)."
+What do we do today?,"PRC-AML-006 checks whether blocked persons own 50% or more, in total. It has no step for a recent ownership change away from a blocked person."
+Gap,"No red flag review when ownership dropped below 50% in the last 5 years, or moved to a relative, close associate, or new owner on unusual terms."
+Changes needed,1. Procedure: add the red flags and an escalation step (A-05). 2. Job aid and training (A-06). 3. Test script attribute (A-07).
+Impact score (1 to 5),"3: small number of business customers and partners in scope, but a miss could mean dealing in blocked property."
+Urgency,"No effective date. Target date set 90 days out (June 30, 2026), so urgency is 4."
+Priority and rating,"3 x 4 = 12, High. Actions due 30 days before the target date (May 31, 2026)."
+Accountable owner,"Sanctions Compliance Manager. Legal confirmed the decision on April 9, 2026."
+Result,"Closed July 14, 2026 after Compliance Testing checked 10 ownership reviews against the new steps. One action finished 5 days late (A-06)."

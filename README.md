@@ -30,7 +30,7 @@ A QA program for an internal generative AI assistant that answers employee polic
 
 ## Compliance QA and knowledge management projects
 
-Projects 04, 05, and 06 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
+Projects 04 to 07 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
@@ -51,6 +51,16 @@ A governed library for compliance policies, procedures, job aids, and FAQs: docu
 - **Template:** [Policy Library Inventory and FAQ](templates/policy-library-inventory/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1TwdpPYF9SF6ZuSZoVUcWKhSnpBiTy64_0X4miSSZ7R8/edit)
 - **Referenced:** DOJ ECCP (September 2024), IAPP CIPM body of knowledge, ISO 30401:2018 (public abstract only), ISACA CRISC and COBIT 2019.
 <!-- project-06 end -->
+
+<!-- project-07 start -->
+### 07. Regulatory Change Management Program and Tracker
+
+A regulatory change program for a money services business: a sources watchlist with owners, triage within 5 business days and an applicability decision within 10, impact and urgency scoring on the same 5x5 bands, action due dates set back from the effective date, closure only after evidence is validated, an audit trail, and KRIs. The sample register tracks real 2025 and 2026 FinCEN, OFAC, and EDPB changes alongside internal product and partner changes. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](07-regulatory-change-tracker/regulatory-change-management-tracker.md) / [Google Doc](https://docs.google.com/document/d/1gwOFY8nkX3hrKRRZDiTSax5IbI4NIdLgmR9wGVvTmxw/edit)
+- **Template:** [Regulatory Change Tracker](templates/regulatory-change-tracker/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1XxpwYchpsb7jmAFoKsJz5aSM5KilKgnuNvdjkzg4ReY/edit)
+- **Referenced:** DOJ ECCP (September 2024), the BSA program rule for MSBs (31 CFR 1022.210), FinCEN and OFAC 2025 and 2026 rules and guidance, IAPP CIPM body of knowledge, ISACA CRISC and COBIT 2019.
+<!-- project-07 end -->
 
 ## Working templates
 
@@ -84,9 +94,17 @@ grc-portfolio/
   02-dsr-operating-model/
   03-ai-fraud-risk-assessment/
   sample-letters/
+  04-ai-assistant-qa-program/
+  05-compliance-testing-program/
+  06-policy-library-knowledge-base/
+  07-regulatory-change-tracker/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
+    ai-assistant-qa-test-set/
+    compliance-testing-workbook/
+    policy-library-inventory/
+    regulatory-change-tracker/
 ```
 
 The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.
