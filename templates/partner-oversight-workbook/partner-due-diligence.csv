@@ -1,0 +1,19 @@
+"Partner Due Diligence: Saltmarsh Payments, Inc. (three new payout corridors)",,,,,,,,
+"Every item must be Satisfactory before go-live on Jan 11, 2027. Grey column I calculates.",,,,,,,,
+,,,,,,,,
+Item,Requirement,Source,Evidence,Requested,Received,Result,Notes and next step,Days open
+DD-01,FinCEN MSB registration is current,31 CFR 1022.380,FinCEN MSB registration search; renewal date,2026-11-09,2026-11-10,Satisfactory,"Registered; renewal period runs through Dec 31, 2027",
+DD-02,State money transmitter licenses cover the payout activity,State licensing; PA C.8.1,License list and regulator lookups,2026-11-09,2026-11-12,Satisfactory,,
+DD-03,Written AML program that fits the corridors,31 CFR 1022.210(a) to (c),AML program and corridor risk assessment,2026-11-09,2026-11-13,Satisfactory,,
+DD-04,"Independent AML review in the last 12 months, with findings and status",31 CFR 1022.210(d)(4); TPRM guidance (due diligence),2026 independent review report,2026-11-09,,Pending,Saltmarsh sent a draft only; final due Dec 11,25
+DD-05,"Sanctions screening of beneficiaries, with list loads within 24 hours",OFAC Framework (internal controls); PRC-AML-006,"Screening procedure, list load log, tuning report",2026-11-09,2026-11-16,Satisfactory,,
+DD-06,Screening and due diligence on local payout banks in the new corridors,TPRM guidance (subcontracting),List of local payout banks and screening results,2026-11-09,,Pending,List received; screening results due Dec 9,25
+DD-07,Country risk ratings for the three new corridors (Harborline side),"Project 07, RC-26-06 (A-12)",Harborline country risk model output,2026-11-02,,Gap,A-12 past due since Nov 30; new date Dec 8,32
+DD-08,Agent list maintained and current,31 CFR 1022.380(d),Agent list as of Nov 2026,2026-11-09,2026-11-13,Satisfactory,,
+DD-09,"Owners screened, with sham transaction red flags checked","OFAC FAQ 402; OFAC sham transactions guidance (Mar 31, 2026)",Ownership chart and screening results,2026-11-09,2026-11-13,Satisfactory,No ownership changes in 5 years,
+DD-10,Adverse media and enforcement search,TPRM guidance (due diligence),"Search results, Nov 2026",2026-11-09,2026-11-11,Satisfactory,,
+DD-11,"Contract gives audit rights, regulator access, and the right to require remediation",TPRM guidance (contract negotiation); DOJ ECCP I.E,Draft contract amendment,2026-11-09,2026-11-10,Satisfactory,Amendment adds a file-change notice clause (F-01),
+DD-12,"Payout status file mapped into Harborline monitoring, including returns",PA C.5.1; F-01,Data mapping and record-count test,2026-11-09,,Gap,Open until F-01 is fixed,25
+DD-13,Lakeshore written approval of the new corridors,PA C.8.1,Bank approval letter,2026-11-09,,Pending,Requested Nov 9 (63 days before go-live); bank waits for the full file,25
+DD-14,Complaint and fraud case sharing between the partners,PA C.8.3,Case sharing procedure,2026-11-09,2026-11-17,Satisfactory,,
+DD-15,Exit plan if a corridor or the partner is terminated,TPRM guidance (termination),Exit and transition plan,2026-11-09,2026-11-18,Satisfactory,,

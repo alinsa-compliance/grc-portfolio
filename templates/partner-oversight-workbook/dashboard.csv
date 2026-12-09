@@ -1,0 +1,47 @@
+Partner Oversight Dashboard,,,,
+Everything below the as-of date calculates from the other tabs.,,,,
+As-of date,2026-12-04,Enter the reporting date (or use =TODAY() in live use),,
+,,,,
+Overall,,,,
+Overall rating,Needs improvement,,,
+Obligations,,,,
+Obligations tested,16,,,
+Effective,8,,,
+Needs improvement,6,,,
+Ineffective,2,,,
+Conclusions changed by reviewer override,2,,,
+Findings issued in this review,,,,
+Critical,0,,,
+High,2,,,
+Moderate,3,,,
+Low,2,,,
+Open findings,5,,,
+Open High or Critical findings,2,,,
+Past-due findings,0,,,
+Closed (validated),2,,,
+Targets beyond the allowed limit,0,,,
+Evidence requests,,,,
+Items requested,24,,,
+Provided on time,21,,,
+Provided late,2,,,
+"Outstanding, past due",0,,,
+"Open, not yet due",1,,,
+On-time rate (items provided),0.913,,,
+Service levels (Jun to Nov),,,,
+Metric-months below target,7,,,
+Referrals within 5 business days (all months),0.95,,,
+Lowest monthly feed completeness,0.992,,,
+Partner due diligence (Saltmarsh),,,,
+Satisfactory,10,,,
+Gap,2,,,
+Pending,3,,,
+New corridor go-live readiness,Not ready,,,
+,,,,
+Key risk indicator,Value,Amber at,Red at,Status
+Obligations rated Ineffective,2,1,3,Amber
+Open High or Critical findings,2,1,3,Amber
+Past-due findings,0,1,2,Green
+Evidence items late or past due,2,1,3,Amber
+Referral SLA rate (lower is worse),0.95,0.98,0.95,Amber
+Lowest monthly feed completeness (lower is worse),0.992,0.999,0.99,Amber
+Saltmarsh due diligence items open,5,1,6,Amber

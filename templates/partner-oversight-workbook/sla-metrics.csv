@@ -1,0 +1,40 @@
+Service Level Metrics (program agreement),,,,,,
+One row per metric per month. Enter cases that met the standard and total cases. Grey columns (F and G) calculate.,,,,,,
+,,,,,,
+Month,Metric,Met,Total,Target,Result,Met target?
+2026-06,Unusual activity referrals sent within 5 business days,8,9,1,0.8889,No
+2026-07,Unusual activity referrals sent within 5 business days,11,11,1,1,Yes
+2026-08,Unusual activity referrals sent within 5 business days,9,10,1,0.9,No
+2026-09,Unusual activity referrals sent within 5 business days,11,12,1,0.9167,No
+2026-10,Unusual activity referrals sent within 5 business days,10,10,1,1,Yes
+2026-11,Unusual activity referrals sent within 5 business days,8,8,1,1,Yes
+2026-06,Confirmed sanctions matches escalated within 24 hours,1,1,1,1,Yes
+2026-07,Confirmed sanctions matches escalated within 24 hours,0,0,1,No cases,N/A
+2026-08,Confirmed sanctions matches escalated within 24 hours,1,1,1,1,Yes
+2026-09,Confirmed sanctions matches escalated within 24 hours,0,0,1,No cases,N/A
+2026-10,Confirmed sanctions matches escalated within 24 hours,2,2,1,1,Yes
+2026-11,Confirmed sanctions matches escalated within 24 hours,0,0,1,No cases,N/A
+2026-06,Sanctions list updates loaded within 24 hours,4,4,1,1,Yes
+2026-07,Sanctions list updates loaded within 24 hours,3,3,1,1,Yes
+2026-08,Sanctions list updates loaded within 24 hours,4,4,1,1,Yes
+2026-09,Sanctions list updates loaded within 24 hours,3,4,1,0.75,No
+2026-10,Sanctions list updates loaded within 24 hours,3,3,1,1,Yes
+2026-11,Sanctions list updates loaded within 24 hours,4,4,1,1,Yes
+2026-06,Monitoring feed completeness (records loaded / expected),1182400,1182400,0.999,1,Yes
+2026-07,Monitoring feed completeness (records loaded / expected),1196233,1196233,0.999,1,Yes
+2026-08,Monitoring feed completeness (records loaded / expected),1230193,1240115,0.999,0.992,No
+2026-09,Monitoring feed completeness (records loaded / expected),1241856,1251870,0.999,0.992,No
+2026-10,Monitoring feed completeness (records loaded / expected),1263412,1263412,0.999,1,Yes
+2026-11,Monitoring feed completeness (records loaded / expected),1270087,1270087,0.999,1,Yes
+2026-06,Alerts worked within 30 calendar days,1402,1410,0.98,0.9943,Yes
+2026-07,Alerts worked within 30 calendar days,1388,1395,0.98,0.995,Yes
+2026-08,Alerts worked within 30 calendar days,1451,1460,0.98,0.9938,Yes
+2026-09,Alerts worked within 30 calendar days,1420,1431,0.98,0.9923,Yes
+2026-10,Alerts worked within 30 calendar days,1418,1424,0.98,0.9958,Yes
+2026-11,Alerts worked within 30 calendar days,1393,1396,0.98,0.9979,Yes
+2026-06,Monthly AML report sent by business day 10,1,1,1,1,Yes
+2026-07,Monthly AML report sent by business day 10,1,1,1,1,Yes
+2026-08,Monthly AML report sent by business day 10,0,1,1,0,No
+2026-09,Monthly AML report sent by business day 10,1,1,1,1,Yes
+2026-10,Monthly AML report sent by business day 10,1,1,1,1,Yes
+2026-11,Monthly AML report sent by business day 10,1,1,1,1,Yes

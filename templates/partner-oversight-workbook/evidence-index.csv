@@ -1,0 +1,28 @@
+Evidence Index: Partner Bank and Examiner Requests,,,,,,,,,,
+Log each request the day it arrives. Grey columns (I to K) calculate. Never send a SAR or information that would reveal one.,,,,,,,,,,
+,,,,,,,,,,
+Evidence ID,Requested,Request round,Item requested,Obligation,Harborline owner,Provided,Notes,Due (10 business days),Status,Business days late
+E-01,2026-10-05,Lakeshore annual review,"AML program, current version",O-01,BSA Officer,2026-10-07,"Version 9.0, Board approved",2026-10-20,Provided on time,0
+E-02,2026-10-05,Lakeshore annual review,Board minutes extract approving the program,O-01,Corporate Secretary,2026-10-07,,2026-10-20,Provided on time,0
+E-03,2026-10-05,Lakeshore annual review,BSA Officer designation and any change notices,O-02,Chief Compliance Officer,2026-10-06,,2026-10-20,Provided on time,0
+E-04,2026-10-05,Lakeshore annual review,2026 AML risk assessment,O-01,BSA Officer,2026-10-09,,2026-10-20,Provided on time,0
+E-05,2026-10-05,Lakeshore annual review,Identity verification procedure and 25 account files picked by the bank,O-03,Onboarding Operations Lead,2026-10-16,Files sent through the secure portal,2026-10-20,Provided on time,0
+E-06,2026-10-05,Lakeshore annual review,Customer due diligence procedure and high-risk customer list,O-04,Customer Due Diligence Lead,2026-10-14,,2026-10-20,Provided on time,0
+E-07,2026-10-05,Lakeshore annual review,Sanctions screening procedure and screening tool settings,O-05,Sanctions Compliance Manager,2026-10-13,,2026-10-20,Provided on time,0
+E-08,2026-10-05,Lakeshore annual review,"Sanctions list load log, Jun to Sep",O-05,Sanctions Compliance Manager,2026-10-13,,2026-10-20,Provided on time,0
+E-09,2026-10-05,Lakeshore annual review,Confirmed match escalation log,O-06,Sanctions Compliance Manager,2026-10-09,,2026-10-20,Provided on time,0
+E-10,2026-10-05,Lakeshore annual review,Monitoring scenario list and thresholds,O-07,Transaction Monitoring Manager,2026-10-15,,2026-10-20,Provided on time,0
+E-11,2026-10-05,Lakeshore annual review,Monthly monitoring feed reconciliations,O-07,"Director, Compliance Systems",2026-10-20,,2026-10-20,Provided on time,0
+E-12,2026-10-05,Lakeshore annual review,Alert aging report,O-08,Transaction Monitoring Manager,2026-10-14,,2026-10-20,Provided on time,0
+E-13,2026-10-05,Lakeshore annual review,Unusual activity referral procedure,O-09,FIU Manager,2026-10-08,,2026-10-20,Provided on time,0
+E-14,2026-10-05,Lakeshore annual review,Referral log with escalation decision and referral dates,O-09,FIU Manager,2026-10-23,Late: the log had to be rebuilt from the shared inbox (F-02),2026-10-20,Provided late,3
+E-15,2026-10-05,Lakeshore annual review,AML training completion report,O-11,People Operations Lead,2026-10-16,,2026-10-20,Provided on time,0
+E-16,2026-10-05,Lakeshore annual review,Independent AML review report and management responses,O-12,Chief Compliance Officer,2026-10-07,,2026-10-20,Provided on time,0
+E-17,2026-10-05,Lakeshore annual review,"Monthly AML reports, Jun to Sep",O-13,BSA Officer,2026-10-08,,2026-10-20,Provided on time,0
+E-18,2026-10-05,Lakeshore annual review,Summary log of regulator exams and inquiries,O-14,Chief Compliance Officer,2026-10-19,Summary only; regulator letters stay with Legal,2026-10-20,Provided on time,0
+E-19,2026-11-02,Lakeshore follow-up,Saltmarsh due diligence file for the new corridors,O-15,Partner Oversight Lead,2026-11-24,Late and incomplete: 5 items open (F-03),2026-11-17,Provided late,5
+E-20,2026-11-02,Lakeshore follow-up,Draft Saltmarsh contract amendment,O-15,Legal,2026-11-10,,2026-11-17,Provided on time,0
+E-21,2026-11-02,Lakeshore follow-up,Evidence of the interim manual load for returned payouts,O-07,"Director, Compliance Systems",2026-11-12,,2026-11-17,Provided on time,0
+E-22,2026-11-02,Lakeshore follow-up,Alert results from the back-loaded Aug and Sep records,O-07,Transaction Monitoring Manager,2026-11-16,Counts and dispositions only,2026-11-17,Provided on time,0
+E-23,2026-11-30,Lakeshore follow-up,Updated Saltmarsh due diligence tracker,O-15,Partner Oversight Lead,2026-12-03,,2026-12-14,Provided on time,0
+E-24,2026-11-30,Lakeshore follow-up,Remediation plans for F-01 and F-02,O-16,Partner Oversight Lead,,Due Dec 14,2026-12-14,"Open, not yet due",

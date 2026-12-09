@@ -30,7 +30,7 @@ A QA program for an internal generative AI assistant that answers employee polic
 
 ## Compliance QA and knowledge management projects
 
-Projects 04 to 07 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
+Projects 04 to 08 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
@@ -61,6 +61,20 @@ A regulatory change program for a money services business: a sources watchlist w
 - **Template:** [Regulatory Change Tracker](templates/regulatory-change-tracker/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1XxpwYchpsb7jmAFoKsJz5aSM5KilKgnuNvdjkzg4ReY/edit)
 - **Referenced:** DOJ ECCP (September 2024), the BSA program rule for MSBs (31 CFR 1022.210), FinCEN and OFAC 2025 and 2026 rules and guidance, IAPP CIPM body of knowledge, ISACA CRISC and COBIT 2019.
 <!-- project-07 end -->
+
+## AML and financial crimes projects
+
+These samples use the same fictional company, Harborline Financial, Inc., with a fictional partner bank (Lakeshore National Bank) and a fictional payout partner (Saltmarsh Payments, Inc.). They reuse the sampling, conclusion rules, and 5x5 scoring from Project 05 and the document IDs from Project 06.
+
+<!-- project-08 start -->
+### 08. Bank Partner AML Oversight Review
+
+A second-line review of the AML and sanctions obligations a fintech owes its partner bank: 16 program agreement obligations tested with fixed conclusion rules, rated findings with owners and validated closure, an evidence index for the bank's annual review with 10-business-day due dates and a check that nothing reveals a SAR, monthly service levels, and due diligence on a downstream payout partner before new corridors go live. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](08-bank-partner-aml-oversight/bank-partner-aml-oversight-review.md) / [Google Doc](https://docs.google.com/document/d/1jQZTEqxKX39TJPOenIb31ZtBJcBtIAcMCuKmxIpOxEs/edit)
+- **Template:** [Partner Oversight Workbook](templates/partner-oversight-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/14OL9GFBeyG3ZfdJFHV-l3l0qIUUG43-vAoxEd8X5BuE/edit)
+- **Referenced:** Interagency Guidance on Third-Party Relationships (2023), DOJ ECCP (September 2024), 31 CFR 1022.210, 1022.320, and 1022.380, the OFAC Framework for Compliance Commitments, ISACA CRISC and COBIT 2019.
+<!-- project-08 end -->
 
 ## Working templates
 
@@ -98,6 +112,7 @@ grc-portfolio/
   05-compliance-testing-program/
   06-policy-library-knowledge-base/
   07-regulatory-change-tracker/
+  08-bank-partner-aml-oversight/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
@@ -105,6 +120,7 @@ grc-portfolio/
     compliance-testing-workbook/
     policy-library-inventory/
     regulatory-change-tracker/
+    partner-oversight-workbook/
 ```
 
 The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.

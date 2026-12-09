@@ -1,0 +1,15 @@
+Partner Oversight Workbook
+Prepared by Alexandra Sanchez | Portfolio sample template | December 2026
+"Portfolio sample notice: Harborline Financial, Inc., Lakeshore National Bank, Saltmarsh Payments, Inc., the program agreement, and every obligation, test, finding, and date here are fictional. Public rules and guidance are real and cited in the project document. Replace the sample rows with your own. Not legal advice."
+""
+How to use it
+"1. Obligations Review: one row per AML obligation in the partner bank program agreement (Schedule C). Fill the white columns: test, population, sample size, and exceptions. Grey columns work out the exception rate and the conclusion."
+"2. Conclusion rules (same as the Compliance Testing Program): zero exceptions = Effective; one or two = Needs improvement; three or more = Ineffective. A reviewer may override the result only with a written reason, approved by the Head of Partner Oversight."
+"3. Sample sizes: 45 for high-risk obligations and 22 for moderate ones (OCC sampling table, zero expected errors). Test the full population when it is small (for example, every list update or every confirmed match)."
+"4. Findings: one row per finding. Likelihood (1 to 5) times Impact (1 to 5) gives the score. Bands: 15 or more Critical, 10 to 14 High, 5 to 9 Moderate, 4 or less Low. Remediation must be due within 30 days of issue for Critical, 90 for High, 180 for Moderate, 365 for Low."
+5. Closing a finding: the owner adds the completed date and evidence; Partner Oversight validates it (Validated = Yes). Only then is it Closed.
+6. Evidence Index: log every request from the partner bank or its examiners the day it arrives. Due date is 10 business days after the request (program agreement C.9.1). Business days skip weekends and the Holidays tab. Never send a SAR or anything that would reveal one (31 CFR 1022.320(d)).
+7. SLA Metrics: one row per metric per month. Enter cases that met the standard and total cases. Months with no cases show No cases.
+8. Partner Due Diligence: the downstream partner checklist. Every item must be Satisfactory before a new corridor or product goes live.
+9. Overall rating: Unsatisfactory if any Critical finding or three or more High; Needs improvement if any High or three or more Moderate; otherwise Satisfactory.
+10. Dashboard and Heat Map: set the as-of date. Everything else calculates.
