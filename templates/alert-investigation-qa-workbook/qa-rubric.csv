@@ -1,0 +1,17 @@
+QA Rubric,,,
+"0 = not met, 1 = partly met, 2 = met. Critical criteria must score 2 or the item fails.",,,
+,,,
+Level,Criterion,What a 2 looks like,Critical?
+Alert,C1 Correct disposition,The disposition (close or escalate) is the one a trained reviewer would reach from the same facts,Yes
+Alert,C2 Customer profile reviewed,"KYC, risk rating, stated occupation and income, and account age were checked and noted",No
+Alert,C3 Activity analyzed,The alerted activity and 90 days of history were reviewed; counterparties and amounts summarized,No
+Alert,C4 Linked accounts checked,"Shared devices, contact details, and counterparties were checked for other Harborline accounts",No
+Alert,C5 Reason code fits,The closing reason code matches the facts written in the alert,No
+Alert,C6 Clear record,Another analyst could follow the steps and reach the same result without asking,No
+Case,C1 Decision supported,The SAR or no-SAR decision follows from the facts and the 31 CFR 1022.320(a)(2) standard,Yes
+Case,C2 Properly scoped,"Lookback of at least 12 months, all linked accounts, and partner data where relevant",No
+Case,C3 Evidence kept,"Transaction lists, KYC, device data, outreach, and open source results are saved in the case",No
+Case,C4 Narrative or decision statement,"SAR: who, what, when, where, why, and how, with amounts and dates. No SAR: a short statement of the reason",No
+Case,C5 Timely,SAR filed within 30 calendar days of initial detection (calculated from the dates),Yes
+Case,C6 Confidentiality,No disclosure of a SAR or information that would reveal one; partner referrals carry underlying facts only,Yes
+Case,C7 Peer review done,Second reviewer completed the checklist before the decision and comments were resolved,No

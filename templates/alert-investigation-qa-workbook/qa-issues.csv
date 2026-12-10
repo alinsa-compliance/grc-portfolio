@@ -1,0 +1,10 @@
+QA Issues,,,,,,,,,,,,,,
+"Patterns from QA, peer review, and worked cases. Grey columns (L to O) calculate. Close only after QA retests.",,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+Issue,Issue,Source,Likelihood (1 to 5),Impact (1 to 5),Owner,Opened,Due,Action,Completed,Retested by QA?,Score,Rating,Status,Days past due
+QI-01,Level 1 analysts skip the linked-account check on low-value alerts,Alert QA (A-26-40286 critical fail; 3 more C4 scores below 2),3,4,Transaction Monitoring Manager,2026-12-04,2027-01-15,Make the linked-account check a required field; refresher session for all Level 1 analysts,,,12,High,Open,
+QI-02,Reason codes do not match the notes,Alert QA (2 fails),3,2,Transaction Monitoring Manager,2026-12-04,2027-02-26,Rewrite reason code guidance with examples; monthly calibration,,,6,Moderate,Open,
+QI-03,SAR narratives miss how funds moved,Case QA (1 fail); peer review comments on 4 cases,3,3,FIU Manager,2026-12-04,2027-02-26,Narrative template with a how section; two worked examples in the job aid,,,9,Moderate,Open,
+QI-04,Funnel and velocity scenarios do not use shared devices,Worked case C-26-1187; alert A-26-40286,3,3,Transaction Monitoring Manager,2026-12-04,2027-03-31,Send tuning request to the monitoring team; test the change before go-live,,,9,Moderate,Open,
+QI-05,No-SAR statements without a reason,Case QA (1 fail),2,2,FIU Manager,2026-12-04,2027-01-29,Require a one-line reason in the case system before closing,,,4,Low,Open,
+QI-06,Case lookback set to 90 days by default,October Case QA (1 fail); November case C-26-1160 was decided before the fix,2,3,FIU Manager,2026-10-30,2026-11-30,Change the case system default to 12 months,2026-11-18,Yes,6,Moderate,Closed,

@@ -1,0 +1,16 @@
+Peer Review Checklist: C-26-1187,,,
+Second reviewer completes every item before the SAR decision. Any No goes back to the investigator.,,,
+,,,
+#,Check,Result,Comment
+1,"Initial detection date recorded, with a reason if earlier than escalation",Yes,
+2,Lookback covers at least 12 months or the life of the account,Yes,"Account opened Aug 12, 2026"
+3,"All linked accounts (device, contact details, counterparties) identified and reviewed",Yes,Two device-linked accounts
+4,"Partner data reviewed where relevant (Saltmarsh payout status, returns)",Yes,
+5,Transaction summary ties to source data (counts and totals),Yes,"41 in, 6 out, 2 returns"
+6,Customer outreach done or reason recorded for not doing it,Yes,
+7,Red flags listed and linked to facts,Yes,
+8,Recommended decision follows from the facts and the 1022.320(a)(2) standard,Yes,
+9,"Narrative answers who, what, when, where, why, and how",No,Returned payouts missing from how; fixed Nov 24
+10,All subjects included,No,Linked account holders added; fixed Nov 24
+11,Nothing in the file or partner referral would reveal a SAR,Yes,Referral carries underlying facts only
+12,Decision on track for day 20 and filing for day 25,Yes,Decision day 19

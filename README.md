@@ -30,7 +30,7 @@ A QA program for an internal generative AI assistant that answers employee polic
 
 ## Compliance QA and knowledge management projects
 
-Projects 04 to 08 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
+Projects 04 to 09 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
@@ -76,6 +76,16 @@ A second-line review of the AML and sanctions obligations a fintech owes its par
 - **Referenced:** Interagency Guidance on Third-Party Relationships (2023), DOJ ECCP (September 2024), 31 CFR 1022.210, 1022.320, and 1022.380, the OFAC Framework for Compliance Commitments, ISACA CRISC and COBIT 2019.
 <!-- project-08 end -->
 
+<!-- project-09 start -->
+### 09. Transaction Monitoring Alert Investigation and QA
+
+An alert-to-SAR-decision standard with QA built in: roles and decision rights, a time standard that keeps every SAR inside the 30-day MSB deadline, a scored QA rubric with critical attributes, November samples of 45 alerts and 22 cases, a worked case with a sample narrative, a peer review checklist, QA issues with root causes, and results by analyst that feed training and tuning. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](09-tm-alert-investigation-qa/tm-alert-investigation-qa.md) / [Google Doc](https://docs.google.com/document/d/1D6u5hvECf8V5MTbYsElZ651bGet824HGlQuw1Xxc60U/edit)
+- **Template:** [Alert Investigation and QA Workbook](templates/alert-investigation-qa-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1-bTT-E0LX87NEePU6YzgoD26z-NnIHPGwT0DnAW1z30/edit)
+- **Referenced:** 31 CFR 1022.320, FinCEN SAR FAQs (October 2025) and SAR narrative guidance, DOJ ECCP (September 2024), OCC sampling methodologies, ISACA CRISC and COBIT 2019.
+<!-- project-09 end -->
+
 ## Working templates
 
 | Template | What it does | Files |
@@ -113,6 +123,7 @@ grc-portfolio/
   06-policy-library-knowledge-base/
   07-regulatory-change-tracker/
   08-bank-partner-aml-oversight/
+  09-tm-alert-investigation-qa/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
@@ -121,6 +132,7 @@ grc-portfolio/
     policy-library-inventory/
     regulatory-change-tracker/
     partner-oversight-workbook/
+    alert-investigation-qa-workbook/
 ```
 
 The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.

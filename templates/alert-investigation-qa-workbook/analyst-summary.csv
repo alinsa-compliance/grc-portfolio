@@ -1,0 +1,14 @@
+QA Results by Analyst and Investigator,,,,,
+"Calculates from Alert QA and Case QA. Use for coaching and calibration, not ranking.",,,,,
+,,,,,
+Person,Level,Items sampled,Passed,Pass rate,Critical fails
+Analyst 1,Alert,8,6,0.75,1
+Analyst 2,Alert,8,8,1,0
+Analyst 3,Alert,8,7,0.875,0
+Analyst 4,Alert,7,6,0.8571,0
+Analyst 5,Alert,7,6,0.8571,0
+Analyst 6,Alert,7,7,1,0
+Investigator 1,Case,6,5,0.8333,0
+Investigator 2,Case,6,5,0.8333,0
+Investigator 3,Case,5,5,1,0
+Investigator 4,Case,5,4,0.8,0

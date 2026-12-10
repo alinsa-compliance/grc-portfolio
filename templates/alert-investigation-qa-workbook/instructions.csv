@@ -1,0 +1,14 @@
+Alert Investigation and QA Workbook
+Prepared by Alexandra Sanchez | Portfolio sample template | December 2026
+"Portfolio sample notice: Harborline Financial, Inc. and every alert, case, customer, analyst, score, and date here are fictional. Public rules and guidance are real and cited in the project document. Replace the sample rows with your own. Not legal advice. No real SAR or customer data belongs in this file."
+""
+How to use it
+"1. QA Rubric: the criteria, what each score means, and which criteria are critical. Score each criterion 0 (not met), 1 (partly met), or 2 (met)."
+2. Alert QA: one row per sampled alert closed by Level 1. A case passes only if C1 (correct disposition) scores 2 and the total is 10 or more out of 12.
+"3. Case QA: one row per sampled case closed by the FIU. A case passes only if C1 (decision supported), C5 (timeliness), and C6 (confidentiality) score 2 and the total is 12 or more out of 14. C5 calculates from the dates: a SAR filed more than 30 calendar days after initial detection scores 0 (31 CFR 1022.320(b)(3))."
+"4. Initial detection date: the date Level 1 escalates the alert to a case, unless the investigator records an earlier date with a reason. Internal target: SAR decision by day 20 and filing by day 25, so peer review and QA have time before the 30-day limit."
+"5. Sample sizes each month: 45 closed alerts and 22 closed cases, picked at random with a recorded seed (OCC sampling table, zero expected errors)."
+"6. Any critical failure is fixed the same day: the alert is reopened or the case goes back to the investigator, and the FIU Manager is told."
+"7. QA Issues: patterns become issues with likelihood, impact, owner, and due date. Issues close only after QA retests them."
+8. Worked Case and Peer Review: the full worked example for case C-26-1187 and the second-reviewer checklist used on every case before the SAR decision.
+"9. Dashboard, Analyst Summary, and Heat Map: set the as-of date. Everything else calculates."

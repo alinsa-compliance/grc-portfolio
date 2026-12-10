@@ -1,0 +1,15 @@
+Worked Case: C-26-1187 (funnel account),
+Fictional case. Shows the steps from alert to SAR decision. No real customer or SAR data.,
+,
+Step,Detail
+Alert,"A-26-41377, Funnel account scenario, created Nov 3, 2026. 41 incoming peer-to-peer transfers from 29 senders ($38,460) in 18 days, then 6 international payouts to one beneficiary ($35,900)."
+Level 1 triage (Nov 6),"Profile: account opened Aug 2026; stated occupation student; stated monthly income under $1,500. Activity is about 25 times the stated income. Device shared with two other Harborline accounts. Escalated. Initial detection date set to Nov 6."
+Scope,"Lookback to account opening (Aug 12). The customer's account and the two device-linked accounts. Saltmarsh payout status data, including 2 returned payouts. Sender complaints. Open source checks on the beneficiary."
+Facts found,"1. 29 senders have no visible link to the customer; 11 are over 60 years old. 2. One sender filed a scam complaint on Nov 2 saying she was told to send money for a crypto investment. 3. Funds left within 24 hours of arrival in 34 of 41 transfers. 4. Both linked accounts show the same pattern at smaller amounts ($9,870 in, $9,400 out). 5. 2 payouts were returned by the beneficiary bank and resent to the same beneficiary at a different bank."
+Outreach,Customer asked about the source and purpose of funds on Nov 12. Reply on Nov 14: 'helping a friend move money for a business.' No documents given.
+Red flags,Many unrelated senders; rapid pass-through; activity far above stated income; shared device; scam complaint; payouts resent after returns.
+Peer review (Nov 24),Second reviewer completed the checklist. Two comments: add the returned-payout detail to the narrative; add the linked accounts as subjects. Both resolved Nov 24.
+SAR decision (Nov 25),"File. Reason to suspect the account is used to move scam proceeds (31 CFR 1022.320(a)(2)(i) and (iv)). Amount over the $2,000 threshold. Decided by the FIU Manager on day 19."
+Filed (Dec 1),Day 25 of 30. Linked accounts included as subjects.
+Other actions,"Accounts restricted Nov 25; exit approved Nov 30. Underlying facts referred to Lakeshore National Bank on Nov 30 (3 business days; Project 08, O-09). Monitoring team asked to add a shared-device factor to the funnel scenario (QI-04)."
+Continuing activity,"Accounts are closed, so no continuing activity review is planned. FinCEN's October 2025 FAQs confirm a separate review is not required."

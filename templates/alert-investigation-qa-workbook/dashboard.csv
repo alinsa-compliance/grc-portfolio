@@ -1,0 +1,39 @@
+Alert Investigation and QA Dashboard,,,,
+"Everything below the as-of date calculates from the other tabs, except the monthly population counts, which come from the case system.",,,,
+As-of date,2026-12-04,Enter the reporting date (or use =TODAY() in live use),,
+,,,,
+November 2026 population (from the case system),,,,
+Alerts closed,1396,,,
+Alerts worked within 30 days,1393,,,
+Alerts escalated to cases,118,,,
+Cases closed,37,,,
+SARs filed,13,,,
+Alert QA,,,,
+Alerts sampled,45,,,
+Passed,40,,,
+Alert QA pass rate,0.8889,,,
+Critical fails (wrong disposition),1,,,
+Case QA,,,,
+Cases sampled,22,,,
+Passed,19,,,
+Case QA pass rate,0.8636,,,
+Critical fails,0,,,
+SARs in sample,13,,,
+SARs filed within 30 days,13,,,
+SARs filed after day 25 (internal target),2,,,
+Average days from detection to filing,20.6154,,,
+Decisions made by day 20,18,,,
+Peer review done before decision,22,,,
+QA issues,,,,
+Open QA issues,5,,,
+Open High or Critical QA issues,1,,,
+Past-due QA issues,0,,,
+,,,,
+Key risk indicator,Value,Amber at,Red at,Status
+Alert QA pass rate (lower is worse),0.8889,0.95,0.9,Red
+Case QA pass rate (lower is worse),0.8636,0.95,0.85,Amber
+Critical QA fails (alerts and cases),1,1,2,Amber
+SARs filed after day 25,2,1,3,Amber
+Alerts worked within 30 days (lower is worse),0.9979,0.98,0.95,Green
+Open High or Critical QA issues,1,1,3,Amber
+Past-due QA issues,0,1,2,Green

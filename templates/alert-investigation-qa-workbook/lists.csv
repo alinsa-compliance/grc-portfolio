@@ -1,0 +1,8 @@
+Score,Alert disposition,Case decision,Scenario,Reason code,Yes/No
+0,"Closed, no further action",File SAR,"Funnel account (many senders, fast payout)",RC1 Activity fits known profile,Yes
+1,Escalated to case,No SAR,Rapid movement of funds,RC2 Documented source of funds,No
+2,,,High-risk corridor payouts,RC3 Duplicate of open case,
+,,,Structuring-like cash-in pattern,RC4 Below risk threshold after review,
+,,,Dormant account reactivated,RC5 Data or rule error,
+,,,Third-party funding of card,,
+,,,Peer-to-peer velocity spike,,

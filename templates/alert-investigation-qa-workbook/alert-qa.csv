@@ -1,0 +1,49 @@
+Alert QA: November 2026 sample (45 closed alerts),,,,,,,,,,,,,,,,,,
+White columns are inputs. Grey columns (O to S) calculate. Pass: C1 = 2 and total of 10 or more out of 12.,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+Alert ID,Scenario,Created,Closed,Analyst,Disposition,Reason code,C1 Disposition,C2 Profile,C3 Activity,C4 Linked,C5 Reason code,C6 Record,QA note,Total (of 12),Critical fail?,Result,Days to close,Within 30 days?
+A-26-40100,"Funnel account (many senders, fast payout)",2026-11-12,2026-11-25,Analyst 1,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,13,Yes
+A-26-40131,Rapid movement of funds,2026-11-02,2026-11-24,Analyst 2,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,22,Yes
+A-26-40162,High-risk corridor payouts,2026-11-06,2026-11-20,Analyst 3,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,14,Yes
+A-26-40193,Structuring-like cash-in pattern,2026-11-07,2026-11-16,Analyst 4,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,9,Yes
+A-26-40224,Dormant account reactivated,2026-11-14,2026-11-27,Analyst 5,Escalated to case,,2,2,1,2,2,2,,11,No,Pass,13,Yes
+A-26-40255,Third-party funding of card,2026-10-29,2026-11-25,Analyst 6,"Closed, no further action",RC2 Documented source of funds,2,1,2,2,2,2,,11,No,Pass,27,Yes
+A-26-40286,Peer-to-peer velocity spike,2026-10-23,2026-11-07,Analyst 1,"Closed, no further action",RC1 Activity fits known profile,0,2,2,1,1,2,Escalated after QA: linked account with the same device had a scam complaint. Reopened Dec 1 as case C-26-1219.,8,Yes,Fail,15,Yes
+A-26-40317,"Funnel account (many senders, fast payout)",2026-11-01,2026-11-29,Analyst 2,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,2,,12,No,Pass,28,Yes
+A-26-40348,Rapid movement of funds,2026-10-31,2026-11-27,Analyst 3,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,2,,12,No,Pass,27,Yes
+A-26-40379,High-risk corridor payouts,2026-11-14,2026-11-20,Analyst 4,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,6,Yes
+A-26-40410,Structuring-like cash-in pattern,2026-11-01,2026-11-19,Analyst 5,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,18,Yes
+A-26-40441,Dormant account reactivated,2026-10-09,2026-11-04,Analyst 6,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,2,,12,No,Pass,26,Yes
+A-26-40472,Third-party funding of card,2026-10-24,2026-11-05,Analyst 1,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,12,Yes
+A-26-40503,Peer-to-peer velocity spike,2026-10-29,2026-11-08,Analyst 2,Escalated to case,,2,2,2,2,2,1,,11,No,Pass,10,Yes
+A-26-40534,"Funnel account (many senders, fast payout)",2026-11-18,2026-11-22,Analyst 3,"Closed, no further action",RC4 Below risk threshold after review,2,0,2,2,1,2,Reason code RC1 but profile notes missing,9,No,Fail,4,Yes
+A-26-40565,Rapid movement of funds,2026-11-04,2026-11-28,Analyst 4,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,24,Yes
+A-26-40596,High-risk corridor payouts,2026-11-02,2026-11-05,Analyst 5,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,3,Yes
+A-26-40627,Structuring-like cash-in pattern,2026-10-20,2026-11-13,Analyst 6,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,24,Yes
+A-26-40658,Dormant account reactivated,2026-11-18,2026-11-27,Analyst 1,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,9,Yes
+A-26-40689,Third-party funding of card,2026-10-23,2026-11-06,Analyst 2,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,2,,12,No,Pass,14,Yes
+A-26-40720,Peer-to-peer velocity spike,2026-11-06,2026-11-24,Analyst 3,"Closed, no further action",RC2 Documented source of funds,2,2,2,1,2,2,,11,No,Pass,18,Yes
+A-26-40751,"Funnel account (many senders, fast payout)",2026-10-20,2026-11-07,Analyst 4,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,2,,12,No,Pass,18,Yes
+A-26-40782,Rapid movement of funds,2026-11-02,2026-11-06,Analyst 5,Escalated to case,,2,2,1,0,2,2,No linked-account check; history not summarized,9,No,Fail,4,Yes
+A-26-40813,High-risk corridor payouts,2026-11-09,2026-11-26,Analyst 6,"Closed, no further action",RC1 Activity fits known profile,2,1,2,2,2,2,,11,No,Pass,17,Yes
+A-26-40844,Structuring-like cash-in pattern,2026-11-01,2026-11-22,Analyst 1,"Closed, no further action",RC4 Below risk threshold after review,2,1,2,2,2,2,,11,No,Pass,21,Yes
+A-26-40875,Dormant account reactivated,2026-11-03,2026-11-07,Analyst 2,"Closed, no further action",RC1 Activity fits known profile,2,2,2,1,2,2,,11,No,Pass,4,Yes
+A-26-40906,Third-party funding of card,2026-11-05,2026-11-18,Analyst 3,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,13,Yes
+A-26-40937,Peer-to-peer velocity spike,2026-10-30,2026-11-20,Analyst 4,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,21,Yes
+A-26-40968,"Funnel account (many senders, fast payout)",2026-11-05,2026-11-24,Analyst 5,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,19,Yes
+A-26-40999,Rapid movement of funds,2026-10-30,2026-11-15,Analyst 6,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,2,,12,No,Pass,16,Yes
+A-26-41030,High-risk corridor payouts,2026-10-30,2026-11-10,Analyst 1,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,0,1,Reason code RC4 does not match the notes,9,No,Fail,11,Yes
+A-26-41061,Structuring-like cash-in pattern,2026-10-25,2026-11-09,Analyst 2,Escalated to case,,2,2,2,2,1,2,,11,No,Pass,15,Yes
+A-26-41092,Dormant account reactivated,2026-10-19,2026-11-16,Analyst 3,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,28,Yes
+A-26-41123,Third-party funding of card,2026-11-17,2026-11-26,Analyst 4,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,9,Yes
+A-26-41154,Peer-to-peer velocity spike,2026-10-19,2026-11-05,Analyst 5,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,1,,11,No,Pass,17,Yes
+A-26-41185,"Funnel account (many senders, fast payout)",2026-11-02,2026-11-06,Analyst 6,"Closed, no further action",RC4 Below risk threshold after review,2,2,2,2,2,2,,12,No,Pass,4,Yes
+A-26-41216,Rapid movement of funds,2026-10-26,2026-11-04,Analyst 1,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,9,Yes
+A-26-41247,High-risk corridor payouts,2026-10-19,2026-11-04,Analyst 2,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,16,Yes
+A-26-41278,Structuring-like cash-in pattern,2026-11-13,2026-11-29,Analyst 3,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,16,Yes
+A-26-41309,Dormant account reactivated,2026-10-22,2026-11-12,Analyst 4,"Closed, no further action",RC1 Activity fits known profile,2,1,2,2,2,0,Steps not recorded; result cannot be followed,9,No,Fail,21,Yes
+A-26-41340,Third-party funding of card,2026-11-13,2026-11-19,Analyst 5,Escalated to case,,2,2,2,2,2,2,,12,No,Pass,6,Yes
+A-26-41371,Peer-to-peer velocity spike,2026-10-17,2026-11-05,Analyst 6,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,19,Yes
+A-26-41402,"Funnel account (many senders, fast payout)",2026-11-09,2026-11-25,Analyst 1,"Closed, no further action",RC2 Documented source of funds,2,2,2,2,2,2,,12,No,Pass,16,Yes
+A-26-41433,Rapid movement of funds,2026-10-26,2026-11-23,Analyst 2,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,28,Yes
+A-26-41464,High-risk corridor payouts,2026-11-16,2026-11-25,Analyst 3,"Closed, no further action",RC1 Activity fits known profile,2,2,2,2,2,2,,12,No,Pass,9,Yes
