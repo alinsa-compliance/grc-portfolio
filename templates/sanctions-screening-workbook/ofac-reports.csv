@@ -1,0 +1,9 @@
+OFAC Reports: blocked and rejected,,,,,,,
+Due 10 business days after the event (31 CFR 501.603(b)(1) and 501.604(c)); annual report of property held June 30 due September 30 (501.603(b)(2)). Grey columns (G and H) calculate.,,,,,,,
+,,,,,,,
+Report ID,Type,What happened,Event date,Filed,Notes,Due,On time?
+R-26-07,Rejected,Payout to a beneficiary address in the Crimea region of Ukraine; no blocked person involved,2026-06-22,2026-07-01,,2026-07-07,Yes
+R-26-08,Rejected,"Payout to a beneficiary address in Iran (spelled ""Teheran""); no blocked person involved",2026-09-08,2026-09-17,,2026-09-22,Yes
+B-26-02,Blocked (initial),Incoming transfer to a customer later confirmed as an SDN; funds placed in a blocked account,2026-10-14,2026-10-23,"Customer account blocked; escalated to Lakeshore within 24 hours (Project 08, O-06)",2026-10-28,Yes
+R-26-09,Rejected,"Peer-to-peer transfer to a customer whose address had changed to Sevastopol, Crimea; no blocked person involved; account restricted",2026-11-20,2026-12-02,Thanksgiving in the window,2026-12-07,Yes
+AN-2026,Annual blocked property,"Blocked property held as of June 30, 2026",2026-06-30,2026-09-18,Due Sep 30,2026-09-30,Yes

@@ -1,0 +1,19 @@
+Standards Alignment (self-assessment crosswalk),,
+"Prepared by Alexandra Sanchez. This maps the workbook to published frameworks, rules, and guidance. It is not a certification or a claim of compliance with any standard or guidance.",,
+,,
+Tab,Standard and reference,What it supports
+Control Tests,OFAC Framework for Compliance Commitments (internal controls; testing and auditing); DOJ ECCP III.A Control Testing; ISACA CRISC Domain 3B,Control-by-control testing with fixed conclusion rules
+List Loads; Data Completeness,"OFAC Framework root cause VI (failure to update screening software; missing identifiers such as BICs); Wolfsberg Guidance on Sanctions Screening (data quality, list management)",Timeliness of list updates and completeness of every field that is screened
+Threshold Test,"Wolfsberg Guidance on Sanctions Screening (technology, calibration, testing); OFAC Framework root cause VI (alternative spellings)",Name and country variation testing at current and proposed thresholds
+Alert QA,Wolfsberg (alert generation and handling); DOJ ECCP III.A,Cleared alerts record why the match is ruled out
+OFAC Reports,"31 CFR 501.603, 501.604, and 501.601",Blocked and rejected reports in 10 business days; annual report; 10-year records
+Findings; Heat Map; Dashboard,"OFAC Framework (immediate and effective action, compensating controls); ISACA CRISC Domain 3C; COBIT 2019 MEA02","Rated findings, interim controls, KRIs, and validated closure"
+,,
+Sources,,
+OFAC A Framework for OFAC Compliance Commitments (May 2019): https://ofac.treasury.gov/media/16331/download?inline,,
+Wolfsberg Guidance on Sanctions Screening (January 2019): https://wolfsberg-group.org/resources/guidances-principles-standards-and-faqs/53,,
+31 CFR 501.601: https://www.ecfr.gov/current/title-31/section-501.601,,
+31 CFR 501.603: https://www.ecfr.gov/current/title-31/section-501.603,,
+31 CFR 501.604: https://www.ecfr.gov/current/title-31/section-501.604,,
+DOJ ECCP (Updated September 2024): https://www.justice.gov/criminal/criminal-fraud/page/file/937501/dl,,
+ISACA CRISC Exam Content Outline: https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline,,

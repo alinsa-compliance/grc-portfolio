@@ -1,0 +1,11 @@
+Findings and Remediation,,,,,,,,,,,,,,,,,
+White columns are inputs. Grey columns (M to R) calculate against the Dashboard as-of date.,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+Finding,Title,Control,Likelihood (1 to 5),Impact (1 to 5),Owner,Issued,Target date,Action,Completed date,Validated?,Validation evidence,Score,Rating,Latest allowed due date,Target within limit?,Status,Days past due
+SF-01,"Beneficiary country blank on 2.6% of Saltmarsh payouts, so country screening cannot run on them",SC-06,3,4,"Director, Compliance Systems",2026-12-04,2027-01-08,Make beneficiary country mandatory in the Saltmarsh file; reject records without it; add a daily completeness check with alerts,,,,12,High,2027-03-04,Yes,Open,
+SF-02,Current threshold misses 4 of 40 common name variations,SC-07,2,5,Sanctions Compliance Manager,2026-12-04,2027-02-26,Lower the individual-name threshold to 82 after staffing for 18% more alerts; add a name-order rule; retest all 40 strings,,,,10,High,2027-03-04,Yes,Open,
+SF-03,2 good-guy list entries not re-reviewed after customer data changed,SC-10,2,3,Sanctions Compliance Manager,2026-12-04,2027-01-29,Trigger a good-guy review when key customer fields change; re-review the 2 entries,,,,6,Moderate,2027-06-02,Yes,Open,
+SF-04,1 alert cleared on name only,SC-08,2,3,Sanctions Screening Lead,2026-12-04,2027-01-15,Make the identifier field mandatory to clear an alert; coach the analyst,,,,6,Moderate,2027-06-02,Yes,Open,
+SF-05,September SDN update live after 50 hours,SC-02,2,4,Sanctions Compliance Manager,2026-10-30,2026-12-31,Failure alert on the load job; same-day check by the analyst on duty (tracked as Project 08 F-04),2026-11-20,Yes,5 loads checked on Dec 1,8,Moderate,2027-04-28,Yes,Closed,
+SF-06,New corridor test file has no beneficiary bank BIC,SC-06,2,4,"Director, Compliance Systems",2026-12-04,2026-12-18,Add BIC to the Saltmarsh file spec and screen it against list identifiers before go-live,,,,8,Moderate,2027-06-02,Yes,Open,
+SF-07,Screening tool purges records after 5 years; OFAC requires 10,SC-12,2,3,"Director, Compliance Systems",2026-12-04,2027-01-29,Change the purge setting to 10 years before the first purge (Mar 2027); confirm in the purge log that nothing has been purged,,,,6,Moderate,2027-06-02,Yes,Open,

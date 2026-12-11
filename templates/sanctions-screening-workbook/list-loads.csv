@@ -1,0 +1,15 @@
+"List Loads: OFAC updates, Sep to Nov 2026",,,,,,
+Times in US Eastern. Grey columns (F and G) calculate. Over 24 hours is late.,,,,,,
+,,,,,,
+Load ID,Update,Published by OFAC,Live in screening,Notes,Hours to live,Within 24 hours?
+L-01,SDN List update,2026-09-03 15:10:00,2026-09-03 21:40:00,,6.5,Yes
+L-02,SDN List update,2026-09-11 11:30:00,2026-09-11 18:05:00,,6.6,Yes
+L-03,SDN List update,2026-09-18 16:45:00,2026-09-20 19:10:00,Scheduled job failed on Saturday; no failure alert (SF-05),50.4,No
+L-04,Non-SDN lists update,2026-09-25 10:00:00,2026-09-25 15:20:00,,5.3,Yes
+L-05,SDN List update,2026-10-02 14:20:00,2026-10-02 20:35:00,,6.3,Yes
+L-06,SDN List update,2026-10-16 12:05:00,2026-10-16 18:00:00,,5.9,Yes
+L-07,SDN List update,2026-10-29 15:40:00,2026-10-29 22:15:00,,6.6,Yes
+L-08,SDN List update,2026-11-05 11:15:00,2026-11-05 17:45:00,,6.5,Yes
+L-09,Non-SDN lists update,2026-11-13 13:00:00,2026-11-13 19:30:00,,6.5,Yes
+L-10,SDN List update,2026-11-20 16:30:00,2026-11-20 22:50:00,First load with the new failure alert,6.3,Yes
+L-11,SDN List update,2026-11-24 10:45:00,2026-11-24 16:10:00,,5.4,Yes

@@ -1,0 +1,14 @@
+Sanctions Screening Controls Workbook
+Prepared by Alexandra Sanchez | Portfolio sample template | December 2026
+"Portfolio sample notice: Harborline Financial, Inc., Saltmarsh Payments, Inc., the test names, and every control, test, finding, and date here are fictional. Test names are invented and belong only in a test list in a test environment, never in production. Public rules and guidance are real and cited in the project document. Not legal advice."
+""
+How to use it
+1. Control Tests: one row per screening control. Fill the white columns. Conclusions use the same rules as the other samples: 0 exceptions Effective; 1 or 2 Needs improvement; 3 or more Ineffective. Overrides need a written reason.
+2. List Loads: log each OFAC list update with the publication time (Eastern) and the time it was live in screening. Over 24 hours is late.
+"3. Data Completeness: for each feed and field sent to screening, enter records sent and records with the field populated. Below the threshold fails, because a blank field cannot be screened."
+4. Threshold Test: change the current and proposed thresholds at the top. Each test string should hit its test list entry. A miss means the setting or rules would not catch that variation.
+5. Alert QA: one row per sampled cleared alert. Every attribute must be Yes to pass.
+6. OFAC Reports: blocked and rejected reports are due within 10 business days (31 CFR 501.603 and 501.604). The annual report of blocked property held on June 30 is due by September 30.
+7. Findings: Likelihood (1 to 5) times Impact (1 to 5); same bands and due date limits as the other samples. Close only after the reviewer validates.
+8. Overall rating: Unsatisfactory if any Critical finding or three or more High; Needs improvement if any High or three or more Moderate; otherwise Satisfactory.
+9. Dashboard and Heat Map: set the as-of date. Everything else calculates.

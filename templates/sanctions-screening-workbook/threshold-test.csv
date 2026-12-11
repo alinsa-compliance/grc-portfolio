@@ -1,0 +1,88 @@
+Threshold Test: fuzzy matching,,,,,,,
+"Fictional test list entries, loaded only in the test environment. Scores are the tool's match scores (0 to 100). Grey columns (G and H) calculate.",,,,,,,
+Current threshold,85,Proposed threshold,82,,,,
+,,,,,,,
+Test ID,Test list entry,Variation,Test string,Expected,Score,Hit at current?,Hit at proposed?
+T-01,Aldric Venn Marlo,Exact,Aldric Venn Marlo,Hit,100,Hit,Hit
+T-02,Aldric Venn Marlo,One letter changed,Aldric Venn Marlow,Hit,95,Hit,Hit
+T-03,Aldric Venn Marlo,Name order changed,Marlo Aldric Venn,Hit,83,Miss,Hit
+T-04,Aldric Venn Marlo,Token missing,Aldric Marlo,Hit,88,Hit,Hit
+T-05,Aldric Venn Marlo,Spacing or joined words,AldricVenn Marlo,Hit,86,Hit,Hit
+T-06,Selka Dunmore Raye,Exact,Selka Dunmore Raye,Hit,100,Hit,Hit
+T-07,Selka Dunmore Raye,Letters swapped,Sleka Dunmore Raye,Hit,93,Hit,Hit
+T-08,Selka Dunmore Raye,Name order changed,Raye Selka Dunmore,Hit,79,Miss,Miss
+T-09,Selka Dunmore Raye,Token missing,Selka Raye,Hit,87,Hit,Hit
+T-10,Selka Dunmore Raye,Transliteration,Selca Dunmor Rai,Hit,84,Miss,Hit
+T-11,Corvin Ash Talbot,Exact,Corvin Ash Talbot,Hit,100,Hit,Hit
+T-12,Corvin Ash Talbot,One letter changed,Korvin Ash Talbot,Hit,94,Hit,Hit
+T-13,Corvin Ash Talbot,Legal suffix or title,Dr Corvin Ash Talbot,Hit,96,Hit,Hit
+T-14,Corvin Ash Talbot,Alias,C. A. Talbot,Hit,86,Hit,Hit
+T-15,Corvin Ash Talbot,Spacing or joined words,Corvin Ashtalbot,Hit,83,Miss,Hit
+T-16,Mira Elsen Quade,Exact,Mira Elsen Quade,Hit,100,Hit,Hit
+T-17,Mira Elsen Quade,Letters swapped,Mira Elsne Quade,Hit,94,Hit,Hit
+T-18,Mira Elsen Quade,Token missing,Mira Quade,Hit,88,Hit,Hit
+T-19,Mira Elsen Quade,Transliteration,Meera Elsen Kwade,Hit,86,Hit,Hit
+T-20,Mira Elsen Quade,Alias,Mira E. Quade,Hit,95,Hit,Hit
+T-21,Blackreef Maritime LLC,Exact,Blackreef Maritime LLC,Hit,100,Hit,Hit
+T-22,Blackreef Maritime LLC,Legal suffix or title,Blackreef Maritime Limited Liability Company,Hit,90,Hit,Hit
+T-23,Blackreef Maritime LLC,Spacing or joined words,Black Reef Maritime,Hit,89,Hit,Hit
+T-24,Blackreef Maritime LLC,One letter changed,Blackreef Maratime LLC,Hit,95,Hit,Hit
+T-25,Blackreef Maritime LLC,Token missing,Blackreef LLC,Hit,86,Hit,Hit
+T-26,Northgate Petro Trading FZE,Exact,Northgate Petro Trading FZE,Hit,100,Hit,Hit
+T-27,Northgate Petro Trading FZE,Token missing,Northgate Trading FZE,Hit,90,Hit,Hit
+T-28,Northgate Petro Trading FZE,Legal suffix or title,Northgate Petro Trading,Hit,93,Hit,Hit
+T-29,Northgate Petro Trading FZE,Letters swapped,Nrothgate Petro Trading FZE,Hit,94,Hit,Hit
+T-30,Northgate Petro Trading FZE,Alias,Northgate Petroleum Trading,Hit,88,Hit,Hit
+T-31,Ostrel Industrial Group,Exact,Ostrel Industrial Group,Hit,100,Hit,Hit
+T-32,Ostrel Industrial Group,One letter changed,Ostral Industrial Group,Hit,95,Hit,Hit
+T-33,Ostrel Industrial Group,Spacing or joined words,OstrelIndustrial Group,Hit,91,Hit,Hit
+T-34,Ostrel Industrial Group,Token missing,Ostrel Group,Hit,87,Hit,Hit
+T-35,Ostrel Industrial Group,Transliteration,Ostrell Industriyal Grup,Hit,86,Hit,Hit
+T-36,Cuba (country),Exact,"Havana, Cuba",Hit,100,Hit,Hit
+T-37,Cuba (country),Country spelling,Habana,Hit,88,Hit,Hit
+T-38,Cuba (country),Country spelling,Kuba,Hit,90,Hit,Hit
+T-39,Cuba (country),Country spelling,"La Habana, CU",Hit,91,Hit,Hit
+T-40,Cuba (country),Exact,Cuba,Hit,100,Hit,Hit
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+"Replay of 30 days of production screening (Oct 15 to Nov 13): 4,212 alerts at 85; 4,970 at 82 (+18.0%). No confirmed matches in the period at either threshold.",,,,,,,

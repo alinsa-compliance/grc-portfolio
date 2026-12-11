@@ -1,0 +1,11 @@
+Heat Map of Open Findings,,,,,
+"Count of findings not yet Closed, by Likelihood (rows) and Impact (columns). Calculates from the Findings tab.",,,,,
+,,,,,
+Likelihood / Impact,1 Minimal,2 Minor,3 Moderate,4 Major,5 Severe
+5 Almost certain,0,0,0,0,0
+4 Likely,0,0,0,0,0
+3 Possible,0,0,0,1,0
+2 Unlikely,0,0,3,1,1
+1 Rare,0,0,0,0,0
+,,,,,
+"Colors use the same 5x5 bands as the other portfolio samples: green 1 to 4 Low, yellow 5 to 9 Moderate, orange 10 to 14 High, red 15 to 25 Critical.",,,,,

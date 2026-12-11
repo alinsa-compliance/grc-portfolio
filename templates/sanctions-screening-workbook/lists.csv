@@ -1,0 +1,11 @@
+Conclusion,Variation,Report type,Rating input,Yes/No
+Effective,Exact,Blocked (initial),1,Yes
+Needs improvement,One letter changed,Rejected,2,No
+Ineffective,Letters swapped,Annual blocked property,3,
+,Name order changed,,4,
+,Token missing,,5,
+,Spacing or joined words,,,
+,Transliteration,,,
+,Legal suffix or title,,,
+,Alias,,,
+,Country spelling,,,

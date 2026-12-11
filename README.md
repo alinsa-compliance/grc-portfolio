@@ -30,7 +30,7 @@ A QA program for an internal generative AI assistant that answers employee polic
 
 ## Compliance QA and knowledge management projects
 
-Projects 04 to 09 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
+Projects 04 to 10 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
@@ -86,6 +86,16 @@ An alert-to-SAR-decision standard with QA built in: roles and decision rights, a
 - **Referenced:** 31 CFR 1022.320, FinCEN SAR FAQs (October 2025) and SAR narrative guidance, DOJ ECCP (September 2024), OCC sampling methodologies, ISACA CRISC and COBIT 2019.
 <!-- project-09 end -->
 
+<!-- project-10 start -->
+### 10. Sanctions Screening Controls Review
+
+A second-line review of sanctions screening: 12 controls tested from list updates to recordkeeping, a 40-string fuzzy matching test at the current and a proposed threshold with the alert volume cost, field-level data completeness checks on every screened feed, alert QA, good-guy list governance, OFAC blocked and rejected report deadlines, rated findings with interim controls, and KRIs. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](10-sanctions-screening-review/sanctions-screening-controls-review.md) / [Google Doc](https://docs.google.com/document/d/1NH0MkeU8gxr0Qyth6lRX8vEoZkyRfs555QQB__IyHRA/edit)
+- **Template:** [Sanctions Screening Workbook](templates/sanctions-screening-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/163HGtpKQQD6lrgdyKSpz5yjs9bULjzqLrqHMsw2E3dI/edit)
+- **Referenced:** OFAC Framework for Compliance Commitments (2019), Wolfsberg Guidance on Sanctions Screening (2019), 31 CFR 501.601, 501.603, and 501.604, DOJ ECCP (September 2024), ISACA CRISC and COBIT 2019.
+<!-- project-10 end -->
+
 ## Working templates
 
 | Template | What it does | Files |
@@ -124,6 +134,7 @@ grc-portfolio/
   07-regulatory-change-tracker/
   08-bank-partner-aml-oversight/
   09-tm-alert-investigation-qa/
+  10-sanctions-screening-review/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
@@ -133,6 +144,7 @@ grc-portfolio/
     regulatory-change-tracker/
     partner-oversight-workbook/
     alert-investigation-qa-workbook/
+    sanctions-screening-workbook/
 ```
 
 The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.

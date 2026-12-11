@@ -1,0 +1,13 @@
+Data Completeness: fields sent to screening,,,,,,
+Enter records sent and records with the field populated. Grey columns (F and G) calculate. A blank field cannot be screened.,,,,,,
+,,,,,,
+Feed,Field,Records sent,Records populated,Threshold,Populated,Pass?
+Customer master (name screening),Full name,1812440,1812440,0.995,1,Yes
+Customer master (name screening),Date of birth,1812440,1812440,0.995,1,Yes
+Customer master (name screening),Country of residence,1812440,1811902,0.995,0.9997,Yes
+Peer-to-peer payments (Nov),Counterparty name,3214560,3214560,0.995,1,Yes
+Saltmarsh payouts (Nov),Beneficiary name,148620,148620,0.995,1,Yes
+Saltmarsh payouts (Nov),Beneficiary country,148620,144756,0.995,0.974,No
+Saltmarsh payouts (Nov),Beneficiary bank name,148620,148591,0.995,0.9998,Yes
+New corridor test file (UAT),Beneficiary bank BIC,5000,0,0.995,0,No
+New corridor test file (UAT),Beneficiary country,5000,5000,0.995,1,Yes

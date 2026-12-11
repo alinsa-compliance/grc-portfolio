@@ -1,0 +1,49 @@
+"Alert QA: 45 cleared screening alerts, Sep to Nov 2026",,,,,,,,,
+Every attribute must be Yes (or N/A) to pass. Grey column J calculates.,,,,,,,,,
+,,,,,,,,,
+Alert ID,Date,Type,Disposition,A1 Disposition correct,A2 Identifier that rules out the match recorded,A3 Decided same business day,A4 Second review (possible matches),Note,Result
+S-26-70210,2026-11-25,Payment,"Cleared, not a match",Yes,Yes,Yes,Yes,,Pass
+S-26-70427,2026-11-09,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-70644,2026-10-23,Payout,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-70861,2026-10-23,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-71078,2026-09-21,Payout,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-71295,2026-09-28,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-71512,2026-11-05,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-71729,2026-10-05,Payment,"Cleared, not a match",Yes,Yes,Yes,Yes,,Pass
+S-26-71946,2026-10-21,Payout,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-72163,2026-11-17,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-72380,2026-11-06,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-72597,2026-09-02,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-72814,2026-11-30,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-73031,2026-09-21,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-73248,2026-09-04,Payment,"Cleared, not a match",Yes,Yes,Yes,Yes,,Pass
+S-26-73465,2026-10-26,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-73682,2026-11-30,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-73899,2026-11-20,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-74116,2026-09-09,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-74333,2026-11-17,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-74550,2026-10-07,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-74767,2026-09-30,Customer name,"Cleared, not a match",Yes,Yes,Yes,Yes,,Pass
+S-26-74984,2026-09-30,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-75201,2026-11-12,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-75418,2026-10-01,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-75635,2026-10-14,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-75852,2026-10-12,Customer name,"Cleared, not a match",Yes,No,Yes,N/A,Cleared on name only; no date of birth or country recorded. Re-reviewed Nov 30: not a match.,Fail
+S-26-76069,2026-11-26,Payout,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-76286,2026-11-02,Payout,"Cleared, not a match",Yes,Yes,Yes,Yes,,Pass
+S-26-76503,2026-09-07,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-76720,2026-09-23,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-76937,2026-11-19,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-77154,2026-11-24,Payout,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-77371,2026-10-06,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-77588,2026-09-14,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-77805,2026-10-20,Customer name,"Cleared, not a match",Yes,Yes,Yes,Yes,,Pass
+S-26-78022,2026-10-13,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-78239,2026-10-02,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-78456,2026-09-14,Payout,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-78673,2026-10-27,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-78890,2026-09-07,Payment,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-79107,2026-09-14,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-79324,2026-09-24,Customer name,"Cleared, not a match",Yes,Yes,Yes,Yes,,Pass
+S-26-79541,2026-11-19,Customer name,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
+S-26-79758,2026-11-30,Payout,"Cleared, not a match",Yes,Yes,Yes,N/A,,Pass
