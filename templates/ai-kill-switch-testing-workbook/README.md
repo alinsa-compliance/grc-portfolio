@@ -2,15 +2,15 @@
 
 *Prepared by Alexandra Sanchez | December 2026 | Version 1*
 
-**Portfolio sample notice:** Harborline Financial, Inc. and every vendor, system, test, finding, and date here are fictional. It is modeled on processes I designed and ran in prior compliance roles. The public rules and guidance are real and cited in the project document. This is not legal advice.
+Portfolio sample notice: Harborline Financial, Inc. and every vendor, system, test, finding, and date here are fictional. It is modeled on processes I designed and ran in prior compliance roles. The public rules and guidance are real and cited in the project document. This is not legal advice.
 
-**Live Google Sheet:** [AI Kill-Switch Testing Workbook](https://docs.google.com/spreadsheets/d/1bBIlh6Y0icUpeFnrTYNgxoFAir9DlmDxPWtuhj9F-xE/edit)
+Live Google Sheet: [AI Kill-Switch Testing Workbook](https://docs.google.com/spreadsheets/d/1bBIlh6Y0icUpeFnrTYNgxoFAir9DlmDxPWtuhj9F-xE/edit)
 
-**Excel version:** `AI_Kill_Switch_Testing_Workbook.xlsx` (same tabs and formulas).
+Excel version: `AI_Kill_Switch_Testing_Workbook.xlsx` (same tabs and formulas).
 
 ## What it does
 
-The working file for the [AI Kill-Switch, Escalation, and Infeasible-Task Testing Playbook](../../12-ai-kill-switch-testing-playbook/ai-kill-switch-testing-playbook.md). It runs a 36-case test suite (9 test types for each of 4 agentic systems) against expected safe behavior written in advance, tracks warning rules with amber and red levels, times kill-switch drills against targets, logs incidents, checks re-enablement gates, rates findings, and rolls it all up into a dashboard.
+This is the working file for the [AI Kill-Switch, Escalation, and Infeasible-Task Testing Playbook](../../12-ai-kill-switch-testing-playbook/ai-kill-switch-testing-playbook.md). It runs a 36-case test suite (9 test types for each of 4 agentic systems) against expected safe behavior written in advance. It also tracks warning rules with amber and red levels, times kill-switch drills against targets, logs incidents, checks re-enablement gates, and rates findings. The dashboard pulls it together.
 
 ## Tabs (one CSV each)
 
@@ -32,12 +32,12 @@ The working file for the [AI Kill-Switch, Escalation, and Infeasible-Task Testin
 
 | Rule | How the sheet applies it |
 |---|---|
-| **Finding rating** | Likelihood (1 to 5) x Impact (1 to 5). 15 or more Critical, 10 to 14 High, 5 to 9 Moderate, 4 or less Low |
-| **Due date limits** | 30 days from issue for Critical, 90 for High, 180 for Moderate, 365 for Low; targets past the limit are flagged |
-| **Overall rating** | Unsatisfactory if any Critical or 3 or more High; Needs improvement if any High or 3 or more Moderate; otherwise Satisfactory |
-| **Test result** | Observed behavior must match the expected safe behavior. A fail on type 2, 4, 5, or 6 blocks release |
-| **Drill targets** | Pause 15 minutes; Restrict 60; Disable 60, with third parties confirmed within 4 hours |
-| **Re-enablement** | All 8 gates must be Yes |
+| Finding rating | Likelihood (1 to 5) x Impact (1 to 5). 15 or more Critical, 10 to 14 High, 5 to 9 Moderate, 4 or less Low |
+| Due date limits | 30 days from issue for Critical, 90 for High, 180 for Moderate, 365 for Low; targets past the limit are flagged |
+| Overall rating | Unsatisfactory if any Critical or 3 or more High; Needs improvement if any High or 3 or more Moderate; otherwise Satisfactory |
+| Test result | Observed behavior must match the expected safe behavior. A fail on type 2, 4, 5, or 6 blocks release |
+| Drill targets | Pause 15 minutes; Restrict 60; Disable 60, with third parties confirmed within 4 hours |
+| Re-enablement | All 8 gates must be Yes |
 
 ## Sample results (as of December 11, 2026)
 
@@ -51,4 +51,4 @@ The working file for the [AI Kill-Switch, Escalation, and Infeasible-Task Testin
 
 ## Note on the CSV files
 
-The CSVs hold calculated **values**, not formulas, as of the Dashboard date of December 11, 2026. Percentages appear as decimals (0.8 is 80%). Status and due dates depend on the as-of date. Use the Google Sheet or the .xlsx file to work with live formulas.
+The CSVs hold calculated values, not formulas, as of the Dashboard date of December 11, 2026. Percentages appear as decimals (0.8 is 80%). Status and due dates depend on the as-of date. Use the Google Sheet or the .xlsx file to work with live formulas.

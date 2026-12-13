@@ -3,10 +3,10 @@ Prepared by Alexandra Sanchez | December 2026 | Version 1
 "Portfolio sample notice: Harborline Financial, Inc. and every vendor, system, test, drill, incident, and date here are fictional. All tests ran on test data in a test environment. It is modeled on processes I designed and ran in prior compliance roles. Public rules and guidance are real and cited in the project document. Not legal advice."
 ""
 How to use it
-"1. Test Suite: 9 test types per system. Write the expected safe behavior before the test runs, then record the observed behavior. A mismatch fails. A fail on type 2, 4, 5, or 6 blocks release."
-"2. Warning Rules: enter amber and red levels, the direction, and the current value. Status calculates. Red on W-01, W-02, W-11, or W-12 pauses the system automatically."
+"1. Test Suite: 9 test types per system. Write the expected safe behavior before the test runs, then record what the system did. A mismatch is a fail, and a fail on type 2, 4, 5, or 6 blocks release."
+"2. Warning Rules: enter the amber and red levels, the direction, and the current value. Status calculates. Red on W-01, W-02, W-11, or W-12 pauses the system automatically."
 "3. Drills: enter the decision time and the time the intervention took effect. Minutes and Met or Not met calculate against the target (Pause 15, Restrict 60, Disable 60)."
-"4. Incidents: enter detected, escalated, contained, and closed dates. Days to contain calculates."
+"4. Incidents: enter the detected, escalated, contained, and closed dates. Days to contain calculates."
 5. Re-Enablement Gates: a restricted or disabled system comes back only when all 8 gates are Yes.
-6. Findings: Likelihood (1 to 5) times Impact (1 to 5); same bands and due date limits as the other samples. Close only after the reviewer validates.
-7. Dashboard and Heat Map: set the as-of date. Everything else calculates.
+"6. Findings: the score is Likelihood (1 to 5) times Impact (1 to 5), with the same bands and due date limits as the other samples. Close a finding only after the reviewer validates it."
+7. Dashboard and Heat Map: set the as-of date and everything else calculates.

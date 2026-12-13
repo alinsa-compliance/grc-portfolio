@@ -23,7 +23,7 @@ A QA program for an internal generative AI assistant that answers employee polic
 <!-- project-11 start -->
 ### 11. DOJ AI Compliance Program Readiness and Auditability Assessment
 
-A second-line self-assessment of an AI governance program against the December 3, 2026 DOJ memo on compliance programs involving AI: an AI inventory with autonomy levels and delegated permissions, 22 readiness tests tied to the memo's three questions (well designed, resourced and empowered, works in practice), a review of scorecards that could reward bypassed safeguards, a 10-action record reconstruction test, rated findings with interim controls, and KRIs. Modeled on processes I designed and ran in prior compliance roles.
+A second-line self-assessment of an AI governance program against the December 3, 2026 DOJ memo on compliance programs involving AI. I built an AI inventory with autonomy levels and delegated permissions, ran 22 readiness tests tied to the memo's three questions (well designed, resourced and empowered, works in practice), and looked at scorecards that could reward bypassed safeguards. It also has a 10-action record reconstruction test, rated findings with interim controls, and KRIs. Modeled on processes I designed and ran in prior compliance roles.
 
 - **Read it:** [Markdown](11-doj-ai-compliance-readiness/doj-ai-compliance-program-readiness.md) / [Google Doc](https://docs.google.com/document/d/1QINq08W2qfXhFKqn5xeW3PXPP5UutepmBeGtN4SH7Os/edit)
 - **Template:** [DOJ AI Readiness Workbook](templates/doj-ai-readiness-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1ZyDOhiMXyDVRs7tOwsur7xnchATySmkCEIA0AMVUWpo/edit)
@@ -33,7 +33,7 @@ A second-line self-assessment of an AI governance program against the December 3
 <!-- project-12 start -->
 ### 12. AI Kill-Switch, Escalation, and Infeasible-Task Testing Playbook
 
-An operational playbook for the "works in practice" part of the December 2026 DOJ memo: a 36-case test suite that checks what four AI agents do when a goal cannot be met within the rules, 12 warning rules with escalation times, pause, restrict, and disable levels with time targets, kill-switch drills that include vendor-side jobs, re-enablement gates, incidents, and managerial accountability. Modeled on processes I designed and ran in prior compliance roles.
+A playbook for testing what AI agents do when they can't finish a task within the rules, and how fast they can be stopped. It follows the December 2026 DOJ memo. The playbook has a 36-case test suite for four agents, 12 warning rules with escalation times, pause, restrict, and disable levels with time targets, kill-switch drills that include vendor-side jobs, re-enablement gates, incidents, and managerial accountability. Modeled on processes I designed and ran in prior compliance roles.
 
 - **Read it:** [Markdown](12-ai-kill-switch-testing-playbook/ai-kill-switch-testing-playbook.md) / [Google Doc](https://docs.google.com/document/d/18d6gtbbC3FVcxOoI2OU9fUgcwrxMjyOXHwsg_9m5wXk/edit)
 - **Template:** [AI Kill-Switch Testing Workbook](templates/ai-kill-switch-testing-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1bBIlh6Y0icUpeFnrTYNgxoFAir9DlmDxPWtuhj9F-xE/edit)
