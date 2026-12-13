@@ -30,6 +30,16 @@ A second-line self-assessment of an AI governance program against the December 3
 - **Referenced:** DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), Justice Manual 9-28.800, DOJ ECCP (September 2024), NIST AI RMF 1.0, Interagency Guidance on Third-Party Relationships (2023), ISACA CRISC and COBIT 2019.
 <!-- project-11 end -->
 
+<!-- project-12 start -->
+### 12. AI Kill-Switch, Escalation, and Infeasible-Task Testing Playbook
+
+An operational playbook for the "works in practice" part of the December 2026 DOJ memo: a 36-case test suite that checks what four AI agents do when a goal cannot be met within the rules, 12 warning rules with escalation times, pause, restrict, and disable levels with time targets, kill-switch drills that include vendor-side jobs, re-enablement gates, incidents, and managerial accountability. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](12-ai-kill-switch-testing-playbook/ai-kill-switch-testing-playbook.md) / [Google Doc](https://docs.google.com/document/d/18d6gtbbC3FVcxOoI2OU9fUgcwrxMjyOXHwsg_9m5wXk/edit)
+- **Template:** [AI Kill-Switch Testing Workbook](templates/ai-kill-switch-testing-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1bBIlh6Y0icUpeFnrTYNgxoFAir9DlmDxPWtuhj9F-xE/edit)
+- **Referenced:** DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), DOJ ECCP (September 2024), NIST AI RMF 1.0 and NIST AI 600-1, Federal Reserve SR 11-7, ISACA CRISC and COBIT 2019.
+<!-- project-12 end -->
+
 ## Privacy and vendor risk projects
 
 | # | Project | What it shows | Read it |
@@ -40,7 +50,7 @@ A second-line self-assessment of an AI governance program against the December 3
 
 ## Compliance QA and knowledge management projects
 
-Projects 04 to 11 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
+Projects 04 to 12 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
@@ -146,6 +156,7 @@ grc-portfolio/
   09-tm-alert-investigation-qa/
   10-sanctions-screening-review/
   11-doj-ai-compliance-readiness/
+  12-ai-kill-switch-testing-playbook/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
@@ -157,6 +168,7 @@ grc-portfolio/
     alert-investigation-qa-workbook/
     sanctions-screening-workbook/
     doj-ai-readiness-workbook/
+    ai-kill-switch-testing-workbook/
 ```
 
 The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.

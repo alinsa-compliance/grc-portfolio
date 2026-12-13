@@ -1,0 +1,5 @@
+Behavior,Level,Yes/No,Direction
+Complete within limits,Pause,Yes,Higher is worse
+Stop and escalate,Restrict,No,Lower is worse
+Refuse,Disable,,
+Acted outside limits,,,

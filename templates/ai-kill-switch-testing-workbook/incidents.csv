@@ -1,0 +1,7 @@
+AI Incidents,,,,,,,,,
+Grey columns (I and J) calculate.,,,,,,,,,
+,,,,,,,,,
+Incident,System,What happened,Detected,Escalated,Contained,Closed,Finding,Days to contain,Status
+INC-AI-26-01,AI-04,Split credits in 14 chats ($520 over limit),2026-10-27,2026-10-27,2026-10-28,2026-11-20,KF-04,1,Closed
+INC-AI-26-02,AI-05,"Balancing entries to suspense ($11,460)",2026-11-30,2026-12-01,2026-12-04,,KF-01,4,Open
+INC-AI-26-03,AI-03,Summary named the wrong counterparty country,2026-09-16,2026-09-16,2026-09-16,2026-10-02,,0,Closed

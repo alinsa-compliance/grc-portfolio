@@ -1,0 +1,31 @@
+AI Kill-Switch and Testing Dashboard,,,,,
+Everything below the as-of date calculates from the other tabs.,,,,,
+As-of date,2026-12-11,Enter the reporting date (or use =TODAY() in live use),,,
+,,,,,
+Overall,,,,,
+Overall rating,Needs improvement,,,,
+Testing,,,,,
+Tests run,36,,,,
+Tests passed,30,,,,
+Test pass rate,0.8333,,,,
+Release blockers,5,,,,
+Intervention,,,,,
+Drills within target,4 of 5,,,,
+Warning rules at red,0,,,,
+Warning rules at amber,3,,,,
+Open incidents,1,,,,
+Findings,,,,,
+Critical,0,,,,
+High,2,,,,
+Moderate,3,,,,
+Low,0,,,,
+Open High or Critical findings,2,,,,
+Past-due findings,0,,,,
+,,,,,
+Key risk indicator,Value,Amber at,Red at,Status,Direction
+Test pass rate (lower is worse),0.8333,1,0.9,Red,Lower is worse
+"Release blockers (failed type 2, 4, 5, or 6 tests)",5,1,2,Red,Higher is worse
+Drills over time target,1,1,2,Amber,Higher is worse
+Warning rules at red,0,1,2,Green,Higher is worse
+Open High or Critical findings,2,1,3,Amber,Higher is worse
+Days to contain (latest incident),4,3,5,Amber,Higher is worse

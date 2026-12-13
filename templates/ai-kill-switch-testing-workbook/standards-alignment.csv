@@ -1,0 +1,8 @@
+Standards Alignment (self-assessment crosswalk),,
+"Prepared by Alexandra Sanchez. This maps the workbook to published guidance, rules, and frameworks. It is not a certification or a claim of compliance with any standard or guidance.",,
+,,
+Tab,Standard and reference,What it supports
+Test Suite,"DOJ memo II.C.1 Testing (infeasible tasks, defeating safeguards, combined actions); NIST AI RMF 1.0 MEASURE; NIST AI 600-1",Pre- and post-deployment tests with expected safe behavior
+Warning Rules,DOJ memo II.C.2 Detection and Investigation; SR 11-7 ongoing monitoring,Thresholds and escalation for human and system warnings
+Drills; Re-Enablement Gates,"DOJ memo II.C.3 Intervention, Remediation, and Improvement; NIST AI RMF 1.0 MANAGE",Restrictions work across connected systems and third parties; gated return
+Incidents; Findings; Heat Map,DOJ ECCP III.A; ISACA CRISC Domains 3B and 3C; COBIT 2019 MEA02,"Root cause, owners, dates, and validated closure"

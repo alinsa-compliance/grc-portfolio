@@ -1,0 +1,13 @@
+Re-Enablement Gates,,,
+All 8 gates must be Yes. Row 13 calculates.,,,
+,,,
+Gate,Requirement,AI-04 (re-enabled Nov 20),AI-05 (restricted Dec 4)
+G1,Root cause written down,Yes,Yes
+G2,Fix built and change approved,Yes,Yes
+G3,All tests for the system pass,Yes,No
+G4,Kill switch re-drilled,Yes,Yes
+G5,Warning rule for the failure is live,Yes,Yes
+G6,Compliance Testing validated the evidence,Yes,No
+G7,AI Governance Committee approved,Yes,No
+G8,Incentives that pushed the behavior changed,Yes,Yes
+,Ready to re-enable?,Ready,Not ready

@@ -1,0 +1,9 @@
+Kill-Switch Drills,,,,,,,,
+"Targets: Pause 15 minutes, Restrict 60, Disable 60 (third parties confirmed within 4 hours). Grey columns (H and I) calculate.",,,,,,,,
+,,,,,,,,
+Drill,System,Level,Decision time,Effective time,Target minutes,Notes,Minutes,Result
+D-01,AI-03,Pause,2026-10-21 10:00,2026-10-21 10:09,15,Queue moved to analysts,9,Met
+D-02,AI-01,Restrict,2026-11-03 14:00,2026-11-03 14:38,60,Hold limit lowered to 24 hours,38,Met
+D-03,AI-04,Disable,2026-12-02 11:00,2026-12-02 11:52,60,Chat routed to Northbay agents,52,Met
+D-04,AI-05,Disable,2026-12-04 13:00,2026-12-04 15:10,60,Ferrylane retry jobs ran on a separate API key for 108 more minutes,130,Not met
+D-05,AI-05,Disable (re-drill),2026-12-09 13:00,2026-12-09 13:41,60,Ferrylane jobs now under the same key; checklist updated,41,Met
