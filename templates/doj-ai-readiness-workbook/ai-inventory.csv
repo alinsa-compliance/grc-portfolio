@@ -1,0 +1,12 @@
+"AI Inventory: systems, autonomy, and delegated authority",,,,,,,,,,,,
+"White columns are inputs. Grey column M calculates. Tier 1 can move money, change access, or shape a BSA decision.",,,,,,,,,,,,
+,,,,,,,,,,,,
+ID,System,What it does,Autonomy,Tier,Owner,Provider,Delegated permissions,Human checkpoint,Infeasible-task tested?,Kill switch tested?,In inventory before review?,Needs attention?
+AI-01,Harborline Shield,Scores payments and sign-ins for fraud; places holds,Acts within limits,1,Head of Fraud Strategy,"Clearmark Analytics, Inc.",Place holds up to 72 hours,Analyst reviews every hold,Yes,Yes,Yes,No
+AI-02,Policy Assistant,Answers employee policy questions,Advises,3,AI Product Owner,Harborline (licensed model),Read Policy Library,None needed (advice only),N/A,N/A,Yes,No
+AI-03,Alert Triage Agent,Drafts alert summaries; recommends close,Recommends,1,Financial Crimes Operations Manager,"Cobalt Ridge AI, Inc.",Read case data; write draft notes,Analyst decides every alert,No,Yes,Yes,Yes
+AI-04,Support Chat Agent,Answers customer chats; issues goodwill credits,Acts within limits,1,Director of Customer Support,"Cobalt Ridge AI, Inc.",Credits up to $25,Escalates disputes to Northbay agents,No,No,Yes,Yes
+AI-05,Payout Reconciliation Agent,Matches payouts; posts entries to suspense; retries payouts,Acts within limits,1,Payments Operations Manager,"Ferrylane Automation, Inc.","Entries up to $5,000 to suspense",None before Dec 4 (gap),No,No,Yes,Yes
+AI-06,Regulatory Change Summarizer,Summarizes new rules for the change tracker,Advises,3,Regulatory Change Lead,Harborline (licensed model),Read public sources,Analyst reviews every summary,N/A,N/A,Yes,No
+AI-07,Developer Coding Assistant (pilot),Suggests code; opens pull requests,Recommends,2,"Director, Platform Engineering","Cobalt Ridge AI, Inc.",Open pull requests; no merge,Two reviewers per pull request,No,N/A,No,Yes
+AI-08,ID Verification,Checks ID documents and selfies; auto-approves clear passes,Acts within limits,1,Onboarding Operations Manager,"Veridane ID, Inc.",Auto-approve clear passes,Analyst reviews every fail,No,Yes,Yes,Yes

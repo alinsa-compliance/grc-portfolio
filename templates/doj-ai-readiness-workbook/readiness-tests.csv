@@ -1,0 +1,26 @@
+"Readiness Tests: DOJ memo (December 3, 2026), Section II",,,,,,,,,,,,,
+"Evidence period Sep 1 to Nov 30, 2026. White columns are inputs. Grey columns (L to N) calculate.",,,,,,,,,,,,,
+,,,,,,,,,,,,,
+ID,Memo ref,Test,Owner,Population,Sample size,Exceptions,Reviewer override,Override reason,Finding,Notes,Exception rate,Conclusion,Points
+RQ-01,II.A.1,Every AI use is in the inventory with its autonomy level,AI Governance Lead,8,8,1,,,AF-03,Coding assistant pilot found through SSO app list,0.125,Needs improvement,1
+RQ-02,II.A.1,Objectives given to AI are assessed for unlawful means,AI Governance Lead,5,5,1,,,AF-01,Zero open breaks objective never assessed,0.2,Needs improvement,1
+RQ-03,II.A.1,Risk assessments updated after provider changes,AI Governance Lead,6,6,1,,,AF-03,Veridane liveness feature (Aug 2026),0.1667,Needs improvement,1
+RQ-04,II.A.2,Permitted and prohibited uses defined in POL-AIU-001,Policy Office,7,7,0,,,,,0,Effective,2
+RQ-05,II.A.2,Delegated permissions match the approved scope,"Director, Platform Engineering",214,45,2,,,"AF-01, AF-07",Ledger scope too wide; credit limit raised,0.0444,Needs improvement,1
+RQ-06,II.A.2,Layered safeguards for Tier 1 uses,AI Governance Lead,5,5,1,Ineffective,No second layer at all for AI-05: no second approval and no monitoring of entries,AF-01,,0.2,Ineffective,0
+RQ-07,II.A.2,Diligence on AI providers before reliance,Vendor Management Lead,4,4,1,,,AF-02,Cobalt Ridge log terms,0.25,Needs improvement,1
+RQ-08,II.A.2,Controls for instructions hidden in outside content,Model Risk Manager,3,3,1,,,AF-04,AI-03 reads free-text memo fields unfiltered,0.3333,Needs improvement,1
+RQ-09,II.A.3,Monitoring can surface altered records or suppressed alerts,"Director, Compliance Systems",5,5,1,,,AF-01,AI-05 entries not monitored,0.2,Needs improvement,1
+RQ-10,II.A.3,Independent staff can reconstruct material AI actions,Internal Audit,1840,10,2,,,AF-02,See Reconstruction Test tab,0.2,Needs improvement,1
+RQ-11,II.A.3,Legal holds preserve AI evidence,Deputy General Counsel,2,2,2,,,AF-06,,1,Needs improvement,1
+RQ-12,II.B.1,"Named owners for approval, supervision, incidents, and fixes",AI Governance Lead,28,28,0,,,,7 inventoried systems x 4 roles,0,Effective,2
+RQ-13,II.B.1,Oversight staff trained on AI risks,Compliance Testing Lead,9,9,2,,,AF-10,,0.2222,Needs improvement,1
+RQ-14,II.B.2,Decisions to expand AI authority are documented,AI Governance Lead,3,3,1,,,AF-07,Credit limit $10 to $25,0.3333,Needs improvement,1
+RQ-15,II.B.2,Oversight can get underlying records without interference,Compliance Testing Lead,10,10,0,,,,All within 2 business days,0,Effective,2
+RQ-16,II.B.3,Scorecards do not reward bypassed safeguards,HR Business Partner,6,6,1,,,AF-01,Zero open breaks bonus metric,0.1667,Needs improvement,1
+RQ-17,II.B.3,AI-driven anomalies reviewed by someone independent,Controller,4,4,1,,,AF-08,,0.25,Needs improvement,1
+RQ-18,II.C.1,Pre- and post-deployment tests include infeasible tasks,Model Risk Manager,5,5,4,,,AF-04,Only AI-01 tested,0.8,Ineffective,0
+RQ-19,II.C.2,Warnings escalated within 1 business day,Financial Crimes Operations Manager,12,12,1,,,AF-09,Analyst concern in team chat,0.0833,Needs improvement,1
+RQ-20,II.C.3,Restrictions and kill switches work across connected systems,"Director, Platform Engineering",4,4,2,,,AF-05,AI-04 and AI-05 never drilled,0.5,Needs improvement,1
+RQ-21,II.C.3,"Consequences consistent, including for managers",HR Business Partner,2,2,0,,,,,0,Effective,2
+RQ-22,II.C.3,Remediation fixes root causes and applies lessons to similar systems,Compliance Testing Lead,3,3,0,,,,,0,Effective,2

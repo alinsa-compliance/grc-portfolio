@@ -1,0 +1,9 @@
+Standards Alignment (self-assessment crosswalk),,
+"Prepared by Alexandra Sanchez. This maps the workbook to published guidance, rules, and frameworks. It is not a certification or a claim of compliance with any standard or guidance.",,
+,,
+Tab,Standard and reference,What it supports
+AI Inventory,DOJ memo II.A.1 Risk Assessment and II.A.2 Authority and Controls; NIST AI RMF 1.0 MAP,"Where AI is used, its autonomy, owners, providers, and delegated permissions"
+Readiness Tests,"DOJ memo Section II (A, B, and C); Justice Manual 9-28.800; DOJ ECCP (September 2024)",One test per memo question with fixed conclusion rules
+Reconstruction Test,DOJ memo II.A.3 Monitoring and Records,Independent reconstruction of human involvement and material AI actions
+Findings; Heat Map,DOJ ECCP III.A; ISACA CRISC Domains 3B and 3C; COBIT 2019 MEA02,"Rated findings, owners, due dates, and validated closure"
+Dashboard,ISACA CRISC Domain 3C; COBIT 2019 MEA02,KRIs and reporting to the AI Governance Committee

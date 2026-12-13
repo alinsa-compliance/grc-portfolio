@@ -20,6 +20,16 @@ A QA program for an internal generative AI assistant that answers employee polic
 - **Referenced:** NIST AI RMF 1.0 and NIST AI 600-1, DOJ ECCP (September 2024), IAPP AIGP body of knowledge, OCC sampling handbook.
 <!-- project-04 end -->
 
+<!-- project-11 start -->
+### 11. DOJ AI Compliance Program Readiness and Auditability Assessment
+
+A second-line self-assessment of an AI governance program against the December 3, 2026 DOJ memo on compliance programs involving AI: an AI inventory with autonomy levels and delegated permissions, 22 readiness tests tied to the memo's three questions (well designed, resourced and empowered, works in practice), a review of scorecards that could reward bypassed safeguards, a 10-action record reconstruction test, rated findings with interim controls, and KRIs. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](11-doj-ai-compliance-readiness/doj-ai-compliance-program-readiness.md) / [Google Doc](https://docs.google.com/document/d/1QINq08W2qfXhFKqn5xeW3PXPP5UutepmBeGtN4SH7Os/edit)
+- **Template:** [DOJ AI Readiness Workbook](templates/doj-ai-readiness-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/1ZyDOhiMXyDVRs7tOwsur7xnchATySmkCEIA0AMVUWpo/edit)
+- **Referenced:** DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), Justice Manual 9-28.800, DOJ ECCP (September 2024), NIST AI RMF 1.0, Interagency Guidance on Third-Party Relationships (2023), ISACA CRISC and COBIT 2019.
+<!-- project-11 end -->
+
 ## Privacy and vendor risk projects
 
 | # | Project | What it shows | Read it |
@@ -30,7 +40,7 @@ A QA program for an internal generative AI assistant that answers employee polic
 
 ## Compliance QA and knowledge management projects
 
-Projects 04 to 10 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
+Projects 04 to 11 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
@@ -117,7 +127,7 @@ Each project ends with a **Standards Alignment** section: a crosswalk to the IAP
 
 ## Frameworks and law referenced
 
-NIST SP 1326 and SP 800-161r1 (C-SCRM), NIST AI RMF 1.0, the CCPA and its regulations (11 CCR 7000 and following, including the 2026 ADMT and risk assessment rules), GDPR, the EU AI Act, the GLBA Safeguards Rule (16 CFR Part 314), and the Bank Secrecy Act and FinCEN recordkeeping rules. Citations are in each document.
+NIST SP 1326 and SP 800-161r1 (C-SCRM), NIST AI RMF 1.0, the DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), the CCPA and its regulations (11 CCR 7000 and following, including the 2026 ADMT and risk assessment rules), GDPR, the EU AI Act, the GLBA Safeguards Rule (16 CFR Part 314), and the Bank Secrecy Act and FinCEN recordkeeping rules. Citations are in each document.
 
 ## Repository layout
 
@@ -135,6 +145,7 @@ grc-portfolio/
   08-bank-partner-aml-oversight/
   09-tm-alert-investigation-qa/
   10-sanctions-screening-review/
+  11-doj-ai-compliance-readiness/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
@@ -145,6 +156,7 @@ grc-portfolio/
     partner-oversight-workbook/
     alert-investigation-qa-workbook/
     sanctions-screening-workbook/
+    doj-ai-readiness-workbook/
 ```
 
 The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.

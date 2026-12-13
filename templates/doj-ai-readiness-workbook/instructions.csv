@@ -1,0 +1,11 @@
+DOJ AI Compliance Program Readiness Workbook
+Prepared by Alexandra Sanchez | December 2026 | Version 1
+"Portfolio sample notice: Harborline Financial, Inc. and every vendor, system, test, finding, and date here are fictional. It is modeled on processes I designed and ran in prior compliance roles. Public rules and guidance are real and cited in the project document. Not legal advice."
+""
+How to use it
+"1. AI Inventory: one row per AI system with autonomy, tier, owner, provider, delegated permissions, and whether infeasible-task testing and a kill-switch drill have been done. Column M flags rows that need attention."
+"2. Readiness Tests: one row per test, each tied to a question in Section II of the December 3, 2026 DOJ memo. Enter population, sample, and exceptions. Conclusions: 0 exceptions Effective; 1 or 2 Needs improvement; 3 or more Ineffective. Overrides need a written reason."
+3. Reconstruction Test: one row per sampled AI action. An independent reviewer marks each of the seven elements Yes or No from records alone. Any No fails the action.
+"4. Findings: Likelihood (1 to 5) times Impact (1 to 5). 15 or more Critical, 10 to 14 High, 5 to 9 Moderate, 4 or less Low. Due date limits 30, 90, 180, and 365 days. Close only after the reviewer validates."
+5. Overall rating: Unsatisfactory if any Critical finding or three or more High; Needs improvement if any High or three or more Moderate; otherwise Satisfactory.
+6. Dashboard and Heat Map: set the as-of date. Everything else calculates.

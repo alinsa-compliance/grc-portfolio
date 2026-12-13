@@ -1,0 +1,33 @@
+DOJ AI Readiness Dashboard,,,,,
+Everything below the as-of date calculates from the other tabs.,,,,,
+As-of date,2026-12-11,Enter the reporting date (or use =TODAY() in live use),,,
+,,,,,
+Overall,,,,,
+Overall rating,Needs improvement,,,,
+Readiness tests,,,,,
+Tests performed,22,,,,
+Effective,5,,,,
+Needs improvement,15,,,,
+Ineffective,2,,,,
+Conclusions changed by reviewer override,1,,,,
+"Readiness score (Effective 2, Needs improvement 1, Ineffective 0)",0.5682,,,,
+Findings,,,,,
+Critical,0,,,,
+High,2,,,,
+Moderate,6,,,,
+Low,2,,,,
+Open High or Critical findings,2,,,,
+Past-due findings,0,,,,
+AI inventory and records,,,,,
+AI systems in inventory,8,,,,
+Tier 1 systems,5,,,,
+Reconstruction pass rate,0.8,,,,
+,,,,,
+Key risk indicator,Value,Amber at,Red at,Status,Direction
+Readiness tests rated Ineffective,2,1,3,Amber,Higher is worse
+Open High or Critical findings,2,1,3,Amber,Higher is worse
+Record reconstruction pass rate,0.8,0.95,0.9,Red,Lower is worse
+AI uses found outside the inventory,1,1,2,Amber,Higher is worse
+Tier 1 systems without infeasible-task testing,4,1,2,Red,Higher is worse
+Tier 1 systems with untested kill switch,2,1,2,Red,Higher is worse
+Past-due findings,0,1,2,Green,Higher is worse

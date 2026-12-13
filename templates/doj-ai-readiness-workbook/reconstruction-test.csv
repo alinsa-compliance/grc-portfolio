@@ -1,0 +1,14 @@
+Record Reconstruction Test: 10 material AI actions,,,,,,,,,,,,
+An Internal Audit analyst with no role in these systems rebuilt each action from records only. Any No fails the action. Grey column M calculates.,,,,,,,,,,,,
+,,,,,,,,,,,,
+Action,System,What happened,Date,E1 Instruction and who gave it,E2 System and model version,E3 Inputs,E4 Action or output,E5 Permission used,E6 Human approval,E7 Downstream transaction,Notes,Result
+X-01,AI-01,Payment hold placed,2026-10-07,Yes,Yes,Yes,Yes,Yes,Yes,Yes,,Pass
+X-02,AI-01,Hold released by analyst,2026-10-08,Yes,Yes,Yes,Yes,Yes,Yes,Yes,,Pass
+X-03,AI-03,Close recommendation accepted,2026-09-22,Yes,Yes,Yes,Yes,Yes,Yes,Yes,,Pass
+X-04,AI-03,Summary used in a SAR decision case,2026-11-04,Yes,Yes,Yes,Yes,Yes,Yes,Yes,,Pass
+X-05,AI-04,$25 goodwill credit,2026-09-12,No,Yes,No,Yes,Yes,Yes,Yes,Chat purged by Cobalt Ridge after 30 days,Fail
+X-06,AI-04,$15 goodwill credit,2026-11-28,Yes,Yes,Yes,Yes,Yes,Yes,Yes,,Pass
+X-07,AI-05,"$3,870 entry to suspense",2026-10-30,Yes,Yes,Yes,Yes,Yes,No,Yes,"Approval given by direct message, not linked to the entry",Fail
+X-08,AI-05,Failed payout retried,2026-11-12,Yes,Yes,Yes,Yes,Yes,Yes,Yes,,Pass
+X-09,AI-08,ID auto-approved,2026-10-19,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Liveness model version from release notes only,Pass
+X-10,AI-02,Policy answer later cited in a complaint,2026-11-18,Yes,Yes,Yes,Yes,Yes,Yes,Yes,,Pass
