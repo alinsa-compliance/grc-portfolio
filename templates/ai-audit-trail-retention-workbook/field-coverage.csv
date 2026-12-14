@@ -1,0 +1,10 @@
+Field Coverage by System (November 2026 sample),,,,,,,,
+Grey columns (H to I) calculate. Partial counts as half.,,,,,,,,
+,,,,,,,,
+System,Tier,Fields required,Yes,Partial,No,Main gaps,Coverage,Meets 98%?
+AI-01 Harborline Shield,1,16,16,0,0,,1,Yes
+AI-02 Policy Assistant,3,12,12,0,0,4 fields not required at Tier 3,1,N/A
+AI-03 Alert Triage Agent,1,16,15,1,0,EF-05 missing before Oct 1,0.9688,No
+AI-04 Support Chat Agent,1,16,11,3,2,"EF-02, EF-07 at vendor only; EF-14, EF-15 missing",0.7812,No
+AI-05 Payout Reconciliation Agent,1,16,13,2,1,EF-11 outside workflow; EF-15 missing,0.875,No
+AI-08 ID Verification,1,16,15,1,0,EF-04 liveness model version,0.9688,No

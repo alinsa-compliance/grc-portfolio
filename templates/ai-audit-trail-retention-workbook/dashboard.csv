@@ -1,0 +1,29 @@
+AI Audit Trail and Retention Dashboard,,,,,
+Everything below the as-of date calculates from the other tabs.,,,,,
+As-of date,2026-12-11,Enter the reporting date (or use =TODAY() in live use),,,
+,,,,,
+Overall,,,,,
+Overall rating,Needs improvement,,,,
+Records,,,,,
+Reconstruction drill pass rate,0.7917,,,,
+Median minutes to rebuild an action,47,,,,
+Tier 1 systems under 98% field coverage,4,,,,
+Retention settings shorter than the schedule,3,,,,
+Vendor log clause gaps,8,,,,
+Legal holds without AI logs,2,,,,
+Findings,,,,,
+Critical,0,,,,
+High,1,,,,
+Moderate,4,,,,
+Low,1,,,,
+Open High or Critical findings,1,,,,
+Past-due findings,0,,,,
+,,,,,
+Key risk indicator,Value,Amber at,Red at,Status,Direction
+Reconstruction drill pass rate,0.7917,0.95,0.9,Red,Lower is worse
+Tier 1 systems under 98% field coverage,4,1,2,Red,Higher is worse
+Retention settings shorter than the schedule,3,1,2,Red,Higher is worse
+Vendor log clause gaps,8,1,3,Red,Higher is worse
+Legal holds without AI logs,2,1,1,Red,Higher is worse
+Median minutes to rebuild an action,47,60,120,Green,Higher is worse
+Open High or Critical findings,1,1,3,Amber,Higher is worse

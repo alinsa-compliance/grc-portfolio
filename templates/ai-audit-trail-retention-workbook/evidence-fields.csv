@@ -1,0 +1,20 @@
+Required Evidence Fields (STD-REC-AI-01),,
+"Every material AI action. Tier 3 systems keep EF-01 to EF-04, EF-07 to EF-10, EF-12, and EF-16.",,
+,,
+ID,Field,Why it matters
+EF-01,Who or what triggered the action,Human involvement
+EF-02,Instruction or objective text,What the system was asked to do
+EF-03,System ID and environment,Which system acted
+EF-04,Model and version,What the system was at the time
+EF-05,Prompt or configuration version,The rules it was running under
+EF-06,Permission or limit used,What it was authorized to do
+EF-07,Input record references,"What it saw, with less data kept"
+EF-08,"Sources retrieved (including system-generated explanations, labeled)",What it relied on
+EF-09,"Output or action, with transaction ID",What it did and where it landed
+EF-10,"Timestamps in UTC, in sequence",Order of events
+EF-11,"Human approval or override (who, when, decision, reason)",Human involvement
+EF-12,Warnings raised and to whom,Detection and escalation
+EF-13,Vendor request and response ID,Link to third-party records
+EF-14,Vendor retention reference,Where the vendor copy is and until when
+EF-15,Integrity protection (write-once storage or hash),Records cannot be quietly changed
+EF-16,"Link to case, incident, or legal hold",Findability when it matters

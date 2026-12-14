@@ -1,0 +1,10 @@
+Findings and Remediation,,,,,,,,,,,,,,,,,
+White columns are inputs. Grey columns (M to R) calculate against the Dashboard as-of date.,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+Finding,Title,Linked to,Likelihood (1 to 5),Impact (1 to 5),Owner,Issued,Target date,Action,Completed date,Validated?,Validation evidence,Score,Rating,Latest allowed due date,Target within limit?,Status,Days past due
+RF-01,"Cobalt Ridge keeps chats 30 days, with no export, preservation, or investigation clause and no risk acceptance","RS-04; C1 to C3, C6, C7",3,4,Vendor Management Lead,2026-12-11,2027-03-05,Amend contract; nightly export to Harborline write-once storage,,,,12,High,2027-03-11,Yes,Open,
+RF-02,AI-05 approvals outside the workflow; Ferrylane logs kept 13 months against 7 years,RS-03; MA-20,3,3,Controller,2026-12-11,2027-02-26,Approvals only in the entry workflow; extend Ferrylane retention,,,,9,Moderate,2027-06-09,Yes,Open,
+RF-03,2 of 3 legal holds left out AI logs,"LH-26-04, LH-26-05",2,4,Deputy General Counsel,2026-12-11,2027-01-29,Add AI records and vendor logs to the hold checklist,,,,8,Moderate,2027-06-09,Yes,Open,
+RF-04,AI-03 platform logs kept 2 years against 5; prompt version missing before Oct 1,RS-01; MA-11,2,3,"Director, Compliance Systems",2026-12-11,2027-02-12,Extend retention to 5 years; backfill version registry,,,,6,Moderate,2027-06-09,Yes,Open,
+RF-05,Veridane added a liveness model without notice and does not report its version,C4; MA-22,2,3,Vendor Management Lead,2026-12-11,2027-03-31,Add change notice clause; version in API response,,,,6,Moderate,2027-06-09,Yes,Open,
+RF-06,AI-04 and AI-05 logs in editable storage,EF-15,2,2,"Director, Compliance Systems",2026-12-11,2027-03-31,Move to write-once storage,,,,4,Low,2027-12-11,Yes,Open,

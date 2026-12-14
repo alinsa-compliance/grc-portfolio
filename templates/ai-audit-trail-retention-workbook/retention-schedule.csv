@@ -1,0 +1,13 @@
+Retention Schedule,,,,,,
+Years. 30 days = 0.08. Grey column G calculates.,,,,,,
+,,,,,,
+ID,Record,Required (years),Basis,Current setting (years),Note,Meets?
+RS-01,AI-03 records in alert and SAR decision files,5,31 CFR 1010.430(d); 1022.320(d),2,Platform logs 2 years,No
+RS-02,AI records tied to a sanctions alert or block,10,31 CFR 501.601,,Not in use yet,N/A
+RS-03,"AI-05 entries, proposals, and approvals",7,POL-REC-001 (accounting records),1.08,Ferrylane 13 months,No
+RS-04,AI-04 chats and credits,5,POL-REC-001 (customer transaction records),0.08,Cobalt Ridge 30 days,No
+RS-05,"AI-01 scores, reason codes, and holds",5,31 CFR 1010.430(d); POL-REC-001,5,,Yes
+RS-06,AI-08 ID results (years after account closes),5,Lakeshore program agreement,5,,Yes
+RS-07,Tier 3 assistant logs,1,Data minimization; Cal. Civ. Code 1798.100(c),1,,Yes
+RS-08,"Model, prompt, and permission versions (after system retired)",5,POL-REC-001,99,Kept indefinitely (99 = no purge),Yes
+RS-09,"Test, drill, and intervention records",5,POL-REC-001,5,,Yes

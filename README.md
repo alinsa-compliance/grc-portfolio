@@ -40,6 +40,16 @@ A playbook for testing what AI agents do when they can't finish a task within th
 - **Referenced:** DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), DOJ ECCP (September 2024), NIST AI RMF 1.0 and NIST AI 600-1, Federal Reserve SR 11-7, ISACA CRISC and COBIT 2019.
 <!-- project-12 end -->
 
+<!-- project-13 start -->
+### 13. AI Audit Trail and Record-Retention Standard
+
+A records standard so independent staff can rebuild what an AI system did, who told it to, and who approved it. It sets 16 required evidence fields and checks field coverage by system. It also has a retention schedule tied to BSA, OFAC, and internal rules, legal hold triggers that include AI logs, seven vendor log-access clauses, and a 24-action mock reconstruction drill with findings and KRIs. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](13-ai-audit-trail-retention-standard/ai-audit-trail-retention-standard.md) / [Google Doc](https://docs.google.com/document/d/19GfN0DNWKX9ePurcqvzU3IRkh_TW_nUQmStH1jwSJkQ/edit)
+- **Template:** [AI Audit Trail and Retention Workbook](templates/ai-audit-trail-retention-workbook/) / [Google Sheet](https://docs.google.com/spreadsheets/d/13iJQOLmmXVF3-EWfPA0FqAmizdoyR3ueaGZdog2vfu4/edit)
+- **Referenced:** DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), 31 CFR 1010.430, 1022.320, and 501.601, Fed. R. Civ. P. 37(e), NIST SP 800-92, Interagency Guidance on Third-Party Relationships (2023), NIST AI RMF 1.0.
+<!-- project-13 end -->
+
 ## Privacy and vendor risk projects
 
 | # | Project | What it shows | Read it |
@@ -50,7 +60,7 @@ A playbook for testing what AI agents do when they can't finish a task within th
 
 ## Compliance QA and knowledge management projects
 
-Projects 04 to 12 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
+Projects 04 to 13 each end with a Standards Alignment section that includes a self-assessment against the DOJ Criminal Division's Evaluation of Corporate Compliance Programs (ECCP, updated September 2024). It is not a claim that any program meets DOJ expectations.
 
 <!-- project-05 start -->
 ### 05. Compliance QA Testing Program
@@ -157,6 +167,7 @@ grc-portfolio/
   10-sanctions-screening-review/
   11-doj-ai-compliance-readiness/
   12-ai-kill-switch-testing-playbook/
+  13-ai-audit-trail-retention-standard/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
@@ -169,6 +180,7 @@ grc-portfolio/
     sanctions-screening-workbook/
     doj-ai-readiness-workbook/
     ai-kill-switch-testing-workbook/
+    ai-audit-trail-retention-workbook/
 ```
 
 The Google Docs and Sheets versions have the full formatting (colored heat maps, clickable contents). The Markdown versions show heat map colors with colored squares: 🟩 Low, 🟨 Moderate, 🟧 High, 🟥 Critical.

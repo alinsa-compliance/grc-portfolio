@@ -1,0 +1,13 @@
+AI Audit Trail and Record-Retention Workbook
+Prepared by Alexandra Sanchez | December 2026 | Version 1
+"Portfolio sample notice: Harborline Financial, Inc. and every vendor, system, setting, hold, drill result, and date here are fictional. It is modeled on processes I designed and ran in prior compliance roles. Public rules and guidance are real and cited in the project document. Not legal advice."
+""
+How to use it
+1. Evidence Fields: the 16 fields every material AI action must leave behind. Tier 1 systems need all 16.
+"2. Field Coverage: for each system, enter the fields required and how many are Yes, Partial, or No. Partial counts as half. The Tier 1 target is 98%."
+3. Retention Schedule: enter the required period in years and the current setting in years (30 days = 0.08; 99 means no purge). Meets? calculates.
+4. Legal Holds: enter the trigger and issue dates. Business days calculate. Every hold has to name AI records and vendor logs.
+5. Vendor Clauses: Yes or No for each of the 7 clauses per vendor. Gaps calculate in row 12.
+"6. Reconstruction Drill: an independent reviewer marks 7 elements Yes, No, or N/A from records alone. Any No fails the action."
+"7. Findings: the score is Likelihood (1 to 5) times Impact (1 to 5), with the same bands and due date limits as the other samples. Close a finding only after the reviewer validates it."
+8. Dashboard and Heat Map: set the as-of date and everything else calculates.

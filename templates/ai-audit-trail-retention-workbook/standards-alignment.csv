@@ -1,0 +1,9 @@
+Standards Alignment (self-assessment crosswalk),,
+"Prepared by Alexandra Sanchez. This maps the workbook to published guidance, rules, and frameworks. It is not a certification or a claim of compliance with any standard or guidance.",,
+,,
+Tab,Standard and reference,What it supports
+Evidence Fields; Field Coverage,DOJ memo II.A.3 and Section I principle 5; NIST SP 800-92; NIST AI RMF 1.0 GOVERN and MANAGE,Fields needed to reconstruct human involvement and material AI actions
+Retention Schedule,31 CFR 1010.430(d); 31 CFR 1022.320(d); 31 CFR 501.601; Cal. Civ. Code 1798.100(c); POL-REC-001,Periods tied to the rule behind the linked business record
+Legal Holds,DOJ memo II.A.3 (preservation); Fed. R. Civ. P. 37(e),Holds name AI records and vendor logs
+Vendor Clauses,DOJ memo II.A.2 (provider dependencies); Interagency Guidance on Third-Party Relationships (2023),"Retention, export, preservation, change notice, audit, and investigation support"
+Reconstruction Drill; Findings; Heat Map,DOJ memo II.A.3 and II.C.1 (realistic exercises); DOJ ECCP III.A; ISACA CRISC Domain 3,"Independent drill, rated findings, and validated closure"

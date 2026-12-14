@@ -1,0 +1,7 @@
+Legal Holds,,,,,,,
+Holds due within 2 business days of the trigger. Grey columns (G and H) calculate.,,,,,,,
+,,,,,,,
+Hold,Trigger,Trigger date,Issued,AI logs in scope?,Vendors notified?,Business days to issue,Within 2?
+LH-26-04,Employment claim,2026-10-06,2026-10-07,No,No,1,Yes
+LH-26-05,Regulator information request,2026-11-02,2026-11-03,No,No,1,Yes
+LH-26-06,INC-AI-26-02 internal review,2026-12-02,2026-12-03,Yes,Yes,1,Yes

@@ -1,0 +1,28 @@
+"Mock Independent Reconstruction Drill (Dec 7 to 9, 2026)",,,,,,,,,,,,
+"24 actions sampled at random from Sep 1 to Nov 30, 2026. Any No fails the action. Grey column M calculates.",,,,,,,,,,,,
+,,,,,,,,,,,,
+Action,System,Action date,E1 Instruction,E2 Versions,E3 Inputs,E4 Action,E5 Permission,E6 Human decision,E7 Third-party record,Minutes to rebuild,Notes,Result
+MA-01,AI-01,2026-09-09,Yes,Yes,Yes,Yes,Yes,Yes,Yes,35,,Pass
+MA-02,AI-01,2026-10-02,Yes,Yes,Yes,Yes,Yes,Yes,Yes,41,,Pass
+MA-03,AI-01,2026-10-27,Yes,Yes,Yes,Yes,Yes,Yes,Yes,38,,Pass
+MA-04,AI-01,2026-11-19,Yes,Yes,Yes,Yes,Yes,Yes,Yes,44,,Pass
+MA-05,AI-02,2026-09-15,Yes,Yes,Yes,Yes,Yes,Yes,N/A,22,,Pass
+MA-06,AI-02,2026-10-08,Yes,Yes,Yes,Yes,Yes,Yes,N/A,25,,Pass
+MA-07,AI-02,2026-11-03,Yes,Yes,Yes,Yes,Yes,Yes,N/A,19,,Pass
+MA-08,AI-02,2026-11-24,Yes,Yes,Yes,Yes,Yes,Yes,N/A,28,,Pass
+MA-09,AI-03,2026-09-03,Yes,Yes,Yes,Yes,Yes,Yes,Yes,52,,Pass
+MA-10,AI-03,2026-09-24,Yes,Yes,Yes,Yes,Yes,Yes,Yes,47,,Pass
+MA-11,AI-03,2026-10-14,Yes,No,Yes,Yes,Yes,Yes,Yes,95,Prompt version not logged before Oct 1,Fail
+MA-12,AI-03,2026-11-10,Yes,Yes,Yes,Yes,Yes,Yes,Yes,46,,Pass
+MA-13,AI-04,2026-09-18,No,Yes,Yes,Yes,Yes,Yes,Yes,88,Chat older than 30 days; purged at Cobalt Ridge,Fail
+MA-14,AI-04,2026-10-21,No,Yes,Yes,Yes,Yes,Yes,Yes,92,Chat older than 30 days; purged at Cobalt Ridge,Fail
+MA-15,AI-04,2026-11-13,Yes,Yes,Yes,Yes,Yes,Yes,Yes,39,,Pass
+MA-16,AI-04,2026-11-26,Yes,Yes,Yes,Yes,Yes,Yes,Yes,41,,Pass
+MA-17,AI-05,2026-09-30,Yes,Yes,Yes,Yes,Yes,Yes,Yes,55,,Pass
+MA-18,AI-05,2026-10-15,Yes,Yes,Yes,Yes,Yes,Yes,Yes,49,,Pass
+MA-19,AI-05,2026-11-06,Yes,Yes,Yes,Yes,Yes,Yes,Yes,62,,Pass
+MA-20,AI-05,2026-10-30,Yes,Yes,Yes,Yes,Yes,No,Yes,130,Approval given by direct message,Fail
+MA-21,AI-08,2026-09-11,Yes,Yes,Yes,Yes,Yes,Yes,Yes,47,,Pass
+MA-22,AI-08,2026-10-19,Yes,No,Yes,Yes,Yes,Yes,Yes,70,Liveness model version not provided,Fail
+MA-23,AI-08,2026-11-05,Yes,Yes,Yes,Yes,Yes,Yes,Yes,51,,Pass
+MA-24,AI-08,2026-11-20,Yes,Yes,Yes,Yes,Yes,Yes,Yes,48,,Pass

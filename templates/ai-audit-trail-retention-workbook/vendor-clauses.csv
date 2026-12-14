@@ -1,0 +1,12 @@
+Vendor Log-Access Clauses,,,,
+Row 12 calculates gaps per vendor.,,,,
+,,,,
+Clause,Clearmark Analytics,Cobalt Ridge AI,Veridane ID,Ferrylane Automation
+C1 Keeps logs at least as long as our schedule,Yes,No,Yes,No
+C2 Exports logs within 5 business days,Yes,No,Yes,Yes
+C3 Preserves logs within 1 business day of a hold notice,Yes,No,Yes,No
+C4 30 days notice of model or feature changes,Yes,Yes,No,Yes
+C5 Audit right or independent report,Yes,Yes,Yes,Yes
+C6 Supports investigations (people and records),Yes,No,Yes,Yes
+C7 Retention settings documented and risk-accepted,Yes,No,Yes,Yes
+Gaps,0,5,1,2
