@@ -50,6 +50,16 @@ A records standard so independent staff can rebuild what an AI system did, who t
 - **Referenced:** DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), 31 CFR 1010.430, 1022.320, and 501.601, Fed. R. Civ. P. 37(e), NIST SP 800-92, Interagency Guidance on Third-Party Relationships (2023), NIST AI RMF 1.0.
 <!-- project-13 end -->
 
+<!-- project-14 start -->
+### 14. AI Governance Program Framework
+
+A closed-loop AI governance program laid out as 11 layers, from charter, policy, and standards through intake and inventory, risk scoring, council approval, controls and enforcement, red teaming, monitoring, incidents, change and retirement, regulatory change scanning with a person reviewing each item, and reporting and training. It includes a sample AI policy outline, a standards list, a scoring rubric (inherent risk, controls, residual risk), a council RACI, a Mermaid lifecycle diagram, and a 90-day rollout plan for a company that starts with only a charter. Modeled on processes I designed and ran in prior compliance roles.
+
+- **Read it:** [Markdown](14-ai-governance-program-framework/ai-governance-program-framework.md) / [Folder overview](14-ai-governance-program-framework/README.md)
+- **Template:** [AI Asset Inventory Template (CSV)](14-ai-governance-program-framework/ai-asset-inventory-template.csv)
+- **Referenced:** NIST AI RMF 1.0 and NIST AI 600-1, the EU AI Act, GDPR, DOJ ECCP (September 2024), the DOJ memorandum on corporate compliance programs involving Super Intelligence (December 2026), ISO/IEC 42001.
+<!-- project-14 end -->
+
 ## Privacy and vendor risk projects
 
 | # | Project | What it shows | Read it |
@@ -168,6 +178,7 @@ grc-portfolio/
   11-doj-ai-compliance-readiness/
   12-ai-kill-switch-testing-playbook/
   13-ai-audit-trail-retention-standard/
+  14-ai-governance-program-framework/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
