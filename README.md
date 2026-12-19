@@ -4,6 +4,8 @@ Work samples in privacy, vendor risk, and compliance operations. Each one is wri
 
 > **Portfolio sample notice:** every sample uses a **fictional company**, Harborline Financial, Inc. (about 1.8M US customers and about 40,000 Irish customers through Harborline Europe Ltd), and fictional vendors (Tidewell Software, Northbay Support Services, Clearmark Analytics). All names, figures, findings, and dates are invented. Nothing here is legal advice.
 
+Public audience samples are in [public writing](public-writing/).
+
 ## AI governance projects
 
 | # | Project | What it shows | Read it |
@@ -179,6 +181,7 @@ grc-portfolio/
   12-ai-kill-switch-testing-playbook/
   13-ai-audit-trail-retention-standard/
   14-ai-governance-program-framework/
+  public-writing/
   templates/
     vendor-due-diligence-workbook/
     dsr-request-tracker/
